@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Cuán enorme fue la tormenta más ancha del planeta?",
+  "descripcion": "En 1979 el ciclón Tip alcanzó 2 220 km de diámetro, suficiente para cubrir Madrid‑Barcelona tres veces. ¿Te atreverías a atravesar una tormenta que devora cielos? #shorts #curiosidades #planeta #ciclón #tormenta #TyphoonTip",
+  "tags": [
+    "Typhoon Tip",
+    "ciclón más ancho",
+    "tormenta más grande",
+    "diámetro ciclón",
+    "vientos 305 km/h",
+    "meteorología",
+    "fenómenos atmosféricos",
+    "record atmosférico",
+    "ciclón histórico",
+    "tormenta gigante"
+  ],
+  "escenas": [
+    {
+      "texto": "Una tormenta tan ancha que devora cielos",
+      "prompt_imagen": "A massive, dark thunderstorm covering the sky, thick clouds, occasional lightning, hyperrealistic photography, dramatic lighting"
+    },
+    {
+      "texto": "Se trata del ciclón Tip, 1979",
+      "prompt_imagen": "Satellite view of Typhoon Tip (1979) over the Pacific Ocean, vivid colors, hyperrealistic photography",
+      "lugar_real": "Typhoon Tip"
+    },
+    {
+      "texto": "Su diámetro alcanzó los 2 220 kilómetros",
+      "prompt_imagen": "Map illustration showing a 2,220 km diameter circle over the Pacific Ocean centered on Typhoon Tip, hyperrealistic style"
+    },
+    {
+      "texto": "Eso cubre la distancia Madrid‑Barcelona tres veces",
+      "prompt_imagen": "Map of Spain with a line from Madrid to Barcelona, overlaid three times within a 2,220 km circle, hyperrealistic"
+    },
+    {
+      "texto": "Vientos de 305 km/h, como tren bala",
+      "prompt_imagen": "Trees bending dramatically under 305 km/h winds, debris flying, hyperrealistic photography"
+    },
+    {
+      "texto": "Ese soplo rasga árboles y casas",
+      "prompt_imagen": "Houses being ripped apart by a powerful windstorm, debris scattered, hyperrealistic photography"
+    },
+    {
+      "texto": "Imagina estar bajo ese cielo aplastante",
+      "prompt_imagen": "First‑person view looking up at an overwhelming dark sky filled with massive storm clouds, hyperrealistic"
+    },
+    {
+      "texto": "¿Una tormenta que devora cielos?",
+      "prompt_imagen": "A massive, dark thunderstorm dominating the horizon, thick clouds, occasional lightning, hyperrealistic photography"
+    }
+  ],
+  "modo": "record"
+}

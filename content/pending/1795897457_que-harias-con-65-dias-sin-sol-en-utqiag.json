@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué harías con 65 días sin sol en Utqiaġvik?",
+  "descripcion": "En Utqiaġvik, Alaska, la ciudad más al norte del mundo, el invierno trae 65 días de oscuridad total y temperaturas bajo cero. ¿Te atreverías a vivir allí sin sol? #shorts #curiosidades #planeta #Arctic #PolarNight #Utqiagvik",
+  "tags": [
+    "Utqiagvik",
+    "Arctic",
+    "polar night",
+    "northernmost city",
+    "Alaska",
+    "extreme cold",
+    "survival",
+    "65 days darkness",
+    "latitude 71",
+    "winter"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Te imaginas 65 días sin sol?",
+      "prompt_imagen": "Vasto paisaje ártico nocturno, nieve brillante bajo cielo estrellado, sin rastro de sol, estilo fotografía hiperrealista."
+    },
+    {
+      "texto": "En Utqiaġvik, Alaska, eso ocurre.",
+      "prompt_imagen": "Vista aérea del pueblo de Utqiaġvik, Alaska, casas cubiertas de nieve, cielo gris, estilo documental."
+    },
+    {
+      "texto": "Es la ciudad más norte del planeta.",
+      "prompt_imagen": "Mapa mundi resaltando Utqiaġvik como la ciudad más al norte, con marcador rojo, estilo fotográfico realista."
+    },
+    {
+      "texto": "Durante el invierno, el sol no sale.",
+      "prompt_imagen": "Horizonte ártico sin sol, cielo polar con auroras tenues, nieve, estilo foto realista."
+    },
+    {
+      "texto": "65 días de oscuridad absoluta.",
+      "prompt_imagen": "Calendario de papel con 65 casillas marcadas en negro, fondo de nieve, estilo foto macro."
+    },
+    {
+      "texto": "Temperaturas caen hasta –40 grados Celsius.",
+      "prompt_imagen": "Termómetro digital marcando menos cuarenta grados Celsius, hielo alrededor, fotografía detallada."
+    },
+    {
+      "texto": "Los residentes dependen de luz artificial.",
+      "prompt_imagen": "Interior de una vivienda ártica con luces LED encendidas, generador visible, ambiente cálido, foto realista."
+    },
+    {
+      "texto": "¿Te atreverías a vivir sin sol?",
+      "prompt_imagen": "Persona de espaldas mirando al horizonte ártico vacío, sin sol, atmósfera melancólica, foto hiperrealista.",
+      "lugar_real": "Utqiagvik"
+    }
+  ],
+  "modo": "lugar"
+}
