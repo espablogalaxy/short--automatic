@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27T15:28:29.198982+00:00",
+ "actualizado": "2026-11-28T14:26:58.326768+00:00",
  "videos": {
   "WW2jNQKfemQ": {
    "titulo": "¿Qué lago alcanza 1 642 metros de profundidad?",
@@ -2590,6 +2590,10 @@
     [
      "2026-11-27",
      33
+    ],
+    [
+     "2026-11-28",
+     33
     ]
    ]
   },
@@ -2682,7 +2686,7 @@
   "dl-JjLcVO7k": {
    "titulo": "¿Cómo sobreviven 50 000 personas a 5 100 m?",
    "subida": "2026-11-19T18:13:14+00:00",
-   "vistas": 33,
+   "vistas": 34,
    "historial": [
     [
      "2026-11-20",
@@ -2715,6 +2719,10 @@
     [
      "2026-11-27",
      33
+    ],
+    [
+     "2026-11-28",
+     34
     ]
    ]
   },
@@ -2754,13 +2762,17 @@
     [
      "2026-11-27",
      345
+    ],
+    [
+     "2026-11-28",
+     345
     ]
    ]
   },
   "qFuD9Da1vEA": {
    "titulo": "¿Qué volcán mantiene un lago de lava a 1 150 °C?",
    "subida": "2026-11-25T01:50:33+00:00",
-   "vistas": 15,
+   "vistas": 18,
    "historial": [
     [
      "2026-11-25",
@@ -2773,6 +2785,10 @@
     [
      "2026-11-27",
      15
+    ],
+    [
+     "2026-11-28",
+     18
     ]
    ]
   },
@@ -2792,13 +2808,17 @@
     [
      "2026-11-27",
      49
+    ],
+    [
+     "2026-11-28",
+     49
     ]
    ]
   },
   "TSV04OrkLmQ": {
    "titulo": "¿Sobrevivirías en la cueva con cristales de 12 m?",
    "subida": "2026-11-24T16:48:10+00:00",
-   "vistas": 50,
+   "vistas": 51,
    "historial": [
     [
      "2026-11-25",
@@ -2811,13 +2831,17 @@
     [
      "2026-11-27",
      50
+    ],
+    [
+     "2026-11-28",
+     51
     ]
    ]
   },
   "rumT4hKfBQI": {
    "titulo": "¿Una plancha de hielo que hundiría continentes?",
    "subida": "2026-11-26T01:26:43+00:00",
-   "vistas": 392,
+   "vistas": 409,
    "historial": [
     [
      "2026-11-26",
@@ -2826,13 +2850,17 @@
     [
      "2026-11-27",
      392
+    ],
+    [
+     "2026-11-28",
+     409
     ]
    ]
   },
   "VXTN5_2PneQ": {
    "titulo": "¿A cuántos kilómetros está Pitcairn, a 2 150 km del resto?",
    "subida": "2026-11-25T19:04:11+00:00",
-   "vistas": 1326,
+   "vistas": 1359,
    "historial": [
     [
      "2026-11-26",
@@ -2841,13 +2869,17 @@
     [
      "2026-11-27",
      1326
+    ],
+    [
+     "2026-11-28",
+     1359
     ]
    ]
   },
   "tvc1CAAAMcM": {
    "titulo": "¿Qué volcán expulsó 160 km³ de magma?",
    "subida": "2026-11-25T16:35:43+00:00",
-   "vistas": 316,
+   "vistas": 323,
    "historial": [
     [
      "2026-11-26",
@@ -2856,28 +2888,40 @@
     [
      "2026-11-27",
      316
+    ],
+    [
+     "2026-11-28",
+     323
     ]
    ]
   },
   "0Ks_ONL-gfU": {
    "titulo": "¿Cómo se vive en Mawsynram con 11.872 mm de lluvia?",
    "subida": "2026-11-27T01:24:17+00:00",
-   "vistas": 813,
+   "vistas": 852,
    "historial": [
     [
      "2026-11-27",
      813
+    ],
+    [
+     "2026-11-28",
+     852
     ]
    ]
   },
   "i701ArM_awg": {
    "titulo": "¿Por qué 60 toneladas de hierro cayeron sin cráter?",
    "subida": "2026-11-26T18:55:13+00:00",
-   "vistas": 1042,
+   "vistas": 1799,
    "historial": [
     [
      "2026-11-27",
      1042
+    ],
+    [
+     "2026-11-28",
+     1799
     ]
    ]
   },
@@ -2889,6 +2933,43 @@
     [
      "2026-11-27",
      140
+    ],
+    [
+     "2026-11-28",
+     140
+    ]
+   ]
+  },
+  "lxVFYBX0h_E": {
+   "titulo": "¿Sobrevivirías diez minutos a 58 °C en Naica?",
+   "subida": "2026-11-28T00:58:18+00:00",
+   "vistas": 223,
+   "historial": [
+    [
+     "2026-11-28",
+     223
+    ]
+   ]
+  },
+  "stp29EO3r9U": {
+   "titulo": "¿Por qué 55.000 km² de isla tienen 0 habitantes?",
+   "subida": "2026-11-27T18:46:28+00:00",
+   "vistas": 460,
+   "historial": [
+    [
+     "2026-11-28",
+     460
+    ]
+   ]
+  },
+  "W530uh99FXU": {
+   "titulo": "¿Qué microburst derribó al AA 587 a 160 km/h?",
+   "subida": "2026-11-27T15:56:08+00:00",
+   "vistas": 566,
+   "historial": [
+    [
+     "2026-11-28",
+     566
     ]
    ]
   }
