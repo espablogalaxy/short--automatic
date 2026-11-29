@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué haría una explosión de 5 gigatones en el anillo del lago Manicouagan?",
+  "descripcion": "El lago Manicouagan, un anillo de 100 km creado por un impacto de 5 km hace 214 millones de años, liberó energía de cinco gigatones. ¿Te atreverías a nadar en su anillo? #shorts #curiosidades #planeta #Manicouagan #Impacto #Cráter",
+  "tags": [
+    "Manicouagan",
+    "cráter de impacto",
+    "asteroide",
+    "gigatón",
+    "lago Manicouagan",
+    "cráter",
+    "geología",
+    "impacto terrestre",
+    "ciencia",
+    "curiosidades"
+  ],
+  "escenas": [
+    {
+      "texto": "Este anillo de fuego destruiría una ciudad",
+      "prompt_imagen": "Vista aérea hiperrealista del anillo de agua del Lago Manicouagan, rodeado de bosques, luz del atardecer, estilo fotográfico de reportaje"
+    },
+    {
+      "texto": "Nació 214 millones de años atrás",
+      "prompt_imagen": "Ilustración hiperrealista de la Tierra hace 214 millones de años, con continentes primitivos y cielo nublado"
+    },
+    {
+      "texto": "Un asteroide de cinco kilómetros impactó",
+      "prompt_imagen": "Asteroide rocoso de cinco kilómetros acercándose a la atmósfera terrestre, fondo espacial, detalle realista"
+    },
+    {
+      "texto": "Liberó energía equivalente a cinco gigatones",
+      "prompt_imagen": "Explosión gigantesca en la atmósfera, onda de choque brillante, comparada con cinco gigatones, estilo fotográfico"
+    },
+    {
+      "texto": "Causó un cráter de cien kilómetros",
+      "prompt_imagen": "Vista satelital del cráter de cien kilómetros de diámetro, terreno erosionado, sombras marcadas"
+    },
+    {
+      "texto": "Hoy el cráter es el lago Manicouagan",
+      "prompt_imagen": "Foto aérea del Lago Manicouagan, forma circular, agua azul rodeada de bosques, hiperrealista",
+      "lugar_real": "Manicouagan Reservoir"
+    },
+    {
+      "texto": "Su anillo rodea setenta por ciento del cráter",
+      "prompt_imagen": "Imagen del anillo del lago resaltado, con superposición que muestra que cubre setenta por ciento del cráter original"
+    },
+    {
+      "texto": "Ese mismo anillo podría acabarte ahora",
+      "prompt_imagen": "Primer plano del anillo del lago con señal de advertencia roja, estilo dramático"
+    }
+  ],
+  "modo": "fenomeno"
+}

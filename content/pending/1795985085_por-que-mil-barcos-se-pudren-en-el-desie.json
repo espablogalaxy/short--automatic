@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué mil barcos se pudren en el desierto?",
+  "descripcion": "La Costa de los Esqueletos en Namibia custodia más de mil navíos atrapados entre densas nieblas y dunas gigantescas. ¿Te atreverías a explorarla a pie? #shorts #curiosidades #planeta #namibia #naturaleza #supervivencia",
+  "tags": [
+    "Costa de los Esqueletos",
+    "Skeleton Coast",
+    "Namibia desierto",
+    "naufragios reales",
+    "desierto de Namib",
+    "lugares extremos Tierra",
+    "curiosidades del planeta",
+    "geografia extrema",
+    "datos curiosos geografia",
+    "lugares peligrosos del mundo"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Sobrevivirías al naufragio más cruel del planeta?",
+      "prompt_imagen": "A cinematic shot of a massive rusted shipwreck stranded on vast golden desert sand dunes next to a crashing ocean, dramatic overcast sky, National Geographic style."
+    },
+    {
+      "texto": "En Namibia, enormes dunas devoran el Atlántico.",
+      "prompt_imagen": "Aerial photography of towering orange sand dunes of the Namib desert meeting the rough deep blue Atlantic Ocean waves directly on the shoreline.",
+      "lugar_real": "Skeleton Coast"
+    },
+    {
+      "texto": "Aquí encallaron más de mil barcos históricos.",
+      "prompt_imagen": "Close-up photograph of a historic wooden and iron ship skeleton half-buried in dry coastal desert sand, dense sea fog rolling in."
+    },
+    {
+      "texto": "Quienes lograban nadar vivos hasta la orilla...",
+      "prompt_imagen": "Footprints of a survivor leading out of cold ocean surf into an endless, barren desert of giant sand dunes under a harsh sun."
+    },
+    {
+      "texto": "Descubrían una trampa mortal sin agua dulce.",
+      "prompt_imagen": "Extreme wide shot of an empty, scorched desert landscape with cracked clay and salt pans under a blinding midday glare."
+    },
+    {
+      "texto": "Doscientos kilómetros de arena implacable hacia adentro.",
+      "prompt_imagen": "Expansive view of endless undulating red sand dunes stretching to the distant desert horizon with heat haze shimmering."
+    },
+    {
+      "texto": "Morían de sed contemplando el inmenso mar.",
+      "prompt_imagen": "A vintage rusted compass and an empty canteen half-buried in sand on a cliff overlooking the inaccessible blue ocean."
+    },
+    {
+      "texto": "Por eso nadie escapaba a este naufragio.",
+      "prompt_imagen": "Dramatic wide telephoto shot of an abandoned steel vessel rusting away surrounded entirely by desert dunes by the ocean."
+    }
+  ],
+  "modo": "lugar"
+}

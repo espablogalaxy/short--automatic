@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué sismo liberó 2 500 000 bombas atómicas en 1960?",
+  "descripcion": "El 22 de mayo de 1960, la Tierra tembló con fuerza sin precedentes, liberando energía equivalente a millones de bombas atómicas. ¿Te atreverías a vivir allí? #shorts #curiosidades #planeta #terremoto #Chile #Valdivia #sismología",
+  "tags": [
+    "Valdivia earthquake",
+    "1960",
+    "magnitude 9.5",
+    "Nazca plate",
+    "subduction zone",
+    "tsunami",
+    "Chile earthquake",
+    "seismic energy",
+    "most powerful earthquake",
+    "earthquake facts"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Qué sismo liberó 2 500 000 bombas?",
+      "prompt_imagen": "Mapa topográfico de Chile con líneas de intensidad sísmica, estilo fotográfico hiperrealista, sin texto"
+    },
+    {
+      "texto": "Un temblor que cambió la Tierra",
+      "prompt_imagen": "Superficie terrestre fracturada tras un gran terremoto, grietas y polvo en el suelo, fotografía hiperrealista"
+    },
+    {
+      "texto": "Ocurrió en Chile, 22 de mayo",
+      "prompt_imagen": "Vista aérea satelital de Valdivia, Chile, 22 de mayo de 1960, costa y ciudad, estilo fotográfico hiperrealista",
+      "lugar_real": "1960 Valdivia earthquake"
+    },
+    {
+      "texto": "Magnitud nueve punto cinco, la máxima",
+      "prompt_imagen": "Medidor de magnitud sísmica marcando 9,5 en pantalla roja, estilo hiperrealista, sin texto"
+    },
+    {
+      "texto": "Liberó energía de 2,5 millones de bombas",
+      "prompt_imagen": "Representación visual de energía liberada equivalente a 2,5 millones de bombas nucleares, destellos brillantes, estilo hiperrealista"
+    },
+    {
+      "texto": "Causó 2 000 muertes y tsunami 25 m",
+      "prompt_imagen": "Costa chilena con enorme ola de tsunami de 25 metros arrasando edificios, fotografía hiperrealista"
+    },
+    {
+      "texto": "Todo por subducción de la placa Nazca",
+      "prompt_imagen": "Corte transversal de la placa Nazca subduciéndose bajo la placa Sudamericana, colores geológicos claros, estilo fotográfico hiperrealista"
+    },
+    {
+      "texto": "¿Qué sismo liberó 2 500 000 bombas?",
+      "prompt_imagen": "Mapa topográfico de Chile con líneas de intensidad sísmica, estilo fotográfico hiperrealista, sin texto"
+    }
+  ],
+  "modo": "fenomeno"
+}
