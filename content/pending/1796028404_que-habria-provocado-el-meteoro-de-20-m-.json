@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué habría provocado el meteoro de 20 m al impactar?",
+  "descripcion": "El meteoro de Chelyabinsk medía 20 m y liberó 500 kilotones sin crear cráter. Imagina si hubiera tocado tierra. ¿Te atreverías a vivir bajo su sombra? #shorts #curiosidades #planeta #meteorito #Chelyabinsk #impacto",
+  "tags": [
+    "meteoro",
+    "Chelyabinsk",
+    "impacto",
+    "cráter",
+    "explosión",
+    "kilotones",
+    "2013",
+    "atmósfera",
+    "onda de choque",
+    "desastres naturales"
+  ],
+  "escenas": [
+    {
+      "texto": "Un meteorito de 20 m destruiría tu ciudad.",
+      "prompt_imagen": "hyperrealistic photograph of a 20-meter meteor flying over a modern European city at dusk, dramatic clouds, high detail"
+    },
+    {
+      "texto": "En 2013, un meteoro de 20 m cayó.",
+      "prompt_imagen": "hyperrealistic photograph of the Chelyabinsk fireball over the sky of Chelyabinsk, Russia, 2013, bright streak, clear night",
+      "lugar_real": "Chelyabinsk, Russia"
+    },
+    {
+      "texto": "Explosión liberó energía de quinientos kilotones.",
+      "prompt_imagen": "hyperrealistic photograph of a massive atmospheric explosion above a city, bright flash, shockwave, high contrast"
+    },
+    {
+      "texto": "Equivalente a 30 bombas de Hiroshima.",
+      "prompt_imagen": "hyperrealistic photograph of a series of 30 small mushroom clouds over a landscape, representing the energy of 30 Hiroshima bombs, dramatic lighting"
+    },
+    {
+      "texto": "Ventanas rotas, 1 500 heridos, pero sin cráter.",
+      "prompt_imagen": "hyperrealistic photograph of shattered glass windows on buildings in Chelyabinsk, with people looking up, no crater visible, daytime"
+    },
+    {
+      "texto": "¿Por qué no dejó agujero?",
+      "prompt_imagen": "hyperrealistic photograph of undisturbed flat ground in Chelyabinsk after the meteor, showing no crater, clear sky"
+    },
+    {
+      "texto": "La atmósfera absorbió el impacto.",
+      "prompt_imagen": "hyperrealistic photograph of atmospheric shockwave rippling through clouds over a city, high detail, sunrise lighting"
+    },
+    {
+      "texto": "Un meteorito de 20 m destruiría tu ciudad.",
+      "prompt_imagen": "hyperrealistic photograph of a massive meteor impact on a city, huge explosion, buildings destroyed, dramatic lighting"
+    }
+  ],
+  "modo": "fenomeno"
+}
