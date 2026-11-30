@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T14:28:57.555356+00:00",
+ "actualizado": "2026-11-30T17:19:03.773968+00:00",
  "videos": {
   "WW2jNQKfemQ": {
    "titulo": "¿Qué lago alcanza 1 642 metros de profundidad?",
@@ -2870,13 +2870,17 @@
     [
      "2026-11-29",
      409
+    ],
+    [
+     "2026-11-30",
+     409
     ]
    ]
   },
   "VXTN5_2PneQ": {
    "titulo": "¿A cuántos kilómetros está Pitcairn, a 2 150 km del resto?",
    "subida": "2026-11-25T19:04:11+00:00",
-   "vistas": 1364,
+   "vistas": 1365,
    "historial": [
     [
      "2026-11-26",
@@ -2893,6 +2897,10 @@
     [
      "2026-11-29",
      1364
+    ],
+    [
+     "2026-11-30",
+     1365
     ]
    ]
   },
@@ -2916,6 +2924,10 @@
     [
      "2026-11-29",
      324
+    ],
+    [
+     "2026-11-30",
+     324
     ]
    ]
   },
@@ -2935,13 +2947,17 @@
     [
      "2026-11-29",
      872
+    ],
+    [
+     "2026-11-30",
+     872
     ]
    ]
   },
   "i701ArM_awg": {
    "titulo": "¿Por qué 60 toneladas de hierro cayeron sin cráter?",
    "subida": "2026-11-26T18:55:13+00:00",
-   "vistas": 1862,
+   "vistas": 1870,
    "historial": [
     [
      "2026-11-27",
@@ -2954,6 +2970,10 @@
     [
      "2026-11-29",
      1862
+    ],
+    [
+     "2026-11-30",
+     1870
     ]
    ]
   },
@@ -2973,6 +2993,10 @@
     [
      "2026-11-29",
      140
+    ],
+    [
+     "2026-11-30",
+     140
     ]
    ]
   },
@@ -2988,13 +3012,17 @@
     [
      "2026-11-29",
      237
+    ],
+    [
+     "2026-11-30",
+     237
     ]
    ]
   },
   "stp29EO3r9U": {
    "titulo": "¿Por qué 55.000 km² de isla tienen 0 habitantes?",
    "subida": "2026-11-27T18:46:28+00:00",
-   "vistas": 464,
+   "vistas": 468,
    "historial": [
     [
      "2026-11-28",
@@ -3003,13 +3031,17 @@
     [
      "2026-11-29",
      464
+    ],
+    [
+     "2026-11-30",
+     468
     ]
    ]
   },
   "W530uh99FXU": {
    "titulo": "¿Qué microburst derribó al AA 587 a 160 km/h?",
    "subida": "2026-11-27T15:56:08+00:00",
-   "vistas": 605,
+   "vistas": 609,
    "historial": [
     [
      "2026-11-28",
@@ -3018,39 +3050,88 @@
     [
      "2026-11-29",
      605
+    ],
+    [
+     "2026-11-30",
+     609
     ]
    ]
   },
   "g_r00dtzCZY": {
    "titulo": "¿Qué tan mortal es la cueva de 58 °C y cristales de 12 m?",
    "subida": "2026-11-28T23:14:08+00:00",
-   "vistas": 607,
+   "vistas": 650,
    "historial": [
     [
      "2026-11-29",
      607
+    ],
+    [
+     "2026-11-30",
+     650
     ]
    ]
   },
   "AmuExtrGUjc": {
    "titulo": "¿Por qué este espejo de 10.582 km² ciega satélites?",
    "subida": "2026-11-28T17:27:44+00:00",
-   "vistas": 275,
+   "vistas": 273,
    "historial": [
     [
      "2026-11-29",
      275
+    ],
+    [
+     "2026-11-30",
+     273
     ]
    ]
   },
   "wyebrdFwskM": {
    "titulo": "¿Por qué estos árboles llevan 900 años sin pudrirse?",
    "subida": "2026-11-28T14:51:34+00:00",
-   "vistas": 1129,
+   "vistas": 1341,
    "historial": [
     [
      "2026-11-29",
      1129
+    ],
+    [
+     "2026-11-30",
+     1341
+    ]
+   ]
+  },
+  "iyHaz4Jfk7g": {
+   "titulo": "¡Este lago oculta 60 km³ de metano mortal!",
+   "subida": "2026-11-29T23:37:52+00:00",
+   "vistas": 239,
+   "historial": [
+    [
+     "2026-11-30",
+     239
+    ]
+   ]
+  },
+  "4LnELYwxUiY": {
+   "titulo": "¿Qué bacteria sobrevive a 5 000 Gy de radiación?",
+   "subida": "2026-11-29T17:32:43+00:00",
+   "vistas": 136,
+   "historial": [
+    [
+     "2026-11-30",
+     136
+    ]
+   ]
+  },
+  "MFj1dW6ikhc": {
+   "titulo": "¿Por qué Jakarta se hunde 7 cm cada año?",
+   "subida": "2026-11-29T14:51:25+00:00",
+   "vistas": 667,
+   "historial": [
+    [
+     "2026-11-30",
+     667
     ]
    ]
   }
