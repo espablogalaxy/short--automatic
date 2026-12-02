@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué presión ejercerían 70 km de corteza bajo tus pies?",
+  "descripcion": "La meseta tibetana posee una corteza de 70 km de espesor, casi el doble de la media terrestre, lo que genera una presión de más de 2 GPa en su base y sigue elevando el Himalaya. ¿Te atreverías a caminar sobre una corteza tan gruesa? #shorts #curiosidades #planeta #Tíbet #geología #tectónica",
+  "tags": [
+    "Tibetan Plateau",
+    "corteza terrestre",
+    "espesor de corteza",
+    "tectónica de placas",
+    "Himalaya uplift",
+    "presión gigapascal",
+    "geología",
+    "geofísica",
+    "altura extrema",
+    "placas tectónicas"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Te aplastarían 70 km de tierra?",
+      "prompt_imagen": "Vista aérea del extenso plateau tibetano, montañas nevadas bajo un cielo azul claro, perspectiva de gran altitud",
+      "lugar_real": "Tibetan Plateau"
+    },
+    {
+      "texto": "Es la corteza más gruesa del planeta.",
+      "prompt_imagen": "Ilustración científica del interior terrestre mostrando una gruesa capa de corteza bajo el Himalaya"
+    },
+    {
+      "texto": "Setenta mil metros, doble del promedio.",
+      "prompt_imagen": "Gráfica comparativa del grosor medio de la corteza terrestre (35 km) y la corteza tibetana (70 km)"
+    },
+    {
+      "texto": "Ese peso eleva el techo del mundo.",
+      "prompt_imagen": "Fotografía panorámica del Himalaya con picos elevados, señalando la altitud promedio de 4.500 metros"
+    },
+    {
+      "texto": "Presión de más de dos gigapascales abajo.",
+      "prompt_imagen": "Representación de presión profunda en gigapascales dentro de la corteza tibetana, números superpuestos"
+    },
+    {
+      "texto": "Roca se funde bajo esa presión extrema.",
+      "prompt_imagen": "Imagen de roca fundiéndose bajo alta presión, mostrando magma emergiendo en cámara profunda"
+    },
+    {
+      "texto": "Himalaya sigue elevándose milímetros al año.",
+      "prompt_imagen": "Foto de la cumbre del Everest con marcas que indican crecimiento de varios milímetros al año"
+    },
+    {
+      "texto": "¿Te aplastarían 70 km de tierra?",
+      "prompt_imagen": "Repetición de la vista aérea del plateau tibetano, cerrando el ciclo visual"
+    }
+  ],
+  "modo": "lugar"
+}

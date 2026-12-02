@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Te mataría la radiación de Ramsar, Irán?",
+  "descripcion": "Ramsar es la zona con la mayor radiación natural del planeta, con hasta 260 mSv al año. ¿Te atreverías a vivir allí? #shorts #curiosidades #planeta #Ramsar #radiación #Irán #salud",
+  "tags": [
+    "Ramsar",
+    "radiación natural",
+    "alta radiación",
+    "Irán",
+    "fondo radiactivo",
+    "cáncer",
+    "reparación ADN",
+    "cuerpo humano",
+    "ciencia",
+    "curiosidades"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Te mataría la radiación de Ramsar?",
+      "prompt_imagen": "Aerial view of Ramsar, Iran, coastal town under a cloudy sky",
+      "lugar_real": "Ramsar"
+    },
+    {
+      "texto": "Alcanza 260 mSv cada año, diez veces más",
+      "prompt_imagen": "Red radiation warning sign placed beside a traditional stone house in Ramsar"
+    },
+    {
+      "texto": "Es la zona con mayor radiación natural",
+      "prompt_imagen": "Landscape of Ramsar showing natural hot springs and mineral-rich rocks"
+    },
+    {
+      "texto": "Los residentes viven allí desde 1900",
+      "prompt_imagen": "Black-and-white historic photograph of families living in Ramsar in 1900"
+    },
+    {
+      "texto": "Su ADN repara lesiones rápidamente, sin mutaciones",
+      "prompt_imagen": "Close-up of DNA double helix being repaired, overlayed on portrait of a Ramsar resident"
+    },
+    {
+      "texto": "Estudios de 2006 no hallaron aumento de cáncer",
+      "prompt_imagen": "Cover of a 2006 scientific journal article titled 'Health effects of high background radiation in Ramsar'"
+    },
+    {
+      "texto": "Sin protección, 1 Sv causa náuseas",
+      "prompt_imagen": "Medical illustration of a person feeling nausea after receiving a dose of 1 Sievert"
+    },
+    {
+      "texto": "¿Te atreverías a visitar Ramsar?",
+      "prompt_imagen": "Sunset road leading into the town of Ramsar, Iran"
+    }
+  ],
+  "modo": "fenomeno"
+}
