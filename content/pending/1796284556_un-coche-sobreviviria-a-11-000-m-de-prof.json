@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Un coche sobreviviría a 11 000 m de profundidad?",
+  "descripcion": "En el Challenger Deep la presión supera los 1 100 atm, capaz de aplastar cualquier vehículo. ¿Te atreverías a probarlo? #shorts #curiosidades #planeta #Marianas #Presión #Submarino",
+  "tags": [
+    "Mariana Trench",
+    "Challenger Deep",
+    "Victor Vescovo",
+    "pressure",
+    "submersible",
+    "Limiting Factor",
+    "deep sea",
+    "abyssal trench",
+    "titanium hull",
+    "ocean"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Un coche se aplastaría a 11 000 m?",
+      "prompt_imagen": "Coche deportivo rojo sumergido en la zona hadal a 11 000 m de profundidad, oscuridad total, luz tenue, fotografía hiperrealista"
+    },
+    {
+      "texto": "La presión allí supera los 1 100 atm.",
+      "prompt_imagen": "Representación del fondo marino con indicador de presión '1 100 atm', agua densa, estilo foto hiperrealista"
+    },
+    {
+      "texto": "Más de once toneladas por cm².",
+      "prompt_imagen": "Balanza mostrando once toneladas sobre una superficie de 1 cm², fondo marino difuso, foto realista"
+    },
+    {
+      "texto": "Victor Vescovo alcanzó 10 928 m en 2019.",
+      "prompt_imagen": "Victor Vescovo dentro del DSV Limiting Factor en el Challenger Deep, 2019, foto documental",
+      "lugar_real": "Challenger Deep"
+    },
+    {
+      "texto": "El Limiting Factor resistió esa fuerza.",
+      "prompt_imagen": "Sumergible Limiting Factor iluminado débilmente en la zona hadal, estructura metálica visible, foto hiperrealista"
+    },
+    {
+      "texto": "Titanio y esfera de vidrio de 3 cm.",
+      "prompt_imagen": "Detalle del casco del Limiting Factor: titanio y ventana esférica de vidrio de 3 cm, fondo marino, foto macro"
+    },
+    {
+      "texto": "Una gota de agua puede romperlo.",
+      "prompt_imagen": "Gota de agua golpeando la ventana de vidrio del sumergible, microfractura visible, fotografía macro realista"
+    },
+    {
+      "texto": "Entonces, ¿un coche sobreviviría allí?",
+      "prompt_imagen": "Coche rojo nuevamente bajo el agua a 11 000 m, cámara enfocando, ambiente oscuro, fotografía hiperrealista"
+    }
+  ],
+  "modo": "fenomeno"
+}
