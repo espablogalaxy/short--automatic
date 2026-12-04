@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué esta ciudad tiene 72.000 toneladas de diamantes?",
+  "descripcion": "En el cráter de Nördlinger Ries, el impacto de un asteroide creó una roca repleta de microdiamantes que los aldeanos usaron para construir sus casas. ¿Vivirías en una muralla hecha de diamantes? #shorts #curiosidades #planeta #geologia #meteoritos #ciencia",
+  "tags": [
+    "nordlinger ries",
+    "crater de impacto",
+    "meteorito alemania",
+    "suevita",
+    "diamantes nordlingen",
+    "geologia curiosa",
+    "ciencia de la tierra",
+    "curiosidades del planeta",
+    "impacto asteroide",
+    "rocas espaciales"
+  ],
+  "escenas": [
+    {
+      "texto": "Una ciudad alemana esconde millones de diamantes.",
+      "prompt_imagen": "Vista aérea cinematográfica de la ciudad medieval circular de Nördlingen en Alemania, con tejados rojos y murallas antiguas, rodeada por el relieve del cráter",
+      "lugar_real": "Nördlingen"
+    },
+    {
+      "texto": "Sus muros medievales brillan bajo el sol.",
+      "prompt_imagen": "Primer plano de los muros de piedra antiguos de la iglesia de San Jorge en Nördlingen, textura rugosa de roca con diminutos destellos bajo luz solar dorada"
+    },
+    {
+      "texto": "Nadie los extrae con picos ni palas.",
+      "prompt_imagen": "Detalle macro hiperrealista de una roca suevita porosa, mostrando fragmentos de impacto incrustados y motas translúcidas microscópicas integradas en la matriz pétrea"
+    },
+    {
+      "texto": "Un brutal asteroide impactó aquí hace milenios.",
+      "prompt_imagen": "Representación hiperrealista de un asteroide masivo de roca entrando a velocidad hipersónica en la atmósfera terrestre primitiva sobre un paisaje boscoso europeo"
+    },
+    {
+      "texto": "La tremenda presión transformó carbono en gemas.",
+      "prompt_imagen": "Corte geológico transversal mostrando estratos subterráneos de roca comprimida y fracturada por una onda de choque masiva, con vetas de impacto oscuras"
+    },
+    {
+      "texto": "Surgieron setenta y dos mil toneladas microscópicas.",
+      "prompt_imagen": "Fotografía científica de microdiamantes diminutos menores de medio milímetro sobre una muestra de roca geológica de laboratorio, iluminados con luz cenital nítida"
+    },
+    {
+      "texto": "Los vecinos construyeron iglesias con esa roca.",
+      "prompt_imagen": "Plano contrapicado de la torre de la iglesia de San Jorge en Nördlingen, construida con bloques de suevita medieval, cielo azul despejado al atardecer"
+    },
+    {
+      "texto": "Por eso esta ciudad esconde tantos diamantes.",
+      "prompt_imagen": "Panorámica desde lo alto del campanario mostrando las calles adoquinadas y las casas de entramado de madera de Nördlingen, con la muralla circular al fondo"
+    }
+  ],
+  "modo": "fenomeno"
+}

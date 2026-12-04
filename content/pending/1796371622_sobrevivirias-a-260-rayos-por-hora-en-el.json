@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Sobrevivirías a 260 rayos por hora en el lago Catatumbo?",
+  "descripcion": "En la ribera del lago Maracaibo, Venezuela, se produce la tormenta eléctrica más persistente del planeta: hasta 260 relámpagos por hora. ¿Te atreverías a quedarte bajo ese cielo? #shorts #curiosidades #planeta #Catatumbo #relámpagos #tormenta",
+  "tags": [
+    "Catatumbo lightning",
+    "Lake Maracaibo",
+    "Venezuela",
+    "lightning frequency",
+    "extreme weather",
+    "atmospheric phenomena",
+    "storms",
+    "electrical discharge",
+    "aviation risk",
+    "continuous thunderstorm"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Podrías sobrevivir bajo 260 rayos por hora?",
+      "prompt_imagen": "dramatic night sky over Lake Maracaibo, Venezuela, massive lightning strikes, hyperrealistic photography"
+    },
+    {
+      "texto": "En el lago Catatumbo, Venezuela, ocurre.",
+      "prompt_imagen": "aerial view of Lake Maracaibo, Venezuela, bright turquoise water surrounded by mountains, hyperrealistic photography",
+      "lugar_real": "Lake Maracaibo"
+    },
+    {
+      "texto": "Dura diez meses cada año sin parar.",
+      "prompt_imagen": "cloudy sky over Lake Maracaibo with continuous lightning, calendar icons showing ten months, hyperrealistic photography"
+    },
+    {
+      "texto": "Hasta doscientos sesenta relámpagos por hora.",
+      "prompt_imagen": "close-up of lightning bolts over lake, count overlay 260 per hour, hyperrealistic photography"
+    },
+    {
+      "texto": "Un rayo cada dos minutos.",
+      "prompt_imagen": "digital timer showing two minutes, lightning flash in background over lake, hyperrealistic photography"
+    },
+    {
+      "texto": "30 000 V pueden matarte al instante.",
+      "prompt_imagen": "lightning striking a tree near lake, annotation '30,000 V', hyperrealistic photography"
+    },
+    {
+      "texto": "Los aviones evitan la zona por riesgo.",
+      "prompt_imagen": "commercial airplane turning away from storm over Lake Maracaibo, radar display, hyperrealistic photography"
+    },
+    {
+      "texto": "¿Podrías sobrevivir bajo 260 rayos por hora?",
+      "prompt_imagen": "dramatic night sky over Lake Maracaibo, Venezuela, massive lightning strikes, hyperrealistic photography"
+    }
+  ],
+  "modo": "lugar"
+}
