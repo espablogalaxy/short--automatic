@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Por qué el rugido de 120 dB surge en la Bahía de Fundy?",
+  "descripcion": "Cada seis horas la marea más alta del planeta genera una ola de choque que produce un sonido de 120 dB, capaz de dañar la audición. ¿Te atreverías a escucharlo sin protección? #shorts #curiosidades #planeta #BahíaDeFundy #Marea #Sonido",
+  "tags": [
+    "Bahía de Fundy",
+    "tidal bore",
+    "marea alta",
+    "sonido 120 dB",
+    "onda de choque",
+    "ciencia oceánica",
+    "Canadá",
+    "fenómeno acústico"
+  ],
+  "escenas": [
+    {
+      "texto": "Ese rugido te rompería los oídos",
+      "prompt_imagen": "Costa rocosa de la Bahía de Fundy bajo cielo gris, olas golpeando, vista panorámica"
+    },
+    {
+      "texto": "Todo ocurre cada seis horas",
+      "prompt_imagen": "Marea alta llegando a la costa de la Bahía de Fundy, agua cubriendo la arena"
+    },
+    {
+      "texto": "El mar sube hasta dieciséis metros",
+      "prompt_imagen": "Vista aérea de la Bahía de Fundy mostrando marea de dieciséis metros de altura",
+      "lugar_real": "Bay of Fundy"
+    },
+    {
+      "texto": "Ese salto crea una ola de choque",
+      "prompt_imagen": "Ola de choque (tidal bore) rompiendo contra la orilla de la Bahía de Fundy"
+    },
+    {
+      "texto": "El choque alcanza 120 dB en Fundy",
+      "prompt_imagen": "Equipo de medición de sonido mostrando pantalla con 120 dB frente a la ola en la Bahía de Fundy"
+    },
+    {
+      "texto": "Investigadores canadienses lo confirmaron en 2014",
+      "prompt_imagen": "Científicos canadienses con equipos de registro en la costa de la Bahía de Fundy, año 2014"
+    },
+    {
+      "texto": "Escucharlo sin protección daña la audición",
+      "prompt_imagen": "Primer plano de oídos con señal de alerta roja, sonido fuerte en la Bahía de Fundy"
+    },
+    {
+      "texto": "Ese rugido te rompería los oídos",
+      "prompt_imagen": "Costa nocturna de la Bahía de Fundy, olas rugiendo bajo la luna, visualización sonora"
+    }
+  ],
+  "modo": "fenomeno"
+}

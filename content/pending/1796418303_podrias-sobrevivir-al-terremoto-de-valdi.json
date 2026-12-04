@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Podrías sobrevivir al terremoto de Valdivia, 9,5, de 1960?",
+  "descripcion": "El 22 de mayo de 1960 Chile sufrió el sismo más fuerte registrado, magnitud 9,5, por la subducción de la placa de Nazca. ¿Crees que tu ciudad resistiría una sacudida así? #shorts #curiosidades #planeta #terremoto #Valdivia #geología #Chile",
+  "tags": [
+    "terremoto",
+    "Valdivia 1960",
+    "placa Nazca",
+    "magnitud 9.5",
+    "sismo",
+    "geología",
+    "Chile",
+    "desastre natural",
+    "tectónica",
+    "ciencia"
+  ],
+  "escenas": [
+    {
+      "texto": "Una sacudida de 9,5 te destruiría.",
+      "prompt_imagen": "ciudad costera chilena, edificios temblando, onda sísmica visible, fotografía hiperrealista, atardecer, estilo documental"
+    },
+    {
+      "texto": "1960, Chile, magnitud 9,5, mayor registro.",
+      "prompt_imagen": "fotografía en blanco y negro de Valdivia 1960 tras el terremoto, edificios dañados, gente en la calle, estilo reportaje histórico",
+      "lugar_real": "Valdivia"
+    },
+    {
+      "texto": "Placa de Nazca subduce bajo Sudamérica.",
+      "prompt_imagen": "mapa tectónico mostrando la placa de Nazca subduciéndose bajo Sudamérica, colores realistas, vista satelital"
+    },
+    {
+      "texto": "Desplazó 30 metros la costa en segundos.",
+      "prompt_imagen": "costa chilena vista aérea, línea roja marcando desplazamiento de 30 metros tras el sismo, fotografía aérea hiperrealista"
+    },
+    {
+      "texto": "Liberó 2,7 gigatones de TNT, energía colosal.",
+      "prompt_imagen": "explosión de TNT equivalente a 2,7 gigatones, nube de fuego enorme sobre campo, estilo fotográfico realista"
+    },
+    {
+      "texto": "Más de dos mil muertos y heridos.",
+      "prompt_imagen": "multitud de personas en zona afectada, señal de recuerdo con cifras de muertos, estilo documental"
+    },
+    {
+      "texto": "Hoy el mismo límite tectónico sigue activo.",
+      "prompt_imagen": "estación sísmica chilena moderna, pantalla mostrando actividad tectónica, fondo de cordillera, fotografía realista"
+    },
+    {
+      "texto": "Una sacudida de 9,5 te destruiría.",
+      "prompt_imagen": "ciudad costera chilena, edificios temblando, onda sísmica visible, fotografía hiperrealista, atardecer, estilo documental"
+    }
+  ],
+  "modo": "fenomeno"
+}

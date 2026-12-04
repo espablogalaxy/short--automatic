@@ -1,0 +1,54 @@
+{
+  "titulo": "¿Qué tan mortífero es el agujero de ozono de 27 millones km²?",
+  "descripcion": "El agujero de ozono sobre la Antártida llegó a 27 millones km² en 2006, una zona del tamaño de Argentina que deja al planeta sin protección UV. ¿Crees que la humanidad podrá revertirlo? #shorts #curiosidades #planeta #ozono #Antártida #UV #cambioclimático",
+  "tags": [
+    "ozono",
+    "agujero de ozono",
+    "Antártida",
+    "capa de ozono",
+    "radiación UV",
+    "cambio climático",
+    "tamaño Argentina",
+    "2006",
+    "medio ambiente",
+    "atmósfera",
+    "récord",
+    "peligro"
+  ],
+  "escenas": [
+    {
+      "texto": "Un agujero que te quemaría",
+      "prompt_imagen": "Aerial view of a massive transparent hole in the Antarctic sky, dark blue ocean below, harsh sunlight, hyperrealistic photography",
+      "lugar_real": "Ozone hole"
+    },
+    {
+      "texto": "Se abre cada primavera en Antártida",
+      "prompt_imagen": "Antarctic spring landscape with melting ice and clear blue sky, hyperrealistic photography"
+    },
+    {
+      "texto": "Alcanzó 27 millones de km² en 2006",
+      "prompt_imagen": "Satellite map highlighting a 27 million km² area over Antarctica in bright color, hyperrealistic photography"
+    },
+    {
+      "texto": "Eso equivale a la superficie de Argentina",
+      "prompt_imagen": "Map overlay comparing the highlighted ozone hole area to the outline of Argentina, hyperrealistic photography"
+    },
+    {
+      "texto": "Una capa de ozono tan fina que...",
+      "prompt_imagen": "Cross-section illustration of Earth's atmosphere showing a thin ozone layer over Antarctica, hyperrealistic photography"
+    },
+    {
+      "texto": "Los rayos UV te quemarían al instante",
+      "prompt_imagen": "Close-up of human skin exposed to intense UV rays, showing severe sunburn, hyperrealistic photography"
+    },
+    {
+      "texto": "Sin ella, la vida humana se acabaría",
+      "prompt_imagen": "Silhouette of a human figure fading under harsh UV light, hyperrealistic photography"
+    },
+    {
+      "texto": "Ese agujero que te quemaría",
+      "prompt_imagen": "Aerial view returning to the massive transparent hole in the Antarctic sky, dark blue ocean below, harsh sunlight, hyperrealistic photography"
+    }
+  ],
+  "modo": "record"
+}
