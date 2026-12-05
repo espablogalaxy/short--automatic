@@ -1,0 +1,61 @@
+{
+  "titulo": "¿Qué te mataría en 0,1 s al caer en el Meteor Cráter?",
+  "descripcion": "El Meteor Cráter de Arizona se formó hace 50 000 años cuando un meteorito de 300 000 toneladas impactó a 12 km/s, liberando energía equivalente a diez megatones. ¿Te atreverías a pisar este cráter mortal? #shorts #curiosidades #planeta #MeteorCrater #impacto #ciencia #geología",
+  "tags": [
+    "Meteor Crater",
+    "Arizona",
+    "impact crater",
+    "meteorite impact",
+    "megaton",
+    "0.1 seconds",
+    "desert",
+    "science",
+    "geology",
+    "astrophysics",
+    "impact energy",
+    "crater park"
+  ],
+  "escenas": [
+    {
+      "texto": "Un meteorito de 300 000 toneladas cayó aquí",
+      "prompt_imagen": "Hiperrrealistic photograph of a massive metallic meteorite, 300,000 tonnes, streaking through a clear blue sky over a desert landscape, dramatic lighting, high detail",
+      "lugar_real": ""
+    },
+    {
+      "texto": "A 12 km/s, arrasó 1 200 m",
+      "prompt_imagen": "Hyperrealistic image of a bright fireball entering atmosphere at 12 km/s, creating a massive shockwave over a barren desert, dust plume expanding",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Creó un cráter de 170 m profundo",
+      "prompt_imagen": "Aerial hyperrealistic view of Meteor Crater, 1,200 m diameter and 170 m depth, arid Arizona desert, clear sky",
+      "lugar_real": "Meteor Crater"
+    },
+    {
+      "texto": "El choque liberó energía de diez megatones",
+      "prompt_imagen": "Hyperrealistic illustration of a gigantic mushroom cloud over desert, representing ten megatons of TNT, bright orange fire, intense contrast",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Esa explosión habría vaporado todo a 5 km",
+      "prompt_imagen": "Hyperrealistic view of a desert area with a 5 km radius cleared of vegetation, scorched ground, indicating vaporization zone after impact",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Si estuvieras dentro, morirías en 0,1 s",
+      "prompt_imagen": "Close-up hyperrealistic scene of a human silhouette inside a deep crater, timer displaying 0.1 seconds, dramatic red lighting",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Hoy el cráter es un parque científico",
+      "prompt_imagen": "Hyperrealistic photo of tourists walking along a trail inside Meteor Crater, informational signs, sunny day, desert backdrop",
+      "lugar_real": ""
+    },
+    {
+      "texto": "¿Te atreverías a pisar el Meteor Cráter?",
+      "prompt_imagen": "Aerial hyperrealistic view of Meteor Crater at sunrise, inviting perspective, shadows emphasizing depth",
+      "lugar_real": ""
+    }
+  ],
+  "modo": "fenomeno"
+}

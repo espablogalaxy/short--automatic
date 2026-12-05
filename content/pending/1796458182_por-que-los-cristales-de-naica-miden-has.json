@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué los cristales de Naica miden hasta 12 metros?",
+  "descripcion": "En la mina de Naica, México, los cristales de selenita crecen hasta 12 metros gracias a temperaturas de 58 °C y humedad del 90 %. ¿Te atreverías a tocarlos? #shorts #curiosidades #planeta #Naica #cristales #geología",
+  "tags": [
+    "Naica",
+    "selenita",
+    "cristales gigantes",
+    "minas",
+    "temperatura alta",
+    "humedad",
+    "crecimiento mineral",
+    "geología",
+    "México",
+    "cave minerals"
+  ],
+  "escenas": [
+    {
+      "texto": "Un cristal de doce metros te quemaría",
+      "prompt_imagen": "massive transparent selenite crystal twelve meters tall, glowing, hyperrealistic photography, dramatic lighting, close-up"
+    },
+    {
+      "texto": "En Naica, México, nacen gigantes de selenita",
+      "prompt_imagen": "interior of Naica Mine, enormous selenite crystal forest, hyperrealistic photography, bright underground light",
+      "lugar_real": "Naica Mine"
+    },
+    {
+      "texto": "Temperatura constante: cincuenta y ocho grados Celsius",
+      "prompt_imagen": "digital thermometer showing 58°C, steam rising, hyperrealistic photography, industrial underground setting"
+    },
+    {
+      "texto": "Humedad al noventa por ciento, vapor sulfuroso",
+      "prompt_imagen": "humidity gauge reading 90%, dense vapor swirling, hyperrealistic photography, dim mine tunnel"
+    },
+    {
+      "texto": "Ese calor disuelve la roca, permite crecimiento",
+      "prompt_imagen": "rock melting under intense heat, molten mineral flow, hyperrealistic photography, close detail"
+    },
+    {
+      "texto": "Crecen milímetros al día, diez años gigantes",
+      "prompt_imagen": "time‑lapse style illustration of crystal growth, millimeters per day, hyperrealistic, side view of expanding crystal"
+    },
+    {
+      "texto": "Se forma bajo presión de cuatro kilómetros",
+      "prompt_imagen": "geological cross‑section showing 4 km depth pressure, rock layers, hyperrealistic rendering"
+    },
+    {
+      "texto": "¿Te atreverías a tocarlo?",
+      "prompt_imagen": "hand reaching toward huge crystal, tension in the air, hyperrealistic photography, dramatic shadows"
+    }
+  ],
+  "modo": "fenomeno"
+}

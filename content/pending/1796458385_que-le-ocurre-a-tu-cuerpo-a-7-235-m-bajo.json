@@ -1,0 +1,53 @@
+{
+  "titulo": "¿Qué le ocurre a tu cuerpo a 7 235 m bajo el océano?",
+  "descripcion": "La Fosa de South Sandwich alcanza 7 235 m, una presión de más de 720 atm que aplastarían a cualquier humano. ¿Te atreverías a descender a esas profundidades? #shorts #curiosidades #planeta #SouthSandwichTrench #océano #profundidad",
+  "tags": [
+    "South Sandwich Trench",
+    "deep sea",
+    "ocean trench",
+    "7,235 meters",
+    "pressure",
+    "marine life",
+    "submersible",
+    "extreme depth",
+    "ocean",
+    "mar profundo",
+    "abismo"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Qué le ocurre a 7 235 m bajo?",
+      "prompt_imagen": "Hyperrealistic photo of deep ocean water, dark abyss, a silhouette of a diver descending, faint shafts of light, dramatic lighting"
+    },
+    {
+      "texto": "Es la Fosa de South Sandwich.",
+      "prompt_imagen": "Hyperrealistic satellite view of the South Atlantic showing the South Sandwich Islands and the trench, deep blue ocean, marked depth indicator",
+      "lugar_real": "South Sandwich Trench"
+    },
+    {
+      "texto": "Profundidad: siete mil doscientos treinta‑cinco metros.",
+      "prompt_imagen": "Hyperrealistic underwater gauge displaying 7,235 meters depth, digital readout, dark water background"
+    },
+    {
+      "texto": "Presión supera los setecientos veinte atmósferas.",
+      "prompt_imagen": "Hyperrealistic illustration of invisible force compressing a human figure, bubbles and distortion indicating extreme pressure, deep sea ambience"
+    },
+    {
+      "texto": "Un cuerpo humano se aplastaría al instante.",
+      "prompt_imagen": "Hyperrealistic silhouette of a human body being flattened against a pressure gauge, deep ocean darkness surrounding"
+    },
+    {
+      "texto": "Los sumergibles civiles maximizan mil metros.",
+      "prompt_imagen": "Hyperrealistic photo of a small civilian submersible in clear water, depth gauge showing 1,000 meters limit, sunlight filtering from above"
+    },
+    {
+      "texto": "Revela vida microbiana adaptada a presión.",
+      "prompt_imagen": "Hyperrealistic close-up of glowing microscopic marine organisms under high pressure, deep‑sea environment, scientific microscope view"
+    },
+    {
+      "texto": "Entonces, ¿sobrevivirías a esa presión?",
+      "prompt_imagen": "Hyperrealistic photo of a diver at the ocean surface looking down, bright sunlight above, hint of dark abyss below"
+    }
+  ],
+  "modo": "lugar"
+}

@@ -1,0 +1,51 @@
+{
+  "titulo": "¿Qué desastre movió la Tierra 20 metros en Chile?",
+  "descripcion": "El terremoto de Valdivia en 1960, magnitud 9,5, desplazó la placa de Nazca 20 m bajo Sudamérica. ¿Podrías sentir la Tierra moverse así? #shorts #curiosidades #planeta #terremoto #Chile #geología",
+  "tags": [
+    "Valdivia earthquake",
+    "1960 earthquake",
+    "Nazca Plate",
+    "tectonic plates",
+    "largest earthquake",
+    "20 meters slip",
+    "Chile geology",
+    "earthquake facts",
+    "tectonic subduction"
+  ],
+  "escenas": [
+    {
+      "texto": "Este temblor movería la Tierra 20 metros.",
+      "prompt_imagen": "Aerial view of the Chilean coastline after the 1960 Valdivia earthquake, visible ground fissures, dramatic lighting, hyperrealistic photography"
+    },
+    {
+      "texto": "1960, Chile: magnitud 9,5, mayor jamás.",
+      "prompt_imagen": "Historic newspaper front page with bold headline 'Terremoto 9,5' and a map of Chile, realistic newspaper texture",
+      "lugar_real": "Valdivia Earthquake"
+    },
+    {
+      "texto": "Deslizó la placa de Nazca bajo Sudamérica.",
+      "prompt_imagen": "Cross‑section diagram of the Nazca Plate subducting beneath the South American Plate, realistic colors and lighting"
+    },
+    {
+      "texto": "Veinte metros, altura de un rascacielos bajo.",
+      "prompt_imagen": "Comparison illustration showing a 20‑meter vertical line next to a skyscraper silhouette, equal height highlighted, hyperrealistic style"
+    },
+    {
+      "texto": "Equivale a seis pisos de altura.",
+      "prompt_imagen": "Side view of a six‑story residential building, height marked 20 meters, clear sky background"
+    },
+    {
+      "texto": "Un estadio se abriría bajo tierra.",
+      "prompt_imagen": "Cutaway view of an empty football stadium underground, huge cavity visible, realistic lighting"
+    },
+    {
+      "texto": "Ese deslizamiento podría hundir ciudades costeras.",
+      "prompt_imagen": "Silhouette of a coastal city being submerged, water rising, tectonic fault line highlighted in the foreground"
+    },
+    {
+      "texto": "¿Sobrevivirías a 20 metros de movimiento?",
+      "prompt_imagen": "Side view of two land masses shifted 20 meters apart, a wide gap between them, dramatic lighting"
+    }
+  ],
+  "modo": "record"
+}
