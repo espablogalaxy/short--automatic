@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué este río cocina vivos a 86 °C?",
+  "descripcion": "En el corazón de la Amazonía peruana, el río Shanay-Timpishka alcanza temperaturas letales sin tener un solo volcán cerca. ¿Te atreverías a navegar por sus aguas? #shorts #curiosidades #planeta #geologia #amazonas #naturaleza",
+  "tags": [
+    "shanay timpishka",
+    "rio hirviente amazonas",
+    "rio que hierve",
+    "andres ruzo",
+    "fenomenos naturales",
+    "geologia extrema",
+    "curiosidades tierra",
+    "ciencia",
+    "misterios de la tierra",
+    "selva amazonica"
+  ],
+  "escenas": [
+    {
+      "texto": "Caer aquí te quemará en segundos.",
+      "prompt_imagen": "Cinematic close-up of boiling river water surrounded by dense tropical jungle, thick white steam rising from the turbulent surface, intense realistic lighting"
+    },
+    {
+      "texto": "Es el Shanay Timpishka, en Perú.",
+      "prompt_imagen": "Aerial drone shot of a steaming winding river cutting through the dense green canopy of the Peruvian Amazon rainforest, Mayantuyacu",
+      "lugar_real": "Shanay-Timpishka"
+    },
+    {
+      "texto": "Su cauce alcanza ochenta y seis grados.",
+      "prompt_imagen": "High-angle documentary photography of bubbling, intensely hot thermal river water with heavy steam drifting across the rocky riverbank"
+    },
+    {
+      "texto": "Cualquier animal que cae muere cocido.",
+      "prompt_imagen": "Low-angle shot of the scalding river surface where leaves and organic debris are overwhelmed by boiling currents and misty vapor"
+    },
+    {
+      "texto": "El geólogo Andrés Ruzo lo midió.",
+      "prompt_imagen": "Documentary photograph of an expedition scientist in field gear taking measurements of steaming river water on an Amazonian riverbank"
+    },
+    {
+      "texto": "No hay volcanes en setecientos kilómetros.",
+      "prompt_imagen": "Vast wide-angle panorama of the flat, endless green Amazon basin extending to the horizon under a dramatic sky, completely devoid of volcanoes"
+    },
+    {
+      "texto": "Fallas tectónicas calientan el agua profunda.",
+      "prompt_imagen": "Photorealistic geological underground cross-section showing fractured subterranean continental rock layers heating subterranean water before it shoots upward"
+    },
+    {
+      "texto": "Y al brotar hirviendo en la selva...",
+      "prompt_imagen": "Eye-level cinematic shot of dense white steam billowing across the boiling river surface between towering rainforest trees, ominous atmosphere"
+    }
+  ],
+  "modo": "fenomeno"
+}

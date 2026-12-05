@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Podrías sobrevivir al rugido de 180 dB a 5 000 km?",
+  "descripcion": "El sonido del Krakatoa de 1883 alcanzó 180 dB y se escuchó a 4 800 km. ¿Te atreverías a escucharlo a 5 000 km? #shorts #curiosidades #planeta #Krakatoa #sonidoextremo #decibelios #historia #volcán",
+  "tags": [
+    "Krakatoa",
+    "erupción 1883",
+    "sonido más fuerte",
+    "decibelios",
+    "distancia",
+    "explosión volcánica",
+    "fenómenos extremos",
+    "curiosidades",
+    "planeta Tierra",
+    "historia natural"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Puedes imaginar un estallido a 5 000 km?",
+      "prompt_imagen": "Vista aérea hiperrealista del océano con una explosión volcánica simulada y una línea de distancia de 5 000 km marcada"
+    },
+    {
+      "texto": "En 1883, Krakatoa lo logró catastróficamente",
+      "prompt_imagen": "Fotografía histórica hiperrealista del volcán Krakatoa en erupción, 1883, columna de ceniza y fuego",
+      "lugar_real": "Krakatoa"
+    },
+    {
+      "texto": "El ruido alcanzó 180 decibelios",
+      "prompt_imagen": "Primer plano de medidor digital de decibelios marcando 180 dB, fondo negro"
+    },
+    {
+      "texto": "Se escuchó a 4 800 kilómetros",
+      "prompt_imagen": "Mapa mundi hiperrealista con círculo de 4 800 km alrededor de Krakatoa resaltado"
+    },
+    {
+      "texto": "Eso es casi la distancia Madrid‑Nueva York",
+      "prompt_imagen": "Mapa de Europa y América con línea roja entre Madrid y Nueva York, distancia etiquetada"
+    },
+    {
+      "texto": "Ese nivel rompe tímpanos al instante",
+      "prompt_imagen": "Close-up hiperrealista de tímpano humano roto, efecto de sonido explosivo"
+    },
+    {
+      "texto": "Si estuvieras allí, morirías en segundos",
+      "prompt_imagen": "Silhouette de una persona en medio de una nube de ceniza volcánica, atmósfera mortal"
+    },
+    {
+      "texto": "¿Te atreverías a oírlo a 5 000 km?",
+      "prompt_imagen": "Vista aérea del océano con signo de interrogación gigante y texto superpuesto '5 000 km'"
+    }
+  ],
+  "modo": "record"
+}
