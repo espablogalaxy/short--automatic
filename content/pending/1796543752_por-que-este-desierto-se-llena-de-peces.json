@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué este desierto se llena de peces?",
+  "descripcion": "En Lençóis Maranhenses, un aparente desierto de dunas alberga miles de lagunas repletas de peces vivos tras las lluvias. ¿Conocías este insólito fenómeno de la naturaleza? #shorts #curiosidades #planeta #geografia #naturaleza #brasil",
+  "tags": [
+    "lençóis maranhenses",
+    "desiertos curiosos",
+    "peces en el desierto",
+    "fenómenos naturales",
+    "geografía de brasil",
+    "curiosidades del planeta",
+    "lagunas en dunas",
+    "ciencia de la tierra",
+    "naturaleza extrema",
+    "misterios de la tierra"
+  ],
+  "escenas": [
+    {
+      "texto": "Miles de peces aparecen en este desierto.",
+      "prompt_imagen": "Vista en primer plano de un pez nadando en aguas cristalinas rodeadas de enormes dunas de arena blanca pura, fotografía cinematográfica y nítida."
+    },
+    {
+      "texto": "Son ciento cincuenta mil hectáreas de dunas.",
+      "prompt_imagen": "Plano aéreo panorámico de un inmenso campo de dunas de arena blanca ondulante bajo un sol brillante de mediodía, fotografía documental realista.",
+      "lugar_real": "Lençóis Maranhenses National Park"
+    },
+    {
+      "texto": "Se llama Lençóis Maranhenses, en Brasil.",
+      "prompt_imagen": "Cartel rústico de madera natural con dunas blancas y lagunas azules al fondo en el Parque Nacional de Lençóis Maranhenses en Brasil."
+    },
+    {
+      "texto": "Aquí caen mil quinientos milímetros de lluvia.",
+      "prompt_imagen": "Lluvia torrencial cayendo con fuerza sobre dunas de arena blanca, cielo nublado dramático, fotografía realista de tormenta tropical."
+    },
+    {
+      "texto": "La roca impermeable retiene el agua dulce.",
+      "prompt_imagen": "Corte geológico visible en una duna donde el agua de lluvia transparente se acumula sobre una capa subterránea compacta de roca oscura."
+    },
+    {
+      "texto": "Creando miles de lagunas entre arena.",
+      "prompt_imagen": "Vista aérea cenital de cientos de lagunas de color azul turquesa y verde esmeralda encajadas entre dunas de arena blanca, foto real de satélite."
+    },
+    {
+      "texto": "Los peces sobreviven enterrados en el lodo.",
+      "prompt_imagen": "Primer plano de un pez tropical saliendo del lodo húmedo bajo una capa de arena seca en el fondo de una laguna recién llena."
+    },
+    {
+      "texto": "Por eso ves peces en pleno desierto.",
+      "prompt_imagen": "Bancos de pequeños peces nadando en una laguna azul cristalina entre dos majestuosas dunas de arena blanca pura, luz de atardecer dorada."
+    }
+  ],
+  "modo": "fenomeno"
+}
