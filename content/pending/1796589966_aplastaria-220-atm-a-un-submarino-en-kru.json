@@ -1,0 +1,59 @@
+{
+  "titulo": "¿Aplastaría 220 atm a un submarino en Krubera?",
+  "descripcion": "La cueva Krubera alcanza 2 197 m de profundidad, generando una presión de 220 atm que podría destruir cualquier submarino. ¿Te atreverías a sumergirte allí? #shorts #curiosidades #planeta #Krubera #cavernas #presiónextrema #exploración",
+  "tags": [
+    "Krubera",
+    "cave",
+    "deepest cave",
+    "220 atm",
+    "submarine",
+    "pressure",
+    "exploration",
+    "Georgia",
+    "caving",
+    "extreme depth"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Un submarino sobreviviría en Krubera?",
+      "prompt_imagen": "A sleek modern submarine entering a dark underground cavern, dim lighting, realistic water reflections, hyperrealistic photography",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Krubera, la cueva más profunda del planeta.",
+      "prompt_imagen": "Massive rocky entrance of Krubera Cave in Georgia, dramatic shadows, cloudy sky above, hyperrealistic photography",
+      "lugar_real": "Krubera Cave"
+    },
+    {
+      "texto": "Su fondo alcanza 2 197 metros bajo tierra.",
+      "prompt_imagen": "Vertical cross‑section of Krubera Cave with a depth marker showing 2,197 m, dark rock walls, hyperrealistic photography",
+      "lugar_real": ""
+    },
+    {
+      "texto": "El agua ejerce 220 atm de presión.",
+      "prompt_imagen": "High‑pressure gauge inside a deep cave reading 220 atm, metal dial, dim light, hyperrealistic photography",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Esa presión aplastaría cualquier casco de buceo.",
+      "prompt_imagen": "A crushed submarine hull under extreme pressure, metal twisted, dark water, hyperrealistic photography",
+      "lugar_real": ""
+    },
+    {
+      "texto": "La temperatura allí supera los siete grados.",
+      "prompt_imagen": "Thermometer in a deep cave showing 7 °C, cold water droplets on rock, hyperrealistic photography",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Solo 30 humanos han tocado el fondo.",
+      "prompt_imagen": "Small team of explorers in helmets standing on the cavern floor of Krubera, sparse lighting, hyperrealistic photography",
+      "lugar_real": ""
+    },
+    {
+      "texto": "¿Sobreviviría un submarino en Krubera?",
+      "prompt_imagen": "The same submarine exiting the dark cavern, water swirling, dramatic lighting, hyperrealistic photography",
+      "lugar_real": ""
+    }
+  ],
+  "modo": "lugar"
+}
