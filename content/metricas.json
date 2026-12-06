@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T14:38:17.265680+00:00",
+ "actualizado": "2026-12-06T14:37:56.254362+00:00",
  "videos": {
   "WW2jNQKfemQ": {
    "titulo": "¿Qué lago alcanza 1 642 metros de profundidad?",
@@ -3275,6 +3275,10 @@
     [
      "2026-12-05",
      126
+    ],
+    [
+     "2026-12-06",
+     126
     ]
    ]
   },
@@ -3297,6 +3301,10 @@
     ],
     [
      "2026-12-05",
+     150
+    ],
+    [
+     "2026-12-06",
      150
     ]
    ]
@@ -3321,6 +3329,10 @@
     [
      "2026-12-05",
      264
+    ],
+    [
+     "2026-12-06",
+     264
     ]
    ]
   },
@@ -3339,6 +3351,10 @@
     ],
     [
      "2026-12-05",
+     188
+    ],
+    [
+     "2026-12-06",
      188
     ]
    ]
@@ -3359,6 +3375,10 @@
     [
      "2026-12-05",
      176
+    ],
+    [
+     "2026-12-06",
+     176
     ]
    ]
   },
@@ -3378,13 +3398,17 @@
     [
      "2026-12-05",
      109
+    ],
+    [
+     "2026-12-06",
+     109
     ]
    ]
   },
   "GyvNcXa0mpI": {
    "titulo": "¿Podrías sobrevivir al tornado más ancho del mundo (2,6 km)?",
    "subida": "2026-12-03T19:24:21+00:00",
-   "vistas": 296,
+   "vistas": 362,
    "historial": [
     [
      "2026-12-04",
@@ -3393,13 +3417,17 @@
     [
      "2026-12-05",
      296
+    ],
+    [
+     "2026-12-06",
+     362
     ]
    ]
   },
   "t9d4D-VmuWM": {
    "titulo": "¿Qué destruiría un meteorito de 150 km?",
    "subida": "2026-12-03T11:06:40+00:00",
-   "vistas": 83,
+   "vistas": 82,
    "historial": [
     [
      "2026-12-04",
@@ -3408,13 +3436,17 @@
     [
      "2026-12-05",
      83
+    ],
+    [
+     "2026-12-06",
+     82
     ]
    ]
   },
   "Y6gtJ5VUgHc": {
    "titulo": "¿Qué desierto no ha visto lluvia en 400 años?",
    "subida": "2026-12-03T06:00:37+00:00",
-   "vistas": 89,
+   "vistas": 84,
    "historial": [
     [
      "2026-12-04",
@@ -3423,39 +3455,88 @@
     [
      "2026-12-05",
      89
+    ],
+    [
+     "2026-12-06",
+     84
     ]
    ]
   },
   "C7h_OxirR6Q": {
    "titulo": "¿Qué harías con 65 días sin sol en Utqiaġvik?",
    "subida": "2026-12-05T00:29:12+00:00",
-   "vistas": 512,
+   "vistas": 521,
    "historial": [
     [
      "2026-12-05",
      512
+    ],
+    [
+     "2026-12-06",
+     521
     ]
    ]
   },
   "eAPzH3Ir5pk": {
    "titulo": "¿El estruendo del Krakatoa mató a miles a 4 800 km?",
    "subida": "2026-12-04T17:49:42+00:00",
-   "vistas": 264,
+   "vistas": 262,
    "historial": [
     [
      "2026-12-05",
      264
+    ],
+    [
+     "2026-12-06",
+     262
     ]
    ]
   },
   "XWC06M1hRNQ": {
    "titulo": "¿Qué pasaría si 0,7 km³ de lava te cubrieran?",
    "subida": "2026-12-04T06:41:41+00:00",
-   "vistas": 295,
+   "vistas": 300,
    "historial": [
     [
      "2026-12-05",
      295
+    ],
+    [
+     "2026-12-06",
+     300
+    ]
+   ]
+  },
+  "9iADzQW7V-4": {
+   "titulo": "¿Cuán enorme fue la tormenta más ancha del planeta?",
+   "subida": "2026-12-05T23:43:15+00:00",
+   "vistas": 436,
+   "historial": [
+    [
+     "2026-12-06",
+     436
+    ]
+   ]
+  },
+  "AWErrYRa66A": {
+   "titulo": "¿Por qué el rugido de 120 dB surge en la Bahía de Fundy?",
+   "subida": "2026-12-05T17:52:09+00:00",
+   "vistas": 314,
+   "historial": [
+    [
+     "2026-12-06",
+     314
+    ]
+   ]
+  },
+  "7y5ifOZRxa8": {
+   "titulo": "¿Podrías sobrevivir a un tornado de 2,6 km?",
+   "subida": "2026-12-05T15:01:02+00:00",
+   "vistas": 375,
+   "historial": [
+    [
+     "2026-12-06",
+     375
     ]
    ]
   }
