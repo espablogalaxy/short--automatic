@@ -1,0 +1,53 @@
+{
+  "titulo": "¿Por qué las luces de Hessdalen alcanzan 10 km?",
+  "descripcion": "En Noruega, el valle de Hessdalen muestra luces que llegan a diez kilómetros de altura, un fenómeno aún sin explicar. ¿Te atreverías a observarlas en persona? #shorts #curiosidades #planeta #Hessdalen #luces #misterio",
+  "tags": [
+    "Hessdalen",
+    "luces misteriosas",
+    "fenómeno de Hessdalen",
+    "luces nocturnas",
+    "Noruega",
+    "altitud",
+    "fenómeno atmosférico",
+    "ciencia",
+    "misterio",
+    "luz",
+    "valle"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Te asustarían luces a diez kilómetros?",
+      "prompt_imagen": "Fotografía nocturna hiperrealista de luces brillantes ascendiendo desde el suelo hasta diez kilómetros de altura sobre un valle montañoso, cielo estrellado, atmósfera misteriosa"
+    },
+    {
+      "texto": "En el valle de Hessdalen, Noruega.",
+      "prompt_imagen": "Imagen aérea hiperrealista del valle de Hessdalen en Noruega, rodeado de colinas verdes y cielo claro",
+      "lugar_real": "Hessdalen"
+    },
+    {
+      "texto": "Los fenómenos aparecen regularmente desde 1981.",
+      "prompt_imagen": "Fotografía estilo documental de investigadores en 1981 observando luces extrañas en el cielo del valle de Hessdalen"
+    },
+    {
+      "texto": "Brillan entre 5 y 20 segundos.",
+      "prompt_imagen": "Captura hiperrealista de una luz parpadeante en el cielo nocturno, duración visible de 15 segundos, fondo de montaña"
+    },
+    {
+      "texto": "A veces alcanzan hasta diez mil metros.",
+      "prompt_imagen": "Imagen hiperrealista de una columna luminosa extendiéndose hasta diez mil metros, con nubes dispersas alrededor"
+    },
+    {
+      "texto": "Esa altitud supera a los aviones.",
+      "prompt_imagen": "Fotografía comparativa hiperrealista mostrando la luz de Hessdalen sobrevolando la altitud de un avión comercial en vuelo"
+    },
+    {
+      "texto": "Los científicos lo atribuyen a gases ionizados.",
+      "prompt_imagen": "Escena hiperrealista de científicos en campo con instrumentos, analizando gases ionizados bajo la luz del cielo"
+    },
+    {
+      "texto": "¿Te atreverías a observarlas de cerca?",
+      "prompt_imagen": "Imagen hiperrealista de una persona de pie mirando al cielo nocturno, luces brillantes a distancia, expresión asombrada"
+    }
+  ],
+  "modo": "lugar"
+}

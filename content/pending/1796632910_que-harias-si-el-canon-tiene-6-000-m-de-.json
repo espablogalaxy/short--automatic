@@ -1,0 +1,53 @@
+{
+  "titulo": "¿Qué harías si el cañón tiene 6 000 m de profundidad?",
+  "descripcion": "El Yarlung Tsangpo Grand Canyon en el Tíbet alcanza una profundidad de 6 000 metros, más que el Everest bajo el nivel del mar, y sus rápidos mortales lo hacen casi inexplorado. ¿Te atreverías a entrar? #shorts #curiosidades #planeta #YarlungTsangpo #CañónMásProfundo #RíosExtremos",
+  "tags": [
+    "Yarlung Tsangpo",
+    "Grand Canyon",
+    "Tíbet",
+    "cañón más profundo",
+    "río",
+    "rápidos mortales",
+    "exploración",
+    "geografía extrema",
+    "altura Everest",
+    "cartografía",
+    "naturaleza salvaje"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Descenderías 6 000 metros aquí?",
+      "prompt_imagen": "Vista aérea de un enorme cañón con sombras profundas, mostrando la escala de 6 000 metros."
+    },
+    {
+      "texto": "Es el Yarlung Tsangpo, Tíbet.",
+      "prompt_imagen": "Aerial view of the Yarlung Tsangpo Grand Canyon, steep cliffs covered in snow, Himalayas backdrop.",
+      "lugar_real": "Yarlung Tsangpo Grand Canyon"
+    },
+    {
+      "texto": "Hasta 6 000 metros bajo la cumbre.",
+      "prompt_imagen": "Sección transversal del cañón revelando 6 000 metros de profundidad bajo la cumbre."
+    },
+    {
+      "texto": "Más profundo que el Everest bajo el mar.",
+      "prompt_imagen": "Comparación visual: el cañón de 6 000 metros versus la altura del Monte Everest bajo el mar."
+    },
+    {
+      "texto": "Rápidos implacables arrastran cualquier bote.",
+      "prompt_imagen": "Rápidos turbulentos del río Yarlung Tsangpo chocando contra rocas gigantes, espuma blanca."
+    },
+    {
+      "texto": "Temperaturas bajo cero en la sombra.",
+      "prompt_imagen": "Agua del cañón helada, vapor sobre la superficie, sombras congelantes."
+    },
+    {
+      "texto": "Solo 30 % está cartografiada.",
+      "prompt_imagen": "Mapa antiguo con gran parte del cañón sin datos, áreas sombreadas en gris."
+    },
+    {
+      "texto": "¿Te atreverías a explorar sus profundidades?",
+      "prompt_imagen": "Explorador mirando al abismo del cañón, cámara enfocada al horizonte oscuro."
+    }
+  ],
+  "modo": "lugar"
+}

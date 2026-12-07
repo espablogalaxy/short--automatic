@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Qué pez vive 400 años bajo el hielo?",
+  "descripcion": "El tiburón de Groenlandia, el vertebrado más longevo, puede alcanzar los quinientos años según datación por radiocarbono. ¿Te atreverías a nadar cerca de un animal que ha vivido más que la historia escrita? #shorts #curiosidades #planeta #tiburón #océano #longevidad #animalesextremos",
+  "tags": [
+    "tiburón de Groenlandia",
+    "longevidad",
+    "animal más viejo",
+    "océano Ártico",
+    "radiocarbono",
+    "vida submarina",
+    "especie extrema",
+    "récord natural"
+  ],
+  "escenas": [
+    {
+      "texto": "Un pez que supera los cuatrocientos años.",
+      "prompt_imagen": "Primer plano de un enorme tiburón de Groenlandia nadando en aguas árticas oscuras, iluminación tenue y dramática, estilo fotografía hiperrealista de reportaje.",
+      "lugar_real": "Greenland shark"
+    },
+    {
+      "texto": "Nacido cuando los dinosaurios ya desaparecían.",
+      "prompt_imagen": "Silueta de un paisaje prehistórico con dinosaurios desvaneciéndose, línea de tiempo superpuesta mostrando 70 millones de años atrás, estilo foto realista."
+    },
+    {
+      "texto": "Solo crece un centímetro cada año.",
+      "prompt_imagen": "Tiburón de Groenlandia moviéndose lentamente junto a una regla de medida, resaltado un centímetro de crecimiento, fotografía hiperrealista."
+    },
+    {
+      "texto": "Los estudios indican hasta quinientos años.",
+      "prompt_imagen": "Científicos en un laboratorio analizando el lente ocular de un tiburón, gráfico de datación por radiocarbono en pantalla, estilo foto documental."
+    },
+    {
+      "texto": "Diez veces más viejo que un humano.",
+      "prompt_imagen": "Comparación gráfica: silueta humana de 80 años vs tiburón de 800 años, lado a lado, fondo oceánico, fotografía realista."
+    },
+    {
+      "texto": "Imagina encontrarlo: podría ser tu bisabuelo.",
+      "prompt_imagen": "Buzo mirando sorprendido a un tiburón gigante, burbuja de pensamiento mostrando una figura anciana, fotografía hiperrealista submarina."
+    },
+    {
+      "texto": "Su piel de diez centímetros detiene dientes.",
+      "prompt_imagen": "Primer plano del grueso cuero del tiburón, corte transversal mostrando diez centímetros de espesor, estilo foto científica detallada."
+    },
+    {
+      "texto": "¿Nadarías bajo un pez de 400 años?",
+      "prompt_imagen": "Buzo dudando cerca de un tiburón de Groenlandia gigantesco, pregunta superpuesta en pantalla, fotografía dramática y realista."
+    }
+  ],
+  "modo": "record"
+}
