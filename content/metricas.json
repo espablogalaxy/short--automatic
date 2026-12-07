@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T14:37:56.254362+00:00",
+ "actualizado": "2026-12-07T17:26:35.070898+00:00",
  "videos": {
   "WW2jNQKfemQ": {
    "titulo": "¿Qué lago alcanza 1 642 metros de profundidad?",
@@ -3356,6 +3356,10 @@
     [
      "2026-12-06",
      188
+    ],
+    [
+     "2026-12-07",
+     188
     ]
    ]
   },
@@ -3378,6 +3382,10 @@
     ],
     [
      "2026-12-06",
+     176
+    ],
+    [
+     "2026-12-07",
      176
     ]
    ]
@@ -3402,13 +3410,17 @@
     [
      "2026-12-06",
      109
+    ],
+    [
+     "2026-12-07",
+     109
     ]
    ]
   },
   "GyvNcXa0mpI": {
    "titulo": "¿Podrías sobrevivir al tornado más ancho del mundo (2,6 km)?",
    "subida": "2026-12-03T19:24:21+00:00",
-   "vistas": 362,
+   "vistas": 364,
    "historial": [
     [
      "2026-12-04",
@@ -3421,6 +3433,10 @@
     [
      "2026-12-06",
      362
+    ],
+    [
+     "2026-12-07",
+     364
     ]
    ]
   },
@@ -3439,6 +3455,10 @@
     ],
     [
      "2026-12-06",
+     82
+    ],
+    [
+     "2026-12-07",
      82
     ]
    ]
@@ -3459,13 +3479,17 @@
     [
      "2026-12-06",
      84
+    ],
+    [
+     "2026-12-07",
+     84
     ]
    ]
   },
   "C7h_OxirR6Q": {
    "titulo": "¿Qué harías con 65 días sin sol en Utqiaġvik?",
    "subida": "2026-12-05T00:29:12+00:00",
-   "vistas": 521,
+   "vistas": 525,
    "historial": [
     [
      "2026-12-05",
@@ -3474,6 +3498,10 @@
     [
      "2026-12-06",
      521
+    ],
+    [
+     "2026-12-07",
+     525
     ]
    ]
   },
@@ -3488,6 +3516,10 @@
     ],
     [
      "2026-12-06",
+     262
+    ],
+    [
+     "2026-12-07",
      262
     ]
    ]
@@ -3504,39 +3536,88 @@
     [
      "2026-12-06",
      300
+    ],
+    [
+     "2026-12-07",
+     300
     ]
    ]
   },
   "9iADzQW7V-4": {
    "titulo": "¿Cuán enorme fue la tormenta más ancha del planeta?",
    "subida": "2026-12-05T23:43:15+00:00",
-   "vistas": 436,
+   "vistas": 463,
    "historial": [
     [
      "2026-12-06",
      436
+    ],
+    [
+     "2026-12-07",
+     463
     ]
    ]
   },
   "AWErrYRa66A": {
    "titulo": "¿Por qué el rugido de 120 dB surge en la Bahía de Fundy?",
    "subida": "2026-12-05T17:52:09+00:00",
-   "vistas": 314,
+   "vistas": 316,
    "historial": [
     [
      "2026-12-06",
      314
+    ],
+    [
+     "2026-12-07",
+     316
     ]
    ]
   },
   "7y5ifOZRxa8": {
    "titulo": "¿Podrías sobrevivir a un tornado de 2,6 km?",
    "subida": "2026-12-05T15:01:02+00:00",
-   "vistas": 375,
+   "vistas": 379,
    "historial": [
     [
      "2026-12-06",
      375
+    ],
+    [
+     "2026-12-07",
+     379
+    ]
+   ]
+  },
+  "TvfN3K5cxKs": {
+   "titulo": "¿Qué haría una explosión de 5 gigatones en el anillo del lago Manicouagan?",
+   "subida": "2026-12-06T23:50:10+00:00",
+   "vistas": 381,
+   "historial": [
+    [
+     "2026-12-07",
+     381
+    ]
+   ]
+  },
+  "HemzFVf5aGo": {
+   "titulo": "¿Te mataría la radiación de Ramsar, Irán?",
+   "subida": "2026-12-06T17:45:34+00:00",
+   "vistas": 346,
+   "historial": [
+    [
+     "2026-12-07",
+     346
+    ]
+   ]
+  },
+  "Z6NhlneW0_M": {
+   "titulo": "¿Qué sismo liberó 2 500 000 bombas atómicas en 1960?",
+   "subida": "2026-12-06T14:58:58+00:00",
+   "vistas": 278,
+   "historial": [
+    [
+     "2026-12-07",
+     278
     ]
    ]
   }
