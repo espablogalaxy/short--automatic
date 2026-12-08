@@ -1,0 +1,59 @@
+{
+  "titulo": "¿Te quemaría Caño Cristales (pH 2) en segundos?",
+  "descripcion": "El Caño Cristales en Colombia tiene un pH entre dos y tres y sus colores aparecen solo tres meses al año. ¿Te atreverías a tocar sus aguas ácidas? #shorts #curiosidades #planeta #CañoCristales #ríoácido #Colombia",
+  "tags": [
+    "Caño Cristales",
+    "río ácido",
+    "pH 2",
+    "Colombia",
+    "Macarenia clavigera",
+    "río multicolor",
+    "Sierra de la Macarena",
+    "descubrimiento 1999",
+    "ríos extremos",
+    "fenómeno natural"
+  ],
+  "escenas": [
+    {
+      "texto": "Este río quemaría tu piel en segundos",
+      "prompt_imagen": "Close-up of Caño Cristales water with heat distortion, a hand reaching toward the surface, hyperrealistic photography, dramatic lighting, vivid colors, no text",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Se llama Caño Cristales, Macarena, Colombia",
+      "prompt_imagen": "Aerial view of Caño Cristales winding through the dense jungle of Sierra de la Macarena, Colombia, bright turquoise water, hyperrealistic photography",
+      "lugar_real": "Caño Cristales"
+    },
+    {
+      "texto": "pH entre dos y tres, extremadamente ácido",
+      "prompt_imagen": "Close-up of river water with a digital pH meter display showing 2.5, acidic bubbles rising, hyperrealistic photography, scientific detail",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Colores nacen de Macarenia clavigera",
+      "prompt_imagen": "Macarenia clavigera aquatic plants covering river rocks, displaying red, yellow, green and blue pigments, hyperrealistic photography, underwater perspective",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Solo visible 3 meses, nivel bajo",
+      "prompt_imagen": "Exposed riverbed of Caño Cristales during low water, vivid colored sections visible, calendar icons showing June to November, hyperrealistic photography",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Descubierto por Dr. Hernández en 1999",
+      "prompt_imagen": "Portrait of Dr. José Antonio Hernández in 1999 field gear, holding a notebook beside the river, tropical background, hyperrealistic photography",
+      "lugar_real": ""
+    },
+    {
+      "texto": "5 km de arco multicolor, agua ácida",
+      "prompt_imagen": "Aerial stretch of five kilometres of Caño Cristales showing bright multicolored water flowing over acidic rock formations, hyperrealistic photography",
+      "lugar_real": ""
+    },
+    {
+      "texto": "¿Te atreverías a tocarlo?",
+      "prompt_imagen": "Person standing at the riverbank of Caño Cristales, hand raised hesitantly, looking at the vivid water, hyperrealistic photography, no text",
+      "lugar_real": ""
+    }
+  ],
+  "modo": "fenomeno"
+}
