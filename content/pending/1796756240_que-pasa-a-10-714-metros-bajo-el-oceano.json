@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué pasa a 10 714 metros bajo el océano?",
+  "descripcion": "En 1995 el sonar reveló la Sirena Deep, la segunda fosa más profunda del planeta (10 714 m). Descubre por qué la presión, la oscuridad y la vida química la convierten en un lugar letal. ¿Te atreverías a descender allí? #shorts #curiosidades #planeta #SirenaDeep #océano #profundidad",
+  "tags": [
+    "Sirena Deep",
+    "Mariana Trench",
+    "deep sea pressure",
+    "10,714 meters",
+    "hydrothermal vent",
+    "snailfish",
+    "deep ocean",
+    "abyssal trench",
+    "1995 discovery",
+    "oceanography"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Qué ocurre a diez mil setecientos metros?",
+      "prompt_imagen": "Deep ocean trench at 10,700 meters depth, complete darkness, faint bioluminescent specks, ultra‑wide angle, hyperrealistic photography"
+    },
+    {
+      "texto": "Allí la presión supera mil atmósferas.",
+      "prompt_imagen": "Close‑up of a deep‑sea pressure gauge showing 1,000 atm, metal housing, dramatic lighting, hyperrealistic"
+    },
+    {
+      "texto": "Ese peso aplasta cualquier casco.",
+      "prompt_imagen": "Metal submarine hull crushed under extreme pressure, fragments scattered on seabed, hyperrealistic"
+    },
+    {
+      "texto": "Sin luz, solo criaturas químicas.",
+      "prompt_imagen": "Hydrothermal vent with glowing chemosynthetic bacteria and tube worms, total darkness except vent light, hyperrealistic"
+    },
+    {
+      "texto": "En 1995 descubrieron la Sirena Deep.",
+      "prompt_imagen": "Sonar mapping image of Sirena Deep with depth contour lines, research vessel in background, hyperrealistic",
+      "lugar_real": "Sirena Deep"
+    },
+    {
+      "texto": "Mide diez mil setecientos catorce metros.",
+      "prompt_imagen": "Digital depth scale overlay highlighting 10,714 m mark, ocean floor background, hyperrealistic"
+    },
+    {
+      "texto": "Los caracolidos viven a ocho mil.",
+      "prompt_imagen": "Snailfish (Pseudoliparis swirei) swimming near a vent at 8,000 m depth, hyperrealistic"
+    },
+    {
+      "texto": "¿Qué ocurre a diez mil setecientos metros?",
+      "prompt_imagen": "Same deep trench view as first scene, emphasizing abyssal darkness, hyperrealistic"
+    }
+  ],
+  "modo": "fenomeno"
+}
