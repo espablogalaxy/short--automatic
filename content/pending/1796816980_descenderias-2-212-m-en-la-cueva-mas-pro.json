@@ -1,0 +1,59 @@
+{
+  "titulo": "¿Descenderías 2 212 m en la cueva más profunda?",
+  "descripcion": "Veryovkina, en Georgia, alcanza 2 212 m, la cueva más profunda conocida. Una caída allí sería como lanzarse siete veces desde la Torre Eiffel. ¿Te atreverías a probarlo? #shorts #curiosidades #planeta #cavernas #record #georgia #espeleología",
+  "tags": [
+    "Veryovkina",
+    "deepest cave",
+    "cave record",
+    "Georgia",
+    "spelunking",
+    "2,212 meters",
+    "underground",
+    "extreme",
+    "cave depth",
+    "cavern"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Te atreverías a descender 2 212 metros bajo tierra?",
+      "prompt_imagen": "Entrada de la cueva Veryovkina en Georgia al atardecer, señal de peligro, estilo foto documental, iluminación tenue, sin personas",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Es la cueva más profunda del planeta",
+      "prompt_imagen": "Interior de una caverna profunda, paredes rocosas mojadas, linternas colgando, sensación de inmensidad, foto hiperrealista",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Veryovkina, Georgia, 2 212 m de abismo",
+      "prompt_imagen": "Vista interior de Veryovkina Cave mostrando una escala de profundidad marcada en la pared, foto profesional",
+      "lugar_real": "Veryovkina Cave"
+    },
+    {
+      "texto": "Una caída allí equivaldría a saltar",
+      "prompt_imagen": "Silhouette de una persona en caída libre dentro de la cueva, cuerda larga al fondo, foto realista",
+      "lugar_real": ""
+    },
+    {
+      "texto": "desde la Torre Eiffel siete veces",
+      "prompt_imagen": "Torre Eiffel vista desde abajo, con número siete superpuesto, foto realista, cielo claro",
+      "lugar_real": ""
+    },
+    {
+      "texto": "A esa presión, rocas pueden aplastarte",
+      "prompt_imagen": "Gran roca a punto de desprenderse sobre una cuerda, iluminación dramática, foto hiperrealista",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Los espeleólogos usan cuerdas de 10 km",
+      "prompt_imagen": "Espeleólogo sujetando una enorme cuerda enrollada, fondo de cueva profunda, foto documental",
+      "lugar_real": ""
+    },
+    {
+      "texto": "¿Te atreverías a descender 2 212 metros?",
+      "prompt_imagen": "Misma entrada de Veryovkina Cave con señal de advertencia al anochecer, foto realista",
+      "lugar_real": ""
+    }
+  ],
+  "modo": "record"
+}

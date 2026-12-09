@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Podrías vivir bajo 12 metros de lluvia al año?",
+  "descripcion": "Mawsynram, en la India, recibe 11 872 mm de lluvia cada año, la mayor cantidad del planeta. ¿Te atreverías a vivir bajo tanta agua? #shorts #curiosidades #planeta #Mawsynram #LluviaExtrema #India #recordmundial",
+  "tags": [
+    "Mawsynram",
+    "India",
+    "lluvia extrema",
+    "lugar más lluvioso",
+    "record de lluvia",
+    "habitantes",
+    "piscinas olímpicas",
+    "clima extremo",
+    "curiosidades",
+    "datos reales"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Te ahogarías bajo 12 metros de lluvia?",
+      "prompt_imagen": "Urban street flooded with knee-high water, heavy rain, dark sky, dramatic lighting, hyperrealistic photography"
+    },
+    {
+      "texto": "En un valle indio cae sin parar",
+      "prompt_imagen": "Lush green valley in Meghalaya, India, cloudy sky, misty atmosphere, hyperrealistic photograph"
+    },
+    {
+      "texto": "Mawsynram registra 11 872 mm al año",
+      "prompt_imagen": "Mawsynram village, India, traditional houses with thatched roofs, misty background, hyperrealistic photograph",
+      "lugar_real": "Mawsynram"
+    },
+    {
+      "texto": "Equivale a 4 800 piscinas olímpicas",
+      "prompt_imagen": "Aerial view of a field filled with thousands of Olympic-sized swimming pools, bright blue water, hyperrealistic photography"
+    },
+    {
+      "texto": "Viven allí más de 15 000 habitantes",
+      "prompt_imagen": "Crowded street in Mawsynram with many people in colorful clothing, wet pavement, hyperrealistic photograph"
+    },
+    {
+      "texto": "Los techos son de paja para drenar",
+      "prompt_imagen": "Traditional thatched roof houses under heavy rain, water flowing off roofs, hyperrealistic photography"
+    },
+    {
+      "texto": "Cada tormenta transforma la calle en lodazal",
+      "prompt_imagen": "Mawsynram muddy road after a storm, deep mud and standing water, hyperrealistic photograph"
+    },
+    {
+      "texto": "¿Podrías vivir bajo 12 metros de lluvia?",
+      "prompt_imagen": "Urban street flooded with knee-high water, continuous heavy rain, dark clouds, hyperrealistic photography"
+    }
+  ],
+  "modo": "record"
+}
