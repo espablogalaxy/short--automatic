@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T17:01:45.203376+00:00",
+ "actualizado": "2026-12-09T19:17:14.890178+00:00",
  "videos": {
   "WW2jNQKfemQ": {
    "titulo": "¿Qué lago alcanza 1 642 metros de profundidad?",
@@ -3518,6 +3518,10 @@
     [
      "2026-12-08",
      533
+    ],
+    [
+     "2026-12-09",
+     533
     ]
    ]
   },
@@ -3540,6 +3544,10 @@
     ],
     [
      "2026-12-08",
+     262
+    ],
+    [
+     "2026-12-09",
      262
     ]
    ]
@@ -3564,13 +3572,17 @@
     [
      "2026-12-08",
      301
+    ],
+    [
+     "2026-12-09",
+     301
     ]
    ]
   },
   "9iADzQW7V-4": {
    "titulo": "¿Cuán enorme fue la tormenta más ancha del planeta?",
    "subida": "2026-12-05T23:43:15+00:00",
-   "vistas": 471,
+   "vistas": 473,
    "historial": [
     [
      "2026-12-06",
@@ -3583,13 +3595,17 @@
     [
      "2026-12-08",
      471
+    ],
+    [
+     "2026-12-09",
+     473
     ]
    ]
   },
   "AWErrYRa66A": {
    "titulo": "¿Por qué el rugido de 120 dB surge en la Bahía de Fundy?",
    "subida": "2026-12-05T17:52:09+00:00",
-   "vistas": 317,
+   "vistas": 318,
    "historial": [
     [
      "2026-12-06",
@@ -3602,6 +3618,10 @@
     [
      "2026-12-08",
      317
+    ],
+    [
+     "2026-12-09",
+     318
     ]
    ]
   },
@@ -3621,6 +3641,10 @@
     [
      "2026-12-08",
      379
+    ],
+    [
+     "2026-12-09",
+     379
     ]
    ]
   },
@@ -3636,13 +3660,17 @@
     [
      "2026-12-08",
      380
+    ],
+    [
+     "2026-12-09",
+     380
     ]
    ]
   },
   "HemzFVf5aGo": {
    "titulo": "¿Te mataría la radiación de Ramsar, Irán?",
    "subida": "2026-12-06T17:45:34+00:00",
-   "vistas": 352,
+   "vistas": 362,
    "historial": [
     [
      "2026-12-07",
@@ -3651,13 +3679,17 @@
     [
      "2026-12-08",
      352
+    ],
+    [
+     "2026-12-09",
+     362
     ]
    ]
   },
   "Z6NhlneW0_M": {
    "titulo": "¿Qué sismo liberó 2 500 000 bombas atómicas en 1960?",
    "subida": "2026-12-06T14:58:58+00:00",
-   "vistas": 279,
+   "vistas": 283,
    "historial": [
     [
      "2026-12-07",
@@ -3666,39 +3698,88 @@
     [
      "2026-12-08",
      279
+    ],
+    [
+     "2026-12-09",
+     283
     ]
    ]
   },
   "M0DNn7mPzBc": {
    "titulo": "¿Un coche sobreviviría a 11 000 m de profundidad?",
    "subida": "2026-12-08T05:57:33+00:00",
-   "vistas": 292,
+   "vistas": 302,
    "historial": [
     [
      "2026-12-08",
      292
+    ],
+    [
+     "2026-12-09",
+     302
     ]
    ]
   },
   "SOxmeWpasrw": {
    "titulo": "¿Qué presión ejercerían 70 km de corteza bajo tus pies?",
    "subida": "2026-12-07T22:39:40+00:00",
-   "vistas": 243,
+   "vistas": 362,
    "historial": [
     [
      "2026-12-08",
      243
+    ],
+    [
+     "2026-12-09",
+     362
     ]
    ]
   },
   "dHUy_aBbjWc": {
    "titulo": "¿Qué habría provocado el meteoro de 20 m al impactar?",
    "subida": "2026-12-07T18:02:28+00:00",
-   "vistas": 332,
+   "vistas": 345,
    "historial": [
     [
      "2026-12-08",
      332
+    ],
+    [
+     "2026-12-09",
+     345
+    ]
+   ]
+  },
+  "GlhbKJMJfrc": {
+   "titulo": "¿Qué tan mortífero es el agujero de ozono de 27 millones km²?",
+   "subida": "2026-12-09T03:09:11+00:00",
+   "vistas": 169,
+   "historial": [
+    [
+     "2026-12-09",
+     169
+    ]
+   ]
+  },
+  "rPZMmRdy5ug": {
+   "titulo": "¿Podrías sobrevivir al terremoto de Valdivia, 9,5, de 1960?",
+   "subida": "2026-12-08T21:16:01+00:00",
+   "vistas": 275,
+   "historial": [
+    [
+     "2026-12-09",
+     275
+    ]
+   ]
+  },
+  "wGlfGCHuoXg": {
+   "titulo": "¿Sobrevivirías a 260 rayos por hora en el lago Catatumbo?",
+   "subida": "2026-12-08T17:31:20+00:00",
+   "vistas": 262,
+   "historial": [
+    [
+     "2026-12-09",
+     262
     ]
    ]
   }
