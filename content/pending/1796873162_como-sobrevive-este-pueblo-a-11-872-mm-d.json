@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Cómo sobrevive este pueblo a 11 872 mm de lluvia?",
+  "descripcion": "El pueblo de Mawsynram en India ostenta el récord Guinness del lugar habitado más lluvioso del planeta. ¿Soportarías vivir bajo un diluvio prácticamente constante? #shorts #curiosidades #planeta #meteorologia #lugaresdelmundo #india",
+  "tags": [
+    "Mawsynram",
+    "pueblo mas lluvioso del mundo",
+    "lluvia extrema",
+    "clima extremo",
+    "curiosidades del planeta",
+    "monzon",
+    "montes Khasi",
+    "puentes de raices vivas",
+    "geografia extrema",
+    "datos curiosos"
+  ],
+  "escenas": [
+    {
+      "texto": "Aquí caen doce mil litros de lluvia anuales.",
+      "prompt_imagen": "Vista cinematográfica en plano general de una aldea rodeada de colinas selváticas bajo un diluvio torrencial impresionante, lluvia densa cayendo sobre tejados de chapa, atmósfera húmeda y niebla densa, fotografía documental hiperrealista."
+    },
+    {
+      "texto": "Es el pueblo más húmedo del planeta.",
+      "prompt_imagen": "Calles empapadas de la aldea de Mawsynram con residentes locales caminando bajo capuchones tradicionales de bambú llamados knup, agua fluyendo en cascada por los senderos empedrados, fotografía de National Geographic, ángulo medio.",
+      "lugar_real": "Mawsynram"
+    },
+    {
+      "texto": "Las nubes del monzón quedan totalmente atrapadas.",
+      "prompt_imagen": "Impresionante vista aérea de densas nubes oscuras de monzón acumulándose y chocando violentamente contra una cordillera verde y escarpada, iluminación dramática de tormenta, fotografía de dron de alta resolución."
+    },
+    {
+      "texto": "Chocan contra las montañas Khasi sin salida.",
+      "prompt_imagen": "Vista en contrapicado de las montañas Khasi cubiertas de vegetación selvática densa y envueltas en espesa neblina mientras caen cortinas verticales masivas de agua de lluvia torrencial, hiperrealista."
+    },
+    {
+      "texto": "Cualquier puente de madera se pudre rápidamente.",
+      "prompt_imagen": "Primer plano detallado de una estructura de madera rústica colapsada y cubierta de moho y hongos negros por la humedad extrema en medio de la selva tropical lluviosa, realismo fotográfico nítido."
+    },
+    {
+      "texto": "Por eso crearon puentes con raíces vivas.",
+      "prompt_imagen": "Impresionante puente natural de raíces vivas de higuera trenzadas sobre un río caudaloso en la jungla de Meghalaya, rodeado de niebla y vegetación exuberante, fotografía cinematográfica documental."
+    },
+    {
+      "texto": "Los árboles crecen fortaleciéndose con el agua.",
+      "prompt_imagen": "Plano detalle de gruesas raíces de Ficus elastica entrelazadas firmemente como cables de acero sobre rocas mojadas en un bosque tropical lluvioso, texturas húmedas hiperrealistas."
+    },
+    {
+      "texto": "¿Aguantarías vivir doce mil litros de lluvia?",
+      "prompt_imagen": "Vista panorámica dramática de la aldea india entre montañas verdes con una cortina colosal de lluvia cayendo en el horizonte durante el monzón, iluminación crepuscular suave y melancólica."
+    }
+  ],
+  "modo": "fenomeno"
+}

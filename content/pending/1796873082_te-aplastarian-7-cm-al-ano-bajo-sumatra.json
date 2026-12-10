@@ -1,0 +1,53 @@
+{
+  "titulo": "¿Te aplastarían 7 cm al año bajo Sumatra?",
+  "descripcion": "La placa Indo‑Australiana se hunde bajo Eurasia a siete centímetros por año, provocando el tsunami del 2004 que causó más de 230 000 muertes. ¿Te atreverías a pisar ese suelo? #shorts #curiosidades #planeta #tectonica #tsunami #Sumatra",
+  "tags": [
+    "placa tectónica",
+    "subducción",
+    "Sumatra",
+    "tsunami 2004",
+    "Indo-Australiana",
+    "Eurasia",
+    "sismo",
+    "geología",
+    "tectónica de placas",
+    "deslizamiento",
+    "catástrofe natural"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Te aplastarían siete centímetros al año?",
+      "prompt_imagen": "Close-up of soil surface with a ruler marking seven centimeters, dramatic lighting, hyperrealistic"
+    },
+    {
+      "texto": "Es la placa Indo‑Australiana bajo Eurasia",
+      "prompt_imagen": "World map highlighting Indo-Australian Plate sliding under Eurasian Plate, satellite view, hyperrealistic"
+    },
+    {
+      "texto": "Se hunde siete centímetros cada año",
+      "prompt_imagen": "3D illustration of tectonic plate arrows moving seven centimeters per year, realistic shading, hyperrealistic"
+    },
+    {
+      "texto": "En Sumatra, a treinta kilómetros de profundidad",
+      "prompt_imagen": "Aerial view of the Sunda Trench off Sumatra, deep blue water, steep underwater slope, hyperrealistic",
+      "lugar_real": "Sunda Trench"
+    },
+    {
+      "texto": "Ese deslizamiento provocó el tsunami de 2004",
+      "prompt_imagen": "Massive tsunami wave crashing into Sumatra coast, dark clouds, towering water wall, hyperrealistic"
+    },
+    {
+      "texto": "Causó más de doscientos treinta mil muertes",
+      "prompt_imagen": "Crowded beach with memorial candles after 2004 tsunami, somber atmosphere, hyperrealistic"
+    },
+    {
+      "texto": "Si estuvieras allí, el suelo desaparecería",
+      "prompt_imagen": "Person standing on cracking ground as earth sinks, dramatic perspective, hyperrealistic"
+    },
+    {
+      "texto": "¿Te aplastarían siete centímetros al año?",
+      "prompt_imagen": "Close-up of soil surface with a ruler marking seven centimeters, dramatic lighting, hyperrealistic"
+    }
+  ],
+  "modo": "fenomeno"
+}
