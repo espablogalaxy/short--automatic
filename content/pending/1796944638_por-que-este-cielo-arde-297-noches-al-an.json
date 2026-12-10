@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué este cielo arde 297 noches al año?",
+  "descripcion": "El relámpago del Catatumbo convierte las noches de este lago en una tormenta casi perpetua con récord mundial de descargas. ¿Soportarías vivir bajo una tormenta interminable? #shorts #curiosidades #planeta #meteorologia #venezuela #naturaleza",
+  "tags": [
+    "relampago del catatumbo",
+    "lago de maracaibo",
+    "tormenta electrica",
+    "rayos catatumbo",
+    "fenomenos atmosfericos",
+    "curiosidades del planeta",
+    "record guinness rayos",
+    "lugares extremos tierra",
+    "ciencia de la tierra",
+    "maravillas naturales"
+  ],
+  "escenas": [
+    {
+      "texto": "Imagina un cielo que nunca se apaga.",
+      "prompt_imagen": "Fotografía cinematográfica nocturna de una masa colosal de nubes de tormenta iluminadas desde su interior por destellos eléctricos sobre el horizonte oscuro de un lago sereno."
+    },
+    {
+      "texto": "Aquí caen miles de rayos cada noche.",
+      "prompt_imagen": "Múltiples relámpagos reales ramificándose simultáneamente a través de un cielo nocturno morado oscuro, reflejándose en aguas en calma."
+    },
+    {
+      "texto": "Las tormentas duran hasta diez horas seguidas.",
+      "prompt_imagen": "Plano general de una tormenta eléctrica constante sobre una ciénaga tropical durante la noche, con densos cumulonimbos iluminados en tonos azules y púrpuras."
+    },
+    {
+      "texto": "Deja doscientos cincuenta rayos por kilómetro cuadrado.",
+      "prompt_imagen": "Fotografía de larga exposición capturando decenas de rayos cayendo sobre una planicie de agua oscura, mostrando la densidad del impacto atmosférico."
+    },
+    {
+      "texto": "Los navegantes lo usaban como faro natural.",
+      "prompt_imagen": "Un velero antiguo navegando de noche en aguas tranquilas, guiándose por el resplandor constante de relámpagos lejanos en el horizonte."
+    },
+    {
+      "texto": "Ocurre sobre las aguas del lago Maracaibo.",
+      "prompt_imagen": "Vista aérea al atardecer del lago de Maracaibo en Venezuela, con palafitos de pescadores sobre el agua y gigantescas nubes de tormenta formándose al fondo.",
+      "lugar_real": "Lake Maracaibo"
+    },
+    {
+      "texto": "El Catatumbo ruge doscientas noventa noches anuales.",
+      "prompt_imagen": "Fotografía documental realista de la desembocadura del río Catatumbo de noche, con una tormenta eléctrica masiva iluminando la selva y el agua."
+    },
+    {
+      "texto": "Por eso este cielo nunca se apaga.",
+      "prompt_imagen": "Primer plano de un destello eléctrico cegador iluminando las nubes sobre el agua oscura antes de volver a la penumbra nocturna."
+    }
+  ],
+  "modo": "lugar"
+}

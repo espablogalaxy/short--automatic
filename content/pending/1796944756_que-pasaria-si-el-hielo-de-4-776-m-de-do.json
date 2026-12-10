@@ -1,0 +1,54 @@
+{
+  "titulo": "¿Qué pasaría si el hielo de 4 776 m de Dome A se fundiera?",
+  "descripcion": "El glaciar Dome A en la Antártida tiene 4 776 m de espesor, suficiente para elevar el nivel del mar 58 m si se derritiera. ¿Te atreves a imaginar costas bajo agua? #shorts #curiosidades #planeta #glaciar #Antártida #nivelDelMar #cambioClimático",
+  "tags": [
+    "Dome A",
+    "Antártida",
+    "glaciar más grueso",
+    "espesor hielo",
+    "nivel del mar",
+    "cambio climático",
+    "curiosidades",
+    "shorts",
+    "planeta",
+    "geografía"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Qué sucedería si desapareciera este hielo?",
+      "prompt_imagen": "Vista aérea de la enorme capa de hielo de Dome A en la Antártida, horizonte blanco, cielo azul, textura de nieve y hielo",
+      "lugar_real": "Dome A"
+    },
+    {
+      "texto": "En Dome A, Antártida, hay 4 776 m",
+      "prompt_imagen": "Mapa topográfico resaltando Dome A con la medida de 4 776 metros de espesor de hielo, vista satelital",
+      "lugar_real": "Dome A"
+    },
+    {
+      "texto": "Casi veinte veces la Torre de Cristal",
+      "prompt_imagen": "Comparación visual: la Torre de Cristal de Madrid al lado de una columna de hielo de 4 776 metros, escala superpuesta",
+      "lugar_real": "Torre de Cristal"
+    },
+    {
+      "texto": "Equivale a mil quinientas piscinas olímpicas",
+      "prompt_imagen": "Pila de mil quinientas piscinas olímpicas alineadas, vista aérea, mostrando su altura equivalente al hielo"
+    },
+    {
+      "texto": "Contiene el 10 % del agua dulce",
+      "prompt_imagen": "Globo terráqueo resaltando la Antártida con un icono que indica el 10 % del agua dulce almacenado"
+    },
+    {
+      "texto": "Si se funde, el nivel sube 58 m",
+      "prompt_imagen": "Mapa costero mundial con zonas inundadas marcadas, nivel del mar subiendo 58 metros"
+    },
+    {
+      "texto": "Ese derretimiento tardaría milenios en ocurrir",
+      "prompt_imagen": "Cronología visual de miles de años mostrando capas de hielo acumulándose lentamente"
+    },
+    {
+      "texto": "¿Te atreves a imaginar costas bajo agua?",
+      "prompt_imagen": "Costas europeas sumergidas bajo agua, ciudades costeras bajo olas, vista panorámica"
+    }
+  ],
+  "modo": "record"
+}

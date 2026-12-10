@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué el aire subió 27 °C en dos minutos?",
+  "descripcion": "En 1943, la localidad de Spearfish registró el cambio de temperatura más rápido de la historia debido al efecto de un viento Chinook extremo. ¿Soportarías un cambio térmico tan repentino? #shorts #curiosidades #planeta #meteorologia #ciencia #clima",
+  "tags": [
+    "viento chinook",
+    "efecto foehn",
+    "spearfish",
+    "meteorologia extrema",
+    "cambio de temperatura record",
+    "fenomenos atmosfericos",
+    "curiosidades climaticas",
+    "record meteorologico",
+    "ciencia de la atmosfera",
+    "vientos catabaticos"
+  ],
+  "escenas": [
+    {
+      "texto": "Subió veintisiete grados en solo dos minutos.",
+      "prompt_imagen": "Macro close-up shot of an outdoor vintage thermometer needle rising dramatically in cold winter lighting, hyper-realistic, documentary photography"
+    },
+    {
+      "texto": "Ocurrió en Spearfish a veinte bajo cero.",
+      "prompt_imagen": "Panoramic aerial view of Spearfish town in South Dakota covered in deep snow and ice, sharp morning winter light, cinematic 8k photograph",
+      "lugar_real": "Spearfish, South Dakota"
+    },
+    {
+      "texto": "Los parabrisas de los coches estallaron repentinamente.",
+      "prompt_imagen": "Close-up photograph of a vintage 1940s car windshield suddenly cracking from extreme thermal shock, ice melting rapidly on the glass"
+    },
+    {
+      "texto": "El hielo urbano desapareció en segundos.",
+      "prompt_imagen": "Time-lapse style high-speed photograph of thick street ice violently melting into steam and flowing water along asphalt roads"
+    },
+    {
+      "texto": "Un viento feroz bajó desde las montañas.",
+      "prompt_imagen": "Wide cinematic shot of strong turbulent wind currents rushing down pine-covered mountain slopes of the Black Hills into the valley"
+    },
+    {
+      "texto": "Al descender a gran velocidad, se comprimió.",
+      "prompt_imagen": "Realistic landscape view of dense heavy air plunging down steep granite cliffs into a low plain, intense atmospheric distortion visible"
+    },
+    {
+      "texto": "Esa brutal presión disparó la temperatura atmosférica.",
+      "prompt_imagen": "Dramatic photograph of warm dry air wave clearing snow cover across a winter plain, golden sunlight piercing through turbulent clouds"
+    },
+    {
+      "texto": "Así subió veintisiete grados en dos minutos.",
+      "prompt_imagen": "Extreme close-up of a bronze outdoor weather station thermometer surrounded by dripping melting icicles in brilliant warm sunshine"
+    }
+  ],
+  "modo": "fenomeno"
+}

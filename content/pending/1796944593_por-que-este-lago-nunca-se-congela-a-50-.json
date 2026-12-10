@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué este lago nunca se congela a –50 °C?",
+  "descripcion": "En los valles secos de la Antártida, el estanque Don Juan jamás se hace hielo gracias a su descomunal concentración de sales. ¿Conocías este rincón tan extremo del planeta? #shorts #curiosidades #planeta #antartida #ciencia #geologia",
+  "tags": [
+    "lago Don Juan",
+    "Don Juan Pond",
+    "lagos del mundo",
+    "Antartida misterios",
+    "ciencia de la tierra",
+    "fenomenos naturales",
+    "curiosidades del planeta",
+    "agua salada",
+    "frio extremo",
+    "geologia curiosa"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Cómo sobrevive líquido a cincuenta bajo cero?",
+      "prompt_imagen": "Fotografía cinematográfica de agua líquida oscura y densa ondeando en primer plano, rodeada de suelo rocoso congelado con escarcha polar bajo una luz tenue y gélida."
+    },
+    {
+      "texto": "Cualquier otro lago sería un bloque congelado.",
+      "prompt_imagen": "Plano general de un inmenso glaciar antártico agrietado, hielo azulado masivo y sólido extendiéndose hacia el horizonte bajo un cielo invernal nublado."
+    },
+    {
+      "texto": "Es Don Juan, un lago totalmente antártico.",
+      "prompt_imagen": "Vista aérea documental del estanque Don Juan en los Valles Secos de la Antártida, una masa de agua líquida poco profunda en un valle rocoso sin nieve.",
+      "lugar_real": "Don Juan Pond"
+    },
+    {
+      "texto": "El aire gélido congela todo al instante.",
+      "prompt_imagen": "Paisaje desértico polar donde el viento helado levanta partículas de hielo sobre rocas marrones desnudas en una atmósfera gélida implacable."
+    },
+    {
+      "texto": "Pero su agua oculta una química brutal.",
+      "prompt_imagen": "Detalle macro de la superficie del agua viscosa y oscura del lago, con orillas salinas cristalizadas brillando bajo el sol polar bajo."
+    },
+    {
+      "texto": "Contiene doce veces la sal del océano.",
+      "prompt_imagen": "Gruesas costras blancas de sal pura y minerales cristalizados en la orilla pedregosa del lago antártico, textura nítida y realista."
+    },
+    {
+      "texto": "El cloruro de calcio evita la congelación.",
+      "prompt_imagen": "Toma a ras de suelo mostrando el agua saturada de minerales que fluye lentamente entre piedras con escarcha blanca sin llegar a formar hielo."
+    },
+    {
+      "texto": "Así se mantiene este lago sin congelar.",
+      "prompt_imagen": "Vista panorámica crepuscular del estanque Don Juan reflejando las montañas escarpadas de la Antártida bajo un cielo polar violeta y dorado."
+    }
+  ],
+  "modo": "fenomeno"
+}
