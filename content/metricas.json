@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T19:17:14.890178+00:00",
+ "actualizado": "2026-12-10T21:13:03.608083+00:00",
  "videos": {
   "WW2jNQKfemQ": {
    "titulo": "¿Qué lago alcanza 1 642 metros de profundidad?",
@@ -3599,6 +3599,10 @@
     [
      "2026-12-09",
      473
+    ],
+    [
+     "2026-12-10",
+     473
     ]
    ]
   },
@@ -3622,13 +3626,17 @@
     [
      "2026-12-09",
      318
+    ],
+    [
+     "2026-12-10",
+     318
     ]
    ]
   },
   "7y5ifOZRxa8": {
    "titulo": "¿Podrías sobrevivir a un tornado de 2,6 km?",
    "subida": "2026-12-05T15:01:02+00:00",
-   "vistas": 379,
+   "vistas": 380,
    "historial": [
     [
      "2026-12-06",
@@ -3645,6 +3653,10 @@
     [
      "2026-12-09",
      379
+    ],
+    [
+     "2026-12-10",
+     380
     ]
    ]
   },
@@ -3663,6 +3675,10 @@
     ],
     [
      "2026-12-09",
+     380
+    ],
+    [
+     "2026-12-10",
      380
     ]
    ]
@@ -3683,13 +3699,17 @@
     [
      "2026-12-09",
      362
+    ],
+    [
+     "2026-12-10",
+     362
     ]
    ]
   },
   "Z6NhlneW0_M": {
    "titulo": "¿Qué sismo liberó 2 500 000 bombas atómicas en 1960?",
    "subida": "2026-12-06T14:58:58+00:00",
-   "vistas": 283,
+   "vistas": 284,
    "historial": [
     [
      "2026-12-07",
@@ -3702,13 +3722,17 @@
     [
      "2026-12-09",
      283
+    ],
+    [
+     "2026-12-10",
+     284
     ]
    ]
   },
   "M0DNn7mPzBc": {
    "titulo": "¿Un coche sobreviviría a 11 000 m de profundidad?",
    "subida": "2026-12-08T05:57:33+00:00",
-   "vistas": 302,
+   "vistas": 303,
    "historial": [
     [
      "2026-12-08",
@@ -3717,13 +3741,17 @@
     [
      "2026-12-09",
      302
+    ],
+    [
+     "2026-12-10",
+     303
     ]
    ]
   },
   "SOxmeWpasrw": {
    "titulo": "¿Qué presión ejercerían 70 km de corteza bajo tus pies?",
    "subida": "2026-12-07T22:39:40+00:00",
-   "vistas": 362,
+   "vistas": 381,
    "historial": [
     [
      "2026-12-08",
@@ -3732,13 +3760,17 @@
     [
      "2026-12-09",
      362
+    ],
+    [
+     "2026-12-10",
+     381
     ]
    ]
   },
   "dHUy_aBbjWc": {
    "titulo": "¿Qué habría provocado el meteoro de 20 m al impactar?",
    "subida": "2026-12-07T18:02:28+00:00",
-   "vistas": 345,
+   "vistas": 348,
    "historial": [
     [
      "2026-12-08",
@@ -3747,39 +3779,88 @@
     [
      "2026-12-09",
      345
+    ],
+    [
+     "2026-12-10",
+     348
     ]
    ]
   },
   "GlhbKJMJfrc": {
    "titulo": "¿Qué tan mortífero es el agujero de ozono de 27 millones km²?",
    "subida": "2026-12-09T03:09:11+00:00",
-   "vistas": 169,
+   "vistas": 373,
    "historial": [
     [
      "2026-12-09",
      169
+    ],
+    [
+     "2026-12-10",
+     373
     ]
    ]
   },
   "rPZMmRdy5ug": {
    "titulo": "¿Podrías sobrevivir al terremoto de Valdivia, 9,5, de 1960?",
    "subida": "2026-12-08T21:16:01+00:00",
-   "vistas": 275,
+   "vistas": 287,
    "historial": [
     [
      "2026-12-09",
      275
+    ],
+    [
+     "2026-12-10",
+     287
     ]
    ]
   },
   "wGlfGCHuoXg": {
    "titulo": "¿Sobrevivirías a 260 rayos por hora en el lago Catatumbo?",
    "subida": "2026-12-08T17:31:20+00:00",
-   "vistas": 262,
+   "vistas": 277,
    "historial": [
     [
      "2026-12-09",
      262
+    ],
+    [
+     "2026-12-10",
+     277
+    ]
+   ]
+  },
+  "uG30Ni_8Z9U": {
+   "titulo": "¿Por qué esta ciudad tiene 72.000 toneladas de diamantes?",
+   "subida": "2026-12-10T07:18:35+00:00",
+   "vistas": 0,
+   "historial": [
+    [
+     "2026-12-10",
+     0
+    ]
+   ]
+  },
+  "trFPdexp2WM": {
+   "titulo": "¿Por qué mil barcos se pudren en el desierto?",
+   "subida": "2026-12-09T23:58:59+00:00",
+   "vistas": 0,
+   "historial": [
+    [
+     "2026-12-10",
+     0
+    ]
+   ]
+  },
+  "J107MjtxW38": {
+   "titulo": "¿Podrías sobrevivir al rugido de 180 dB a 5 000 km?",
+   "subida": "2026-12-09T19:48:28+00:00",
+   "vistas": 308,
+   "historial": [
+    [
+     "2026-12-10",
+     308
     ]
    ]
   }
