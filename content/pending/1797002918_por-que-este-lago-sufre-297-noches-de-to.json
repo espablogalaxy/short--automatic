@@ -1,0 +1,58 @@
+{
+  "titulo": "¿Por qué este lago sufre 297 noches de tormenta?",
+  "descripcion": "El relámpago del Catatumbo convierte este rincón de la Tierra en la capital mundial de los rayos, con una actividad eléctrica casi continua. ¿Soportarías vivir bajo una tormenta interminable? #shorts #curiosidades #planeta #meteorologia #naturaleza #ciencia",
+  "tags": [
+    "relampago del catatumbo",
+    "lago de maracaibo",
+    "rayos y tormentas",
+    "record guinness tierra",
+    "curiosidades del planeta",
+    "fenomenos naturales extremos",
+    "ciencia de la tierra",
+    "tormenta electrica",
+    "datos del planeta"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Por qué este cielo arde sin descanso?",
+      "prompt_imagen": "Vista nocturna de un cielo oscuro desgarrado por múltiples relámpagos continuos sobre aguas oscuras, dramatismo fotográfico, estilo National Geographic, sin personas ni texto.",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Soporta doscientas noventa y siete noches tormentosas.",
+      "prompt_imagen": "Fotografía panorámica nocturna de un horizonte cubierto de gigantescas nubes cumulonimbus iluminadas por dentro por relámpagos morados sobre el agua, hiperrealista.",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Descarga un millón seiscientos mil rayos.",
+      "prompt_imagen": "Larga exposición fotográfica nocturna capturando decenas de rayos bifurcados cayendo sobre una masa de agua tropical con reflejos intensos, calidad documental 8k.",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Son doscientos cincuenta por kilómetro cuadrado.",
+      "prompt_imagen": "Primer plano cinematográfico nocturno de un potente relámpago impactando directamente en la superficie de un lago en calma, levantando vapor iluminado.",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Lanza cuarenta relámpagos por cada minuto.",
+      "prompt_imagen": "Fotografía de alta velocidad captando una ráfaga continua de rayos violáceos entrecruzándose en una nube de tormenta masiva en plena noche.",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Supera trescientas veces la media terrestre.",
+      "prompt_imagen": "Vista aérea nocturna de la selva tropical oscura contrastando con una gigantesca cúpula de nubes encendida por constante actividad eléctrica, fotografía de satélite realista.",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Ocurre solo en el lago Maracaibo.",
+      "prompt_imagen": "Fotografía documental crepuscular de la desembocadura fluvial en el lago de Maracaibo con siluetas de palafitos y una imponente tormenta de fondo, nítida y natural.",
+      "lugar_real": "Lake Maracaibo"
+    },
+    {
+      "texto": "Donde el cielo arde sin descanso.",
+      "prompt_imagen": "Silueta oscura de la vegetación costera contra un cielo nocturno completamente iluminado por el resplandor blanco y azul de relámpagos incesantes, cine 4k.",
+      "lugar_real": ""
+    }
+  ],
+  "modo": "record"
+}

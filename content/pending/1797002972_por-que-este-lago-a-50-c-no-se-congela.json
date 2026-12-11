@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué este lago a –50 °C no se congela?",
+  "descripcion": "En el desierto helado de la Antártida existe un lago tan extremo que desafía al hielo polar. ¿Te atreverías a tocar un agua a esa temperatura? #shorts #curiosidades #planeta #antartida #lagos #ciencia",
+  "tags": [
+    "don juan pond",
+    "lago mas salado",
+    "antartida curiosidades",
+    "record del mundo",
+    "curiosidades del planeta",
+    "lagos extraños",
+    "ciencia extrema",
+    "agua que no se congela",
+    "geografia extrema",
+    "datos curiosos"
+  ],
+  "escenas": [
+    {
+      "texto": "A cincuenta bajo cero jamás se congela.",
+      "prompt_imagen": "Cinematic close-up shot of dark, thick liquid water gently rippling among snow-dusted polar rocks, freezing cold mist rising, harsh winter light, hyperrealistic documentary style."
+    },
+    {
+      "texto": "Rodeado de hielo antártico, el valle impresiona.",
+      "prompt_imagen": "Wide cinematic shot of the McMurdo Dry Valleys in Antarctica, barren brown gravel landscape surrounded by giant glacier-capped mountains, crisp polar sunlight."
+    },
+    {
+      "texto": "Cualquier agua dulce aquí sería roca pura.",
+      "prompt_imagen": "A transparent glass filled with solid, cracked frozen ice resting on an icy polar stone, frost clinging to the glass, harsh sub-zero atmosphere, realistic photo."
+    },
+    {
+      "texto": "Pero la laguna Don Juan sigue líquida.",
+      "prompt_imagen": "High aerial documentary view of Don Juan Pond, a shallow dark liquid body of water nestled in a dry, rocky Antarctic canyon with patches of snow.",
+      "lugar_real": "Don Juan Pond"
+    },
+    {
+      "texto": "Contiene una concentración brutal de sales minerales.",
+      "prompt_imagen": "Close-up shot of heavy white salt and calcium chloride crusts glittering around the wet rocky shore of a polar lake, sharp macro details, cinematic lighting."
+    },
+    {
+      "texto": "Alcanza un cuarenta y cuatro por ciento.",
+      "prompt_imagen": "Detailed scientific macro view of dense, oily-textured hypersaline brine water moving slowly over pale mineral sediments, clear realistic lighting."
+    },
+    {
+      "texto": "Equivale a doce saleros por cada vaso.",
+      "prompt_imagen": "Realistic studio photograph of a single glass of water surrounded by twelve classic glass salt shakers pouring heaps of white salt, dramatic tabletop lighting."
+    },
+    {
+      "texto": "Y a cincuenta bajo cero, jamás congela.",
+      "prompt_imagen": "Breathtaking wide landscape of Don Juan Pond during an Antarctic twilight, dark unfrozen liquid mirror reflecting a freezing purple sky, snowbanks around the shore."
+    }
+  ],
+  "modo": "record"
+}
