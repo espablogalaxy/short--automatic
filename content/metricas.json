@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T21:13:03.608083+00:00",
+ "actualizado": "2026-12-11T22:16:46.857509+00:00",
  "videos": {
   "WW2jNQKfemQ": {
    "titulo": "¿Qué lago alcanza 1 642 metros de profundidad?",
@@ -3680,6 +3680,10 @@
     [
      "2026-12-10",
      380
+    ],
+    [
+     "2026-12-11",
+     380
     ]
    ]
   },
@@ -3703,13 +3707,17 @@
     [
      "2026-12-10",
      362
+    ],
+    [
+     "2026-12-11",
+     362
     ]
    ]
   },
   "Z6NhlneW0_M": {
    "titulo": "¿Qué sismo liberó 2 500 000 bombas atómicas en 1960?",
    "subida": "2026-12-06T14:58:58+00:00",
-   "vistas": 284,
+   "vistas": 285,
    "historial": [
     [
      "2026-12-07",
@@ -3726,6 +3734,10 @@
     [
      "2026-12-10",
      284
+    ],
+    [
+     "2026-12-11",
+     285
     ]
    ]
   },
@@ -3744,6 +3756,10 @@
     ],
     [
      "2026-12-10",
+     303
+    ],
+    [
+     "2026-12-11",
      303
     ]
    ]
@@ -3764,6 +3780,10 @@
     [
      "2026-12-10",
      381
+    ],
+    [
+     "2026-12-11",
+     381
     ]
    ]
   },
@@ -3783,13 +3803,17 @@
     [
      "2026-12-10",
      348
+    ],
+    [
+     "2026-12-11",
+     348
     ]
    ]
   },
   "GlhbKJMJfrc": {
    "titulo": "¿Qué tan mortífero es el agujero de ozono de 27 millones km²?",
    "subida": "2026-12-09T03:09:11+00:00",
-   "vistas": 373,
+   "vistas": 384,
    "historial": [
     [
      "2026-12-09",
@@ -3798,13 +3822,17 @@
     [
      "2026-12-10",
      373
+    ],
+    [
+     "2026-12-11",
+     384
     ]
    ]
   },
   "rPZMmRdy5ug": {
    "titulo": "¿Podrías sobrevivir al terremoto de Valdivia, 9,5, de 1960?",
    "subida": "2026-12-08T21:16:01+00:00",
-   "vistas": 287,
+   "vistas": 296,
    "historial": [
     [
      "2026-12-09",
@@ -3813,13 +3841,17 @@
     [
      "2026-12-10",
      287
+    ],
+    [
+     "2026-12-11",
+     296
     ]
    ]
   },
   "wGlfGCHuoXg": {
    "titulo": "¿Sobrevivirías a 260 rayos por hora en el lago Catatumbo?",
    "subida": "2026-12-08T17:31:20+00:00",
-   "vistas": 277,
+   "vistas": 278,
    "historial": [
     [
      "2026-12-09",
@@ -3828,6 +3860,10 @@
     [
      "2026-12-10",
      277
+    ],
+    [
+     "2026-12-11",
+     278
     ]
    ]
   },
@@ -3838,6 +3874,10 @@
    "historial": [
     [
      "2026-12-10",
+     0
+    ],
+    [
+     "2026-12-11",
      0
     ]
    ]
@@ -3850,6 +3890,10 @@
     [
      "2026-12-10",
      0
+    ],
+    [
+     "2026-12-11",
+     0
     ]
    ]
   },
@@ -3861,6 +3905,43 @@
     [
      "2026-12-10",
      308
+    ],
+    [
+     "2026-12-11",
+     308
+    ]
+   ]
+  },
+  "n3ERdgVQO3g": {
+   "titulo": "¿Qué desastre movió la Tierra 20 metros en Chile?",
+   "subida": "2026-12-11T08:50:16+00:00",
+   "vistas": 3,
+   "historial": [
+    [
+     "2026-12-11",
+     3
+    ]
+   ]
+  },
+  "uPOH1iWAfn0": {
+   "titulo": "¿Qué te mataría en 0,1 s al caer en el Meteor Cráter?",
+   "subida": "2026-12-11T02:27:18+00:00",
+   "vistas": 0,
+   "historial": [
+    [
+     "2026-12-11",
+     0
+    ]
+   ]
+  },
+  "S_VIJU2XY2s": {
+   "titulo": "¿Por qué los cristales de Naica miden hasta 12 metros?",
+   "subida": "2026-12-10T21:44:27+00:00",
+   "vistas": 1,
+   "historial": [
+    [
+     "2026-12-11",
+     1
     ]
    ]
   }
