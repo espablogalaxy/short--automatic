@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T22:16:46.857509+00:00",
+ "actualizado": "2026-12-12T20:58:31.282934+00:00",
  "videos": {
   "WW2jNQKfemQ": {
    "titulo": "¿Qué lago alcanza 1 642 metros de profundidad?",
@@ -3761,13 +3761,17 @@
     [
      "2026-12-11",
      303
+    ],
+    [
+     "2026-12-12",
+     303
     ]
    ]
   },
   "SOxmeWpasrw": {
    "titulo": "¿Qué presión ejercerían 70 km de corteza bajo tus pies?",
    "subida": "2026-12-07T22:39:40+00:00",
-   "vistas": 381,
+   "vistas": 382,
    "historial": [
     [
      "2026-12-08",
@@ -3784,6 +3788,10 @@
     [
      "2026-12-11",
      381
+    ],
+    [
+     "2026-12-12",
+     382
     ]
    ]
   },
@@ -3807,13 +3815,17 @@
     [
      "2026-12-11",
      348
+    ],
+    [
+     "2026-12-12",
+     348
     ]
    ]
   },
   "GlhbKJMJfrc": {
    "titulo": "¿Qué tan mortífero es el agujero de ozono de 27 millones km²?",
    "subida": "2026-12-09T03:09:11+00:00",
-   "vistas": 384,
+   "vistas": 383,
    "historial": [
     [
      "2026-12-09",
@@ -3826,6 +3838,10 @@
     [
      "2026-12-11",
      384
+    ],
+    [
+     "2026-12-12",
+     383
     ]
    ]
   },
@@ -3845,13 +3861,17 @@
     [
      "2026-12-11",
      296
+    ],
+    [
+     "2026-12-12",
+     296
     ]
    ]
   },
   "wGlfGCHuoXg": {
    "titulo": "¿Sobrevivirías a 260 rayos por hora en el lago Catatumbo?",
    "subida": "2026-12-08T17:31:20+00:00",
-   "vistas": 278,
+   "vistas": 277,
    "historial": [
     [
      "2026-12-09",
@@ -3864,6 +3884,10 @@
     [
      "2026-12-11",
      278
+    ],
+    [
+     "2026-12-12",
+     277
     ]
    ]
   },
@@ -3878,6 +3902,10 @@
     ],
     [
      "2026-12-11",
+     0
+    ],
+    [
+     "2026-12-12",
      0
     ]
    ]
@@ -3894,6 +3922,10 @@
     [
      "2026-12-11",
      0
+    ],
+    [
+     "2026-12-12",
+     0
     ]
    ]
   },
@@ -3909,17 +3941,25 @@
     [
      "2026-12-11",
      308
+    ],
+    [
+     "2026-12-12",
+     308
     ]
    ]
   },
   "n3ERdgVQO3g": {
    "titulo": "¿Qué desastre movió la Tierra 20 metros en Chile?",
    "subida": "2026-12-11T08:50:16+00:00",
-   "vistas": 3,
+   "vistas": 6,
    "historial": [
     [
      "2026-12-11",
      3
+    ],
+    [
+     "2026-12-12",
+     6
     ]
    ]
   },
@@ -3931,17 +3971,58 @@
     [
      "2026-12-11",
      0
+    ],
+    [
+     "2026-12-12",
+     0
     ]
    ]
   },
   "S_VIJU2XY2s": {
    "titulo": "¿Por qué los cristales de Naica miden hasta 12 metros?",
    "subida": "2026-12-10T21:44:27+00:00",
-   "vistas": 1,
+   "vistas": 3,
    "historial": [
     [
      "2026-12-11",
      1
+    ],
+    [
+     "2026-12-12",
+     3
+    ]
+   ]
+  },
+  "m7d8r4D47B8": {
+   "titulo": "¿Aplastaría 220 atm a un submarino en Krubera?",
+   "subida": "2026-12-12T09:04:03+00:00",
+   "vistas": 0,
+   "historial": [
+    [
+     "2026-12-12",
+     0
+    ]
+   ]
+  },
+  "sqSkYp1OG24": {
+   "titulo": "¿Qué le ocurre a tu cuerpo a 7 235 m bajo el océano?",
+   "subida": "2026-12-12T02:18:53+00:00",
+   "vistas": 0,
+   "historial": [
+    [
+     "2026-12-12",
+     0
+    ]
+   ]
+  },
+  "dxlCLee7B98": {
+   "titulo": "¿Por qué este río cocina vivos a 86 °C?",
+   "subida": "2026-12-11T22:44:42+00:00",
+   "vistas": 0,
+   "historial": [
+    [
+     "2026-12-12",
+     0
     ]
    ]
   }
