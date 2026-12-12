@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Cómo sobrevivió un preso a 1.000 °C en 1902?",
+  "descripcion": "En 1902, el Monte Pelée borró la ciudad de Saint-Pierre en cuestión de minutos, pero un prisionero bajo tierra logró el milagro. ¿Conocías la historia de este único superviviente? #shorts #curiosidades #planeta #volcanes #historia #montepelee #supervivencia",
+  "tags": [
+    "monte pelee",
+    "erupcion volcanica",
+    "volcanes extremos",
+    "ludger sylbaris",
+    "saint pierre martinica",
+    "supervivencia extrema",
+    "flujo piroclastico",
+    "curiosidades del planeta",
+    "desastres naturales historia",
+    "geologia extrema"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Cómo sobrevivió un hombre a 1.000 grados?",
+      "prompt_imagen": "A historical stone dungeon jail cell interior illuminated by a fiery orange glow outside a tiny window slit, hyperrealistic cinematic documentary photography, dramatic atmospheric shadows"
+    },
+    {
+      "texto": "Ocurrió durante la erupción del Monte Pelée.",
+      "prompt_imagen": "Dramatic vintage cinematic photograph of Mount Pelée erupting violently in the background over the Caribbean coastline, massive dark ash column rising into the sky",
+      "lugar_real": "Mount Pelée"
+    },
+    {
+      "texto": "Una nube ardiente arrasó la ciudad entera.",
+      "prompt_imagen": "A colossal pyroclastic flow of hot gas and ash roaring down a tropical mountain slope engulfing a coastal town, ultra-realistic archival reportage style"
+    },
+    {
+      "texto": "El gas asfixió a 28.000 habitantes al instante.",
+      "prompt_imagen": "Haunting aerial view of the ruined stone town of Saint-Pierre covered in grey volcanic ash right after the disaster, smoke drifting, hyperrealistic historical photo"
+    },
+    {
+      "texto": "Edificios de piedra quedaron completamente pulverizados.",
+      "prompt_imagen": "Crumbled stone masonry walls and charred ruins of historical buildings lining an ash-covered street, detailed cinematic disaster photography"
+    },
+    {
+      "texto": "Solo un prisionero subterráneo siguió respirando.",
+      "prompt_imagen": "A man covered in dust and soot sitting inside a thick bomb-proof stone dungeon cell, faint daylight breaking through a narrow door slit, raw cinematic portrait"
+    },
+    {
+      "texto": "Muros macizos de roca protegieron su celda.",
+      "prompt_imagen": "Exterior view of an extremely thick stone jailhouse cell standing intact amid flattened devastated rubble and volcanic debris, sharp depth of field"
+    },
+    {
+      "texto": "Así burló un infierno de 1.000 grados.",
+      "prompt_imagen": "Intense glowing embers and smoking ground around the indestructible stone jail entrance with dramatic backlighting, cinematic historical realism"
+    }
+  ],
+  "modo": "lugar"
+}

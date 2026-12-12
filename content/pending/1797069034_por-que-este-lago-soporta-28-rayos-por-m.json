@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué este lago soporta 28 rayos por minuto?",
+  "descripcion": "El lago de Maracaibo ostenta el récord de la mayor concentración de relámpagos del planeta según la NASA. ¿Soportarías pasar una sola noche allí? #shorts #curiosidades #planeta #meteorologia #tormenta #catatumbo",
+  "tags": [
+    "relampago del catatumbo",
+    "lago de maracaibo",
+    "tormentas electricas",
+    "rayos catatumbo",
+    "fenomenos meteorologicos",
+    "curiosidades del planeta",
+    "ciencia de la atmosfera",
+    "records de la tierra",
+    "clima extremo",
+    "nasa meteorologia"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Navegarías bajo veintiocho rayos por minuto?",
+      "prompt_imagen": "Dramatic wide shot of a dark lake at night with multiple simultaneous lightning bolts striking the calm water surface, hyperrealistic documentary photography, cinematic lighting, ultra-sharp detail."
+    },
+    {
+      "texto": "Ocurre en el lago venezolano de Maracaibo.",
+      "prompt_imagen": "Twilight aerial photograph of Lake Maracaibo with massive dark storm clouds gathering over the vast water and silhouettes of distant stilt houses along the shore, realistic cinematic look.",
+      "lugar_real": "Lake Maracaibo"
+    },
+    {
+      "texto": "Sufre casi trescientas noches de tormenta anuales.",
+      "prompt_imagen": "Long exposure nighttime photograph of an endless electrical storm over an open lake, with hundreds of purple and white lightning branches illuminating the stormy horizon."
+    },
+    {
+      "texto": "En 2016, la NASA lo certificó.",
+      "prompt_imagen": "Satellite view of the Lake Maracaibo basin surrounded by green mountain ranges, hyperrealistic NASA earth observation photography, authentic geography without graphics."
+    },
+    {
+      "texto": "Vientos cálidos chocan contra los Andes.",
+      "prompt_imagen": "Low-angle shot of tropical warm winds pushing low clouds across flat water toward the towering, imposing dark peaks of the Andes mountain range at sunset."
+    },
+    {
+      "texto": "El aire frío atrapa la humedad.",
+      "prompt_imagen": "Atmospheric cross-section view of dense cold mountain air flowing downward to collide with warm moist air rising over a tropical lake basin, hyperrealistic weather photography."
+    },
+    {
+      "texto": "Creando torres eléctricas de doce kilómetros.",
+      "prompt_imagen": "Colossal cumulonimbus thundercloud rising twelve kilometers high into the night stratosphere, glowing from within with powerful internal electrical discharges."
+    },
+    {
+      "texto": "Por eso caen veintiocho rayos por minuto.",
+      "prompt_imagen": "Intense cinematic photograph of dozens of lightning bolts illuminating the surface of Lake Maracaibo in a violent electrical barrage against dark night water."
+    }
+  ],
+  "modo": "fenomeno"
+}
