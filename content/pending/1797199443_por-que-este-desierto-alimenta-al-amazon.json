@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué este desierto alimenta al Amazonas a 5 000 km?",
+  "descripcion": "El satélite CALIPSO de la NASA descubrió que 27 millones de toneladas de polvo cruzan el océano Atlántico cada año para mantener con vida a la mayor selva del planeta. ¿Conocías esta increíble conexión entre África y América? #shorts #curiosidades #planeta #ciencia #tierra #naturaleza",
+  "tags": [
+    "desierto de bodele",
+    "selva del amazonas",
+    "curiosidades del planeta",
+    "nasa satelite",
+    "polvo del sahara",
+    "ecosistemas de la tierra",
+    "planeta tierra documental",
+    "geografia extrema",
+    "ciencia de la tierra",
+    "curiosidades cientificas"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Por qué el Amazonas depende de este desierto?",
+      "prompt_imagen": "Fotografía cinematográfica aérea de la densa y verde selva amazónica con un caudaloso río serpenteante bajo la luz dorada del amanecer, vista hiperrealista."
+    },
+    {
+      "texto": "Desde el espacio se ve una nube colosal.",
+      "prompt_imagen": "Fotografía satelital orbital hiperrealista mostrando una gigantesca estela de polvo beige y marrón desplazándose sobre la curvatura del planeta Tierra y el océano."
+    },
+    {
+      "texto": "Nace en Bodélé, en el Chad africano.",
+      "prompt_imagen": "Fotografía documental del árido e inhóspito paisaje de la Depresión de Bodélé en Chad, con llanuras de sedimentos blancos secos y dunas barridas por el viento.",
+      "lugar_real": "Bodele Depression"
+    },
+    {
+      "texto": "Es el lugar más polvoriento del planeta.",
+      "prompt_imagen": "Fotografía en plano medio de fuertes vientos desérticos levantando densas tormentas de polvo mineral sobre un suelo agrietado y desolado bajo un sol cegador."
+    },
+    {
+      "texto": "Cruza cinco mil kilómetros sobre el Atlántico.",
+      "prompt_imagen": "Fotografía aérea dramática sobre el azul profundo del océano Atlántico, con una gigantesca capa de polvo atmosférico suspendida cubriendo el horizonte marino."
+    },
+    {
+      "texto": "Transporta veintisiete millones de toneladas minerales.",
+      "prompt_imagen": "Fotografía de aproximación detallada a partículas microscópicas de polvo rico en fósforo y nutrientes minerales cayendo como una llovizna dorada sobre hojas verdes."
+    },
+    {
+      "texto": "Su fósforo fertiliza toda la selva amazónica.",
+      "prompt_imagen": "Fotografía hiperrealista desde el suelo de la selva tropical mirando hacia el frondoso dosel de árboles gigantes cubiertos de humedad y musgo vibrante."
+    },
+    {
+      "texto": "Por eso el Amazonas depende de este desierto.",
+      "prompt_imagen": "Composición fotográfica hiperrealista de la frontera visual entre arenas desérticas azotadas por el viento y el espeso bosque tropical húmedo bajo un cielo cinematográfico."
+    }
+  ],
+  "modo": "lugar"
+}

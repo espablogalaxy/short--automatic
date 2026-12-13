@@ -1,0 +1,51 @@
+{
+  "titulo": "¿Por qué la cueva Movile te asfixia en minutos?",
+  "descripcion": "Aislada durante millones de años bajo Rumanía, la cueva Movile contiene un aire tóxico donde sobrevive un ecosistema único en la Tierra. ¿Te atreverías a entrar con bombona de oxígeno? #shorts #curiosidades #planeta #geologia #ciencia #cuevas",
+  "tags": [
+    "cueva movile",
+    "cuevas del mundo",
+    "ecosistemas extremos",
+    "geologia",
+    "curiosidades del planeta",
+    "fenomenos naturales",
+    "ciencia de la tierra",
+    "rumania",
+    "seres vivos extremos"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Por qué la cueva Movile te asfixia?",
+      "prompt_imagen": "Cinematic wide shot of a narrow subterranean cave entrance with thick ominous mist and dark limestone walls, eerie underground atmosphere, professional documentary photography",
+      "lugar_real": "Movile Cave"
+    },
+    {
+      "texto": "Estuvo sellada cinco millones de años.",
+      "prompt_imagen": "Cross section diagram aesthetic of ancient underground bedrock cave completely sealed under thick solid geological rock strata, hyperrealistic geological photography"
+    },
+    {
+      "texto": "Bajo Rumanía, su aire apenas tiene oxígeno.",
+      "prompt_imagen": "Dark subterranean cavern with an explorer in a specialized protective hazmat suit and oxygen tank examining damp limestone tunnels, cinematic lighting"
+    },
+    {
+      "texto": "El sulfuro de hidrógeno inunda sus galerías.",
+      "prompt_imagen": "Underground sulfurous lake inside a dark cavern, bubbling toxic milky water with faint yellowish sulfur steam rising, realistic cave photography"
+    },
+    {
+      "texto": "Aun así, cincuenta especies viven aquí.",
+      "prompt_imagen": "Macro documentary shot of pale, translucent troglobite water scorpions and blind isopods crawling on wet cave stones, sharp focus, natural colors"
+    },
+    {
+      "texto": "Criaturas ciegas que comen bacterias sulfurosas.",
+      "prompt_imagen": "Extreme macro photography of an albino eyeless cave centipede crawling over thick microbial bacterial mats covering damp cave walls"
+    },
+    {
+      "texto": "Un infierno tóxico que rechaza a humanos.",
+      "prompt_imagen": "Wide cinematic shot of a claustrophobic flooded tunnel inside Movile Cave, toxic vapors lingering above still black water, hyperrealistic depth"
+    },
+    {
+      "texto": "Por eso la cueva Movile te asfixia.",
+      "prompt_imagen": "Claustrophobic limestone tunnel descending steeply into complete pitch-black darkness inside a toxic cave system, dramatic cinematic lighting"
+    }
+  ],
+  "modo": "fenomeno"
+}
