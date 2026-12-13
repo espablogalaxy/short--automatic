@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué una cordillera de 65.000 km arde bajo el mar?",
+  "descripcion": "La dorsal oceánica es la cadena montañosa más larga de la Tierra, oculta en los abismos marinos y en constante erupción. ¿Te sumergirías a explorarla en un submarino? #shorts #curiosidades #planeta #geologia #océanos #volcanes",
+  "tags": [
+    "dorsal oceanica",
+    "geologia tierra",
+    "cordillera submarina",
+    "placas tectonicas",
+    "volcanes submarinos",
+    "curiosidades geologia",
+    "record del planeta",
+    "datos del planeta",
+    "ciencia de la tierra",
+    "fondos oceanicos"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Una cordillera volcánica rodea todo el planeta?",
+      "prompt_imagen": "A cinematic high-altitude satellite photograph showing a glowing tectonic ridge cutting across the ocean floor of planet Earth, visible through deep blue clear waters."
+    },
+    {
+      "texto": "Supera los sesenta y cinco mil kilómetros.",
+      "prompt_imagen": "A detailed 3D bathymetric map of Earth showing an endless continuous mountain ridge winding across all major ocean basins, realistic oceanic relief lighting."
+    },
+    {
+      "texto": "Cabrían cuatro veces los Andes en ella.",
+      "prompt_imagen": "A split aerial comparison showing the massive snow-capped peaks of the Andes mountain range contrasted with the vast dark ocean surface."
+    },
+    {
+      "texto": "Sin embargo, casi nadie la ha visto.",
+      "prompt_imagen": "A deep-sea exploration submarine with powerful bright headlights illuminating complete pitch-black oceanic abyss, cinematic underwater photography."
+    },
+    {
+      "texto": "Oculta bajo tres mil metros de agua.",
+      "prompt_imagen": "Deep ocean water column fading from deep blue to absolute darkness, measuring markers showing immense depth in extreme oceanic trench."
+    },
+    {
+      "texto": "Miles de volcanes activos escupen magma.",
+      "prompt_imagen": "Underwater volcanic hydrothermal vent erupting glowing red basaltic lava directly onto the dark ocean floor, surrounded by black smoke and rising bubbles."
+    },
+    {
+      "texto": "Es la gigantesca dorsal oceánica global.",
+      "prompt_imagen": "A wide cinematic underwater shot of the Mid-Atlantic Ridge rift valley, jagged black volcanic rocks illuminated by deep-sea research lights.",
+      "lugar_real": "Mid-Atlantic Ridge"
+    },
+    {
+      "texto": "La grieta viva que parte nuestro mundo.",
+      "prompt_imagen": "Dramatic wide view of a massive tectonic fault opening on the ocean bed, hot orange glow radiating from the mantle deep within the split rock."
+    }
+  ],
+  "modo": "record"
+}
