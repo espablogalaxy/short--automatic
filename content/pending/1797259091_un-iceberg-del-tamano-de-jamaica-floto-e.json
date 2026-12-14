@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Un iceberg del tamaño de Jamaica flotó en 2000?",
+  "descripcion": "En 2000 se desprendió el iceberg B‑15, con 11 000 km², casi idéntico a la superficie de Jamaica. ¿Te atreverías a cruzarlo? #shorts #curiosidades #planeta #iceberg #Antártida #Jamaica",
+  "tags": [
+    "iceberg",
+    "B-15",
+    "Antártida",
+    "Jamaica",
+    "sea level rise",
+    "ice shelf",
+    "2000",
+    "glaciar",
+    "climate",
+    "iceberg size"
+  ],
+  "escenas": [
+    {
+      "texto": "Un bloque de hielo del tamaño país",
+      "prompt_imagen": "Huge solitary iceberg emerging from dark ocean water, aerial view, hyperrealistic photography"
+    },
+    {
+      "texto": "Se desprendió en la Antártida en 2000",
+      "prompt_imagen": "Satellite view of an iceberg calving from the Antarctic ice shelf in the year 2000, dramatic lighting, hyperrealistic"
+    },
+    {
+      "texto": "Iceberg B‑15 medía 11 000 km²",
+      "prompt_imagen": "Massive iceberg B-15 floating in the Southern Ocean, close-up showing scale, blue-white ice, hyperrealistic photography",
+      "lugar_real": "Iceberg B-15"
+    },
+    {
+      "texto": "Eso equivale a la superficie de Jamaica",
+      "prompt_imagen": "Map overlay comparing the outline of iceberg B-15 to the island of Jamaica, side‑by‑side, hyperrealistic"
+    },
+    {
+      "texto": "Fundiría el mar 0,5 m",
+      "prompt_imagen": "Graphic of sea level rising 0.5 meters with a coastal city silhouette, hyperrealistic style"
+    },
+    {
+      "texto": "Eso ahogaría ciudades costeras como Venecia",
+      "prompt_imagen": "Venice partially submerged, water lapping historic buildings, dramatic lighting, hyperrealistic photography"
+    },
+    {
+      "texto": "B‑15 ya se fragmentó en piezas",
+      "prompt_imagen": "Scattered fragments of iceberg B-15 drifting in cold sea water, hyperrealistic photography"
+    },
+    {
+      "texto": "¿Te imaginas un bloque país flotando?",
+      "prompt_imagen": "Question mark hovering over a massive iceberg near a coastline, hyperrealistic, looping visual"
+    }
+  ],
+  "modo": "record"
+}
