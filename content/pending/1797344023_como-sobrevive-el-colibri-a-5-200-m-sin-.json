@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Cómo sobrevive el colibrí a 5 200 m sin asfixiarse?",
+  "descripcion": "El colibrí de los Andes vive a 5 200 m, donde la presión de oxígeno es una quinta parte de la del nivel del mar. Su sangre supercargada de hemoglobina lo mantiene volando. ¿Te atreverías a observarlo en esa altura? #shorts #curiosidades #planeta #colibrí #Andes #altitud #biología",
+  "tags": [
+    "colibrí",
+    "Andes",
+    "alta altitud",
+    "hemoglobina",
+    "Oreotrochilus chimborazo",
+    "adaptación",
+    "oxígeno",
+    "biología extrema",
+    "aves",
+    "ciencia"
+  ],
+  "escenas": [
+    {
+      "texto": "A 5 200 m altura, morirías al instante",
+      "prompt_imagen": "A stark high‑altitude Andean mountain at 5 200 m, thin air, rocky summit, dramatic clouds, no people",
+      "lugar_real": "Andes"
+    },
+    {
+      "texto": "Pero un colibrí lo vive cada día",
+      "prompt_imagen": "A tiny hummingbird hovering near a flower on a high‑altitude ridge in the Andes"
+    },
+    {
+      "texto": "Es el colibrí de los Andes",
+      "prompt_imagen": "Close‑up of the Andean hillstar (Oreotrochilus chimborazo) perched on a twig, detailed plumage"
+    },
+    {
+      "texto": "Vive a 5 200 metros, récord aviar",
+      "prompt_imagen": "Panoramic view of the Andes showing an altitude marker 5 200 m, with a hummingbird silhouette against the sky"
+    },
+    {
+      "texto": "Su sangre contiene 2,5 veces más hemoglobina",
+      "prompt_imagen": "High‑magnification photograph of hummingbird blood smear showing densely packed red blood cells"
+    },
+    {
+      "texto": "Estudios de 2015 (Universidad Colorado) lo confirmaron",
+      "prompt_imagen": "Researchers in a field lab on the Andes in 2015 measuring blood samples, University of Colorado logo on equipment"
+    },
+    {
+      "texto": "Este adaptador permite respirar 1/5 del oxígeno",
+      "prompt_imagen": "Side‑by‑side image of a sea‑level hummingbird and an Andean hillstar with overlay showing oxygen percentages 21% vs 4%"
+    },
+    {
+      "texto": "Así que a 5 200 m, él no muere",
+      "prompt_imagen": "The same high‑altitude Andes peak at sunrise, the hummingbird perched confidently on a rock"
+    }
+  ],
+  "modo": "fenomeno"
+}

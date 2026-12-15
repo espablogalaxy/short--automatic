@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Sobrevivirías atrapado a 2 688 km del continente más cercano?",
+  "descripcion": "Point Nemo es el punto del planeta más alejado de cualquier tierra firme, a 2 688 km de la costa más cercana. Imagina quedar varado allí sin señal. ¿Te atreverías a explorarlo?",
+  "tags": [
+    "Point Nemo",
+    "most remote point",
+    "ocean isolation",
+    "marine geography",
+    "2 688 km",
+    "deep sea danger",
+    "extreme isolation",
+    "ocean facts",
+    "remote location",
+    "sea"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Te quedarías atrapado en el punto aislado?",
+      "prompt_imagen": "Vista satelital del Océano Pacífico con un pequeño punto rojo marcando Point Nemo, agua infinita, estilo fotografía hiperrealista, luz tenue del amanecer"
+    },
+    {
+      "texto": "Se llama Point Nemo, 2 688 km de tierra",
+      "prompt_imagen": "Mapa mundial resaltando Point Nemo en el Pacífico, líneas que indican 2 688 km a las islas más cercanas, estilo cartográfico realista",
+      "lugar_real": "Point Nemo"
+    },
+    {
+      "texto": "Eso supera la distancia Madrid‑Barcelona siete veces",
+      "prompt_imagen": "Gráfica comparativa mostrando la distancia Madrid‑Barcelona (≈ 620 km) multiplicada siete veces sobre el mapa oceánico hasta Point Nemo, estilo infográfico claro"
+    },
+    {
+      "texto": "Imagina una nave sin señal, sin rescate",
+      "prompt_imagen": "Submarino de investigación en aguas profundas, luces apagadas, superficie invisible, atmósfera de aislamiento, fotografía cinematográfica"
+    },
+    {
+      "texto": "La presión es mil veces la atmosférica",
+      "prompt_imagen": "Manómetro digital marcando 1 100 atm, fondo marino con sombras, estilo foto de laboratorio submarino"
+    },
+    {
+      "texto": "Ningún submarino civil soporta esa carga",
+      "prompt_imagen": "Pequeño submarino civil siendo comprimido por la presión, casco deformado, ambiente oscuro, estilo foto documental"
+    },
+    {
+      "texto": "Un fallo te dejaría sin oxígeno",
+      "prompt_imagen": "Tanque de oxígeno vacío flotando en la oscuridad del fondo marino, burbujas escapando, iluminación tenue, estilo foto realista"
+    },
+    {
+      "texto": "¿Te quedarías atrapado en el punto aislado?",
+      "prompt_imagen": "Vista satelital idéntica a la primera, resaltando Point Nemo, océano interminable, estilo fotografía hiperrealista"
+    }
+  ],
+  "modo": "record"
+}
