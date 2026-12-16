@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Por qué esta cueva letal pasó 5 millones de años sellada?",
+  "descripcion": "La cueva de Movile en Rumanía estuvo completamente aislada durante más de cinco millones de años con una atmósfera letal. ¿Te atreverías a entrar en una cueva sellada? #shorts #curiosidades #planeta #geologia #ciencia #cuevas",
+  "tags": [
+    "cueva movile",
+    "cuevas extremas",
+    "geologia extrema",
+    "curiosidades del planeta",
+    "ecosistemas extremos",
+    "quimiosintesis",
+    "misterios de la tierra",
+    "rumania subterranea"
+  ],
+  "escenas": [
+    {
+      "texto": "En Rumanía existe un infierno subterráneo letal.",
+      "prompt_imagen": "A dark, ominous narrow limestone cave entrance deep underground, rocky walls glistening with moisture, dim cinematic lighting, realistic documentary photography."
+    },
+    {
+      "texto": "Descubierta en mil novecientos ochenta y seis.",
+      "prompt_imagen": "A geologist in full protective hazmat suit with headlamp carefully surveying an untouched subterranean cave chamber, 1980s documentary film style, realistic texture."
+    },
+    {
+      "texto": "Movile estuvo sellada cinco millones de años.",
+      "prompt_imagen": "Wide shot of Movile Cave interior, stagnant subterranean mineral lake with thick sulfur layer, jagged rock ceiling, hyperrealistic cave photography.",
+      "lugar_real": "Movile Cave"
+    },
+    {
+      "texto": "Su aire apenas contiene oxígeno respirable.",
+      "prompt_imagen": "Close-up of an electronic gas detector screen underground showing extremely low oxygen warning levels, rocky cave background, high detail, realistic lighting."
+    },
+    {
+      "texto": "Gases tóxicos de azufre matarían a cualquiera.",
+      "prompt_imagen": "Sulfur crystals and yellow mineral crusts coating wet cavern walls with rising toxic vapors over warm dark water, sharp geological photography."
+    },
+    {
+      "texto": "Aun así, alberga cincuenta especies únicas.",
+      "prompt_imagen": "Macro photography of an endemic translucent eyeless cave centipede crawling over damp subterranean rocks, highly detailed, National Geographic style."
+    },
+    {
+      "texto": "Viven gracias a bacterias que comen azufre.",
+      "prompt_imagen": "Thick microbial sulfur mat floating on still dark cave water, illuminated by flashlight, extreme macro detail, scientific documentary capture."
+    },
+    {
+      "texto": "Por eso este infierno subterráneo sigue vivo.",
+      "prompt_imagen": "Cinematic wide view of the mysterious Movile underground cavern illuminated by distant explorers lights, deep shadows, authentic realistic geology."
+    }
+  ],
+  "modo": "fenomeno"
+}

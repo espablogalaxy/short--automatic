@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué este lago sufre 300 tormentas al año?",
+  "descripcion": "El relámpago del Catatumbo convierte al lago de Maracaibo en la capital mundial de las tormentas eléctricas. ¿Aguantarías una noche entera bajo este cielo? #shorts #curiosidades #planeta #meteorologia #catatumbo #ciencia",
+  "tags": [
+    "relampago del catatumbo",
+    "lago de maracaibo",
+    "tormentas electricas",
+    "rayos y truenos",
+    "fenomenos naturales",
+    "curiosidades del planeta",
+    "meteorologia extrema",
+    "ciencia de la tierra",
+    "record guinness tormentas",
+    "naturaleza extrema"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Por qué este lago sufre trescientas tormentas?",
+      "prompt_imagen": "Plano general nocturno de un lago tropical iluminado por docenas de relámpagos continuos sobre el agua oscura, fotografía cinematográfica National Geographic."
+    },
+    {
+      "texto": "En Maracaibo cae un millón de rayos.",
+      "prompt_imagen": "Vista panorámica aérea del lago de Maracaibo de noche con múltiples rayos bifurcados impactando la superficie del agua, fotografía realista de larga exposición.",
+      "lugar_real": "Lake Maracaibo"
+    },
+    {
+      "texto": "El viento cálido del Caribe entra directo.",
+      "prompt_imagen": "Corriente de viento marino agitando las aguas tropicales de la costa caribeña con densos nubarrones oscuros avanzando rápidamente, fotografía documental."
+    },
+    {
+      "texto": "Pero los Andes lo encierran por completo.",
+      "prompt_imagen": "Imponente cordillera montañosa de los Andes rodeando una cuenca con lago bajo nubes tormentosas amenazantes, plano general cinematográfico diurno."
+    },
+    {
+      "texto": "El vapor asciende a doce kilómetros.",
+      "prompt_imagen": "Enorme columna de nube cumulonimbus vertical alcanzando la alta troposfera con iluminación dramática de atardecer, fotografía científica hiperrealista."
+    },
+    {
+      "texto": "Arriba, el hielo genera fricción eléctrica brutal.",
+      "prompt_imagen": "Primer plano cinematográfico del interior de una nube de tormenta con cristales de hielo y granizo chocando en turbulencia violenta con destellos estáticos."
+    },
+    {
+      "texto": "En dos mil catorce batió récords.",
+      "prompt_imagen": "Cielo nocturno abierto sobre el lago completamente cubierto de una red de relámpagos púrpuras y blancos continuos, fotografía de reportaje documental."
+    },
+    {
+      "texto": "Por eso este lago sufre trescientas tormentas.",
+      "prompt_imagen": "Horizonte nocturno sobre el lago en calma reflejando un espectáculo incesante de relámpagos lejanos en las nubes, fotografía cinematográfica sin corte visible."
+    }
+  ],
+  "modo": "fenomeno"
+}

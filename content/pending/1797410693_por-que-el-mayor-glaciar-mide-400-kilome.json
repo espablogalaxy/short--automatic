@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué el mayor glaciar mide 400 kilómetros?",
+  "descripcion": "El Glaciar Lambert es el más grande del planeta y canaliza una masa colosal de hielo antártico hacia el océano. ¿Te atreverías a caminar sobre él? #shorts #curiosidades #planeta #glaciares #antartida #geografia #naturaleza",
+  "tags": [
+    "glaciar lambert",
+    "glaciar mas grande del mundo",
+    "antartida",
+    "glaciares de la tierra",
+    "record del planeta",
+    "curiosidades de la tierra",
+    "ciencia",
+    "naturaleza extrema",
+    "hielo antartico",
+    "geografia"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Por qué este hielo mide cuatrocientos kilómetros?",
+      "prompt_imagen": "Fotografía aérea cinematográfica de una colosal masa de hielo polar con grietas azules profundas extendiéndose hacia un horizonte infinito bajo cielo despejado."
+    },
+    {
+      "texto": "No es una simple placa congelada.",
+      "prompt_imagen": "Plano detalle de hielo glaciar milenario de color azul intenso y compacto, mostrando textura rugosa y burbujas de aire comprimidas en su interior."
+    },
+    {
+      "texto": "Es una autopista sólida en movimiento.",
+      "prompt_imagen": "Vista cenital de dron mostrando las marcadas líneas de flujo y morrenas de una enorme corriente de hielo avanzando lentamente entre montañas de roca negra."
+    },
+    {
+      "texto": "Mide como viajar de Madrid a Santander.",
+      "prompt_imagen": "Carretera solitaria recta que cruza la meseta española hacia montañas distantes en el horizonte, bajo una luz de atardecer nítida y cinematográfica."
+    },
+    {
+      "texto": "Arrastra miles de toneladas cada segundo.",
+      "prompt_imagen": "Enorme frente de hielo polar fracturado con gigantescos bloques agrietados bajo tensión extrema, fotografía hiperrealista con iluminación dramática."
+    },
+    {
+      "texto": "Se llama Glaciar Lambert, en la Antártida.",
+      "prompt_imagen": "Fotografía aérea panorámica del Glaciar Lambert en la Antártida oriental, mostrando un canal gigantesco de hielo blanco y azul encajado entre cordilleras polares.",
+      "lugar_real": "Lambert Glacier"
+    },
+    {
+      "texto": "Drena casi una décima del continente.",
+      "prompt_imagen": "Vista orbital realista de la capa de hielo antártica donde convergen inmensas cuencas glaciares fluyendo hacia la costa oceánica congelada."
+    },
+    {
+      "texto": "Por eso este hielo supera cuatrocientos kilómetros.",
+      "prompt_imagen": "Gran plano general a nivel del suelo de la interminable llanura de hielo polar del glaciar bajo el sol bajo de medianoche, reflejando tonos dorados y gélidos."
+    }
+  ],
+  "modo": "record"
+}

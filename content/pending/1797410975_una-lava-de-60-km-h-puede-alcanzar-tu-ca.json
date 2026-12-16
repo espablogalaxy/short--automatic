@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Una lava de 60 km/h puede alcanzar tu casa en 10 min?",
+  "descripcion": "La lava del volcán Nyiragongo es la más rápida del mundo, llegando a 60 km/h y arrasando Goma en sólo diez minutos. ¿Te atreverías a intentar escapar? #shorts #curiosidades #planeta #volcán #lava #Nyiragongo #Goma",
+  "tags": [
+    "lava rápida",
+    "Mount Nyiragongo",
+    "volcán más rápido",
+    "lava 60 km/h",
+    "erupción 2002",
+    "Goma",
+    "República Democrática del Congo",
+    "desastre natural",
+    "velocidad lava",
+    "peligro"
+  ],
+  "escenas": [
+    {
+      "texto": "Una lava que viaja 60 km/h",
+      "prompt_imagen": "flujo de lava brillante corriendo a alta velocidad sobre terreno volcánico, vista cenital, colores rojizos intensos, fotografía hiperrealista"
+    },
+    {
+      "texto": "Es la más rápida del planeta",
+      "prompt_imagen": "detalle cercano de lava incandescente con estela de luz indicando rapidez, fondo oscuro, fotografía hiperrealista"
+    },
+    {
+      "texto": "Nyiragongo, República Democrática del Congo",
+      "prompt_imagen": "Monte Nyiragongo en República Democrática del Congo, vista panorámica del cráter de lava, cielo nublado, fotografía hiperrealista",
+      "lugar_real": "Mount Nyiragongo"
+    },
+    {
+      "texto": "Durante la erupción de 2002",
+      "prompt_imagen": "erupción del Monte Nyiragongo en 2002, columna de lava y humo, vista a distancia, fotografía hiperrealista"
+    },
+    {
+      "texto": "Llegó a Goma en diez minutos",
+      "prompt_imagen": "ciudad de Goma, República Democrática del Congo, vista aérea con ríos de lava acercándose a los edificios, fotografía hiperrealista"
+    },
+    {
+      "texto": "Causó más de ciento cincuenta muertos",
+      "prompt_imagen": "multitud evacuando la ciudad de Goma con humo y fuego de fondo, fotografía hiperrealista"
+    },
+    {
+      "texto": "Una ola de fuego a 60 km/h",
+      "prompt_imagen": "ola de lava incandescente avanzando como ola sobre terreno, velocidad visible, fotografía hiperrealista"
+    },
+    {
+      "texto": "¿Te alcanzaría antes de correr?",
+      "prompt_imagen": "silhueta de corredor en primer plano, lava roja detrás avanzando rápidamente, fotografía hiperrealista"
+    }
+  ],
+  "modo": "record"
+}
