@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Podría una lava de 14 km³ destruir tu país?",
+  "descripcion": "En 1783‑84 la erupción de Laki en Islandia expulsó 14 km³ de lava, cubriendo 500 km² – casi el 70 % de Mallorca. ¿Te atreverías a vivir bajo una ola de lava así? #shorts #curiosidades #planeta #volcanes #lava #Iceland #Laki",
+  "tags": [
+    "Laki",
+    "erupción",
+    "lava",
+    "volcán",
+    "Islandia",
+    "registro",
+    "geología",
+    "capa de lava",
+    "volcanes",
+    "historia natural"
+  ],
+  "escenas": [
+    {
+      "texto": "Esta erupción podría destruir tu país",
+      "prompt_imagen": "Fotografía hiperrealista de una erupción volcánica con lava roja incandescente cubriendo extensos campos verdes, cielo oscuro y nubes de ceniza"
+    },
+    {
+      "texto": "Fue la erupción de Laki, Islandia",
+      "prompt_imagen": "Fotografía hiperrealista de las fisuras volcánicas de Laki en Islandia, con flujos de lava incandescente en el suelo",
+      "lugar_real": "Laki"
+    },
+    {
+      "texto": "Duró ocho meses en 1783‑84",
+      "prompt_imagen": "Fotografía hiperrealista de un pergamino antiguo con las fechas 1783‑1784 y un dibujo de lava al fondo"
+    },
+    {
+      "texto": "Liberó catorce kilómetros cúbicos de lava",
+      "prompt_imagen": "Fotografía hiperrealista de una enorme montaña de lava que representa 14 km³, vista aérea con escala de edificios"
+    },
+    {
+      "texto": "Cubre 500 km², casi 70 % de Mallorca",
+      "prompt_imagen": "Mapa hiperrealista de Mallorca resaltado en rojo, indicando una zona de 500 km² cubierta por lava, con escala comparativa"
+    },
+    {
+      "texto": "Son dos millones ochocientas mil piscinas olímpicas",
+      "prompt_imagen": "Fotografía hiperrealista de una inmensa área de lava que equivale a 2,8 millones de piscinas olímpicas, vista aérea"
+    },
+    {
+      "texto": "Una capa de diez metros de espesor",
+      "prompt_imagen": "Corte transversal hiperrealista de lava mostrando una capa de diez metros de espesor, con regla de medida"
+    },
+    {
+      "texto": "Una lava así destruiría tu país",
+      "prompt_imagen": "Fotografía hiperrealista de una nación vista desde el espacio, parcialmente cubierta por una ola de lava roja"
+    }
+  ],
+  "modo": "record"
+}

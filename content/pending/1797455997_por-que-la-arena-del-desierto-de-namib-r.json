@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué la arena del Desierto de Namib ruge a 110 dB?",
+  "descripcion": "La arena del Desierto de Namib puede producir un sonido de 110 dB, comparable a un motor, capaz de dañar la audición. ¿Te atreverías a escucharla? #shorts #curiosidades #planeta #Namib #dunas #sonido",
+  "tags": [
+    "Namib Desert",
+    "singing dunes",
+    "110 dB",
+    "Bagnold",
+    "sand sound",
+    "desert phenomenon",
+    "auditory damage",
+    "geology",
+    "physics",
+    "travel"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Qué hace rugir 110 dB a la arena?",
+      "prompt_imagen": "Primer plano de arena del desierto de Namib bajo sol intenso, granos brillando, estilo fotográfico hiperrealista, iluminación dramática"
+    },
+    {
+      "texto": "En el Desierto de Namib, Namibia.",
+      "prompt_imagen": "Panorámica del Desierto de Namib, dunas rojizas bajo cielo azul, horizonte amplio, estilo fotográfico hiperrealista",
+      "lugar_real": "Namib Desert"
+    },
+    {
+      "texto": "Bagnold describió dunas cantantes en 1960.",
+      "prompt_imagen": "Fotografía en blanco y negro de Bagnold observando dunas en el desierto de Namib, 1960, estilo histórico"
+    },
+    {
+      "texto": "Solo granos de 200 µm y forma redonda.",
+      "prompt_imagen": "Primer plano microscópico de granos de arena esféricos de 200 micrómetros, iluminados, estilo fotográfico hiperrealista"
+    },
+    {
+      "texto": "Al deslizarse a 0,5 m/s vibra la superficie.",
+      "prompt_imagen": "Duna deslizándose suavemente, vista lateral que muestra movimiento de arena a 0,5 metros por segundo, estilo fotográfico"
+    },
+    {
+      "texto": "Frecuencia entre 80 y 105 Hz, como motor.",
+      "prompt_imagen": "Espectro de frecuencia audible de 80 a 105 hertz superpuesto a la duna, estilo científico, fondo del desierto"
+    },
+    {
+      "texto": "El sonido supera 110 dB, daña oídos.",
+      "prompt_imagen": "Medidor de decibelios marcando 110 dB al lado de una duna, señal de advertencia, estilo fotográfico realista"
+    },
+    {
+      "texto": "Así ruge la arena, 110 dB, ¿lo escucharías?",
+      "prompt_imagen": "Vista de duna vibrando con ondas sonoras visibles, ambiente desértico, estilo fotográfico hiperrealista"
+    }
+  ],
+  "modo": "fenomeno"
+}
