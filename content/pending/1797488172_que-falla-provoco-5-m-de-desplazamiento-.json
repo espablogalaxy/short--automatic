@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué falla provocó 5 m de desplazamiento y olas de 30 m?",
+  "descripcion": "En 2004 la falla Sunda bajo el Océano Índico movió cinco metros el lecho marino, generando tsunamis de hasta treinta metros que arrasaron 14 países. ¿Te imaginas vivir cerca de una zona así? #shorts #curiosidades #planeta #tectonica #tsunami #SundaMegathrust",
+  "tags": [
+    "Sunda megathrust",
+    "subduction zone",
+    "tsunami 2004",
+    "tectonic plates",
+    "Indo-Australian plate",
+    "Eurasian plate",
+    "megathrust earthquake",
+    "oceanic crust",
+    "geología",
+    "desastres naturales"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Una falla capaz de hundir costas?",
+      "prompt_imagen": "Vista aérea de una costa recortada por el mar bajo nubes oscuras, estilo documental, fotografía hiperrealista sin personas"
+    },
+    {
+      "texto": "La falla Sunda bajo el Indo‑Pacífico",
+      "prompt_imagen": "Mapa satelital del sudeste asiático con la línea de falla Sunda resaltada en rojo, estilo informativo, alta resolución",
+      "lugar_real": "Sunda Megathrust"
+    },
+    {
+      "texto": "En 2004 movió cinco metros marinos",
+      "prompt_imagen": "Imagen submarina del lecho marino del Océano Índico mostrando una ruptura de cinco metros, luz tenue, detalle de sedimentos"
+    },
+    {
+      "texto": "Generó olas de hasta treinta metros",
+      "prompt_imagen": "Fotografía hiperrealista de una ola de tsunami de treinta metros golpeando la costa de Sumatra, cielo gris y espuma turbulenta"
+    },
+    {
+      "texto": "Afectó 14 naciones, 230 mil muertos",
+      "prompt_imagen": "Mapa del Sudeste Asiático resaltando catorce países con iconos de víctimas, estilo gráfico claro y colores contrastantes"
+    },
+    {
+      "texto": "Todo por la subducción de placas",
+      "prompt_imagen": "Corte transversal de la zona de subducción Indo‑Australia bajo Eurasia, capas de roca con flechas de movimiento, iluminación dramática"
+    },
+    {
+      "texto": "Placa Indo‑Australia se hunde bajo Eurasia",
+      "prompt_imagen": "Vista 3D de la placa Indo‑Australia deslizando bajo la placa Euroasiática, textura rocosas y fondo oceánico, enfoque profundo"
+    },
+    {
+      "texto": "¿Una falla capaz de hundir costas?",
+      "prompt_imagen": "Vista aérea de la misma costa del inicio, con olas golpeando, estilo documental, fotografía hiperrealista sin personas"
+    }
+  ],
+  "modo": "fenomeno"
+}
