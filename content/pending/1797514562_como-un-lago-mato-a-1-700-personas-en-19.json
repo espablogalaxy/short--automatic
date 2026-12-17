@@ -1,0 +1,59 @@
+{
+  "titulo": "¿Cómo un lago mató a 1 700 personas en 1986?",
+  "descripcion": "En 1986, el Lago Nyos liberó millones de toneladas de CO₂, asfixiando a toda una zona. ¿Te atreverías a acercarte a un lago mortal? #shorts #curiosidades #planeta #LakeNyos #limniceruption #CO2 #Cameroon",
+  "tags": [
+    "Lake Nyos",
+    "limnic eruption",
+    "CO2 release",
+    "1986 disaster",
+    "Cameroon",
+    "gas asphyxiation",
+    "deadly lake",
+    "natural disaster",
+    "volcanic lake",
+    "limnic eruption phenomenon"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Un lago mató a 1 700 personas?",
+      "prompt_imagen": "A calm lake at sunset, mist hovering over the water, hyperrealistic photograph",
+      "lugar_real": ""
+    },
+    {
+      "texto": "En 1986, el Lago Nyos estalló.",
+      "prompt_imagen": "Aerial view of Lake Nyos in Cameroon, surrounded by forested hills, hyperrealistic photograph",
+      "lugar_real": "Lake Nyos"
+    },
+    {
+      "texto": "Liberó 1,6 millones de toneladas de CO₂.",
+      "prompt_imagen": "Lake Nyos with massive colourless gas bubbles erupting from the surface, hyperrealistic photograph",
+      "lugar_real": ""
+    },
+    {
+      "texto": "El gas se hundió, sin olor.",
+      "prompt_imagen": "A foggy valley at dawn with a low-lying mist representing invisible gas, hyperrealistic photograph",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Desplazó el aire, dejando sin respirar.",
+      "prompt_imagen": "An abandoned village near the lake, doors open, dust swirling, hyperrealistic photograph",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Las aldeas a 2 km desaparecieron al instante.",
+      "prompt_imagen": "A small Cameroonian village 2 km from Lake Nyos, houses empty, hyperrealistic photograph",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Una columna de vapor salvó a 30.",
+      "prompt_imagen": "A tall column of steam rising from Lake Nyos, with a few villagers standing nearby, hyperrealistic photograph",
+      "lugar_real": ""
+    },
+    {
+      "texto": "¿Un lago mató a 1 700 personas?",
+      "prompt_imagen": "A calm lake at sunset, mist hovering over the water, hyperrealistic photograph",
+      "lugar_real": ""
+    }
+  ],
+  "modo": "fenomeno"
+}

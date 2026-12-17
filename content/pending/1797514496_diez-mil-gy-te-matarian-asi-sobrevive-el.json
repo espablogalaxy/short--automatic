@@ -1,0 +1,51 @@
+{
+  "titulo": "¿Diez mil Gy te matarían? Así sobrevive el tardígrado",
+  "descripcion": "El tardígrado, descubierto en 2007 por Jönsson, aguanta radiaciones que destruirían a cualquier ser humano. ¿Te atreverías a exponerte a esa radiación? #shorts #curiosidades #planeta #tardigrado #radiación #ciencia",
+  "tags": [
+    "tardigrade",
+    "water bear",
+    "radiación",
+    "Gy",
+    "Jönsson",
+    "criptobiosis",
+    "resistencia extrema",
+    "biología",
+    "ciencia",
+    "descubrimiento 2007"
+  ],
+  "escenas": [
+    {
+      "texto": "Diez mil Gy te matarían al instante",
+      "prompt_imagen": "dramatic close-up of a radiation warning sign with glowing trefoil, dark background, hyperrealistic photography"
+    },
+    {
+      "texto": "Pero el diminuto tardígrado lo sobrevive",
+      "prompt_imagen": "microscopic hyperrealistic image of a tardigrade (water bear) on a glass slide, vivid details"
+    },
+    {
+      "texto": "Descubierto en 2007 por el biólogo Jönsson",
+      "prompt_imagen": "photo of a male scientist in a lab coat holding a microscope, 2007 laboratory setting, hyperrealistic"
+    },
+    {
+      "texto": "Resiste radiación hasta cinco mil Gy",
+      "prompt_imagen": "hyperrealistic photograph of a radiation dose chart showing 5,000 Gy highlighted in red, lab environment"
+    },
+    {
+      "texto": "En pruebas, sobrevivió diez mil Gy",
+      "prompt_imagen": "hyperrealistic image of a petri dish with tardigrades under a high-dose radiation source, numbers 10,000 Gy displayed"
+    },
+    {
+      "texto": "Su truco: criptobiosis y deshidratación extrema",
+      "prompt_imagen": "close-up hyperrealistic image of a tardigrade in cryptobiosis, desiccated, curled up on a dry surface"
+    },
+    {
+      "texto": "Se enrolla, pierde agua, protege su ADN",
+      "prompt_imagen": "hyperrealistic microscopic view of a tardigrade's cells with DNA strands shielded by protective proteins"
+    },
+    {
+      "texto": "Diez mil Gy te matarían, él sobrevive",
+      "prompt_imagen": "split-screen hyperrealistic image: left side radiation warning sign, right side thriving tardigrade on a leaf, highlighting survival"
+    }
+  ],
+  "modo": "fenomeno"
+}
