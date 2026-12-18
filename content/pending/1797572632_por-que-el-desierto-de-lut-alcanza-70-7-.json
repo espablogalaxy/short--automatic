@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué el desierto de Lut alcanza 70,7 °C desde el espacio?",
+  "descripcion": "El satélite MODIS registró en 2005 una temperatura de 70,7 °C en el desierto de Lut, Irán, el punto más caliente de la Tierra visto desde el espacio. ¿Te atreverías a caminar por ese horno? #shorts #curiosidades #planeta #DesiertoLut #TemperaturaMáxima #Satélite #NASA",
+  "tags": [
+    "Desierto de Lut",
+    "temperatura récord",
+    "MODIS",
+    "NASA",
+    "punto más caliente",
+    "satélite",
+    "Irán",
+    "calor extremo",
+    "cambio climático",
+    "superficie terrestre"
+  ],
+  "escenas": [
+    {
+      "texto": "Este desierto te quemaría en minutos",
+      "prompt_imagen": "Fotografía hiperrealista de un desierto abrasador con tierra agrietada y ondas de calor bajo un sol intenso, sin personas"
+    },
+    {
+      "texto": "El punto más caliente del planeta",
+      "prompt_imagen": "Vista satelital hiperrealista de la Tierra mostrando un punto naranja brillante sobre Irán, indicando calor extremo"
+    },
+    {
+      "texto": "Registrado por el satélite MODIS en 2005",
+      "prompt_imagen": "Imagen hiperrealista del satélite NASA MODIS orbitando la Tierra, con el planeta visible en el fondo"
+    },
+    {
+      "texto": "Temperatura récord: setenta coma siete grados",
+      "prompt_imagen": "Primer plano hiperrealista de una pantalla digital que muestra 70,7 °C sobre un fondo desértico"
+    },
+    {
+      "texto": "Ubicado en el desierto de Lut, Irán",
+      "prompt_imagen": "Fotografía aérea hiperrealista del desierto de Lut en Irán, paisaje árido y extenso",
+      "lugar_real": "Dasht-e Lut"
+    },
+    {
+      "texto": "Superficie de roca negra y sin agua",
+      "prompt_imagen": "Vista al nivel del suelo hiperrealista de rocas basálticas oscuras, sin vegetación ni humedad"
+    },
+    {
+      "texto": "Un humano se deshidrataría en segundos",
+      "prompt_imagen": "Representación hiperrealista de una persona deshidratada colapsando sobre arena caliente, con ondas de calor visibles"
+    },
+    {
+      "texto": "¿Te atreverías a pisar ese horno?",
+      "prompt_imagen": "Primer plano hiperrealista de una suela de bota flotando sobre suelo desértico incandescente, distorsión de calor"
+    }
+  ],
+  "modo": "fenomeno"
+}
