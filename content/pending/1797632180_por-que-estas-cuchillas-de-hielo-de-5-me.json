@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué estas cuchillas de hielo de 5 metros no gotean?",
+  "descripcion": "En las cumbres andinas, los penitentes desafían al sol evaporándose directamente sin dejar una sola gota de agua líquida. ¿Habías visto alguna vez estas agujas de hielo? #shorts #curiosidades #planeta #glaciares #naturaleza #ciencia",
+  "tags": [
+    "penitentes de hielo",
+    "glaciares andes",
+    "fenomenos naturales",
+    "curiosidades planeta",
+    "sublimacion hielo",
+    "andes hielo",
+    "desierto atacama",
+    "ciencia tierra",
+    "hielo penitentes",
+    "misterios naturaleza"
+  ],
+  "escenas": [
+    {
+      "texto": "En los Andes, a cuatro mil metros,",
+      "prompt_imagen": "Fotografía cinematográfica de un paisaje andino de alta montaña a cuatro mil metros de altitud, terreno árido y rocoso bajo un cielo azul profundo y frío, luz solar intensa."
+    },
+    {
+      "texto": "surge un misterioso ejército de cuchillas heladas.",
+      "prompt_imagen": "Plano general de un vasto campo de penitentes de hielo blanco puro, formaciones puntiagudas y afiladas como hojas alineadas hacia el sol en un suelo rocoso de gran altitud.",
+      "lugar_real": "Penitente (snow formation)"
+    },
+    {
+      "texto": "Charles Darwin las descubrió en 1839.",
+      "prompt_imagen": "Fotografía histórica dramática evocando una expedición científica del siglo diecinueve en los Andes, mostrando las extrañas agujas gigantes de hielo con luz rasante."
+    },
+    {
+      "texto": "Alcanzan hasta cinco metros de altura.",
+      "prompt_imagen": "Plano medio de penitentes de hielo blanco macizo que se elevan imponentes hasta cinco metros sobre el suelo pedregoso, con texturas de hielo cristalino hiperrealistas."
+    },
+    {
+      "texto": "Soportan un sol abrasador sin derretirse.",
+      "prompt_imagen": "Primer plano de los bordes afilados de una aguja de hielo bajo la radiación solar directa y deslumbrante, sin charcos ni humedad en la base rocosa."
+    },
+    {
+      "texto": "Jamás cae una sola gota líquida.",
+      "prompt_imagen": "Detalle macro de la superficie seca y rugosa de una punta de hielo, completamente exenta de agua líquida o goteo sobre la tierra polvorienta."
+    },
+    {
+      "texto": "El aire seco sublima el hielo directamente,",
+      "prompt_imagen": "Vista a ras de suelo donde una leve neblina de vapor invisible se desprende del hielo sólido directamente a la atmósfera seca y fría de alta montaña."
+    },
+    {
+      "texto": "esculpiendo estas afiladas agujas en altura.",
+      "prompt_imagen": "Vista panorámica espectacular al atardecer de cientos de penitentes de hielo alineados en una ladera andina solitaria, sombras alargadas y picos nevados al fondo."
+    }
+  ],
+  "modo": "fenomeno"
+}
