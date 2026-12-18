@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué te arrasaría una lava a 60 km/h?",
+  "descripcion": "En 2002, el volcán Nyiragongo desbordó su lago de lava a 60 km/h, arrasando Goma. ¿Te atreverías a cruzar esa ola mortal? #shorts #curiosidades #planeta #volcanes #lava #Nyiragongo #Goma",
+  "tags": [
+    "volcán Nyiragongo",
+    "lava 60 km/h",
+    "lago de lava",
+    "erupción 2002",
+    "Goma",
+    "velocidad lava",
+    "peligro lava",
+    "volcanes",
+    "ciencia",
+    "geología"
+  ],
+  "escenas": [
+    {
+      "texto": "Una ola de lava a 60 km/h.",
+      "prompt_imagen": "Lava fluyendo rápidamente sobre suelo negro, colores rojo y naranja intensos, foto hiperrealista"
+    },
+    {
+      "texto": "Solo el volcán Nyiragongo la genera.",
+      "prompt_imagen": "Volcán Nyiragongo con cráter abierto y lago de lava brillante, día, foto hiperrealista",
+      "lugar_real": "Mount Nyiragongo"
+    },
+    {
+      "texto": "Su lago de lava alcanza 1 200 °C.",
+      "prompt_imagen": "Lago de lava del volcán Nyiragongo, superficie incandescente, rojo anaranjado brillante, foto hiperrealista"
+    },
+    {
+      "texto": "En 2002, el nivel subió 25 m.",
+      "prompt_imagen": "Lago de lava de Nyiragongo elevándose, nivel alto rodeado de rocas, foto hiperrealista"
+    },
+    {
+      "texto": "Desbordó la ciudad de Goma, mató 147.",
+      "prompt_imagen": "Ciudad de Goma, República Democrática del Congo, cubierta de flujo de lava, edificios dañados, foto hiperrealista"
+    },
+    {
+      "texto": "A 60 km/h, avanza 1 km/minuto.",
+      "prompt_imagen": "Vista aérea del frente de lava avanzando rápidamente sobre terreno, efecto de movimiento, foto hiperrealista"
+    },
+    {
+      "texto": "Por eso, edificios se derriten al instante.",
+      "prompt_imagen": "Edificio de concreto fundiéndose bajo lava, metal brillante, escena dramática, foto hiperrealista"
+    },
+    {
+      "texto": "Así que, ¿cruzarías esa ola mortal?",
+      "prompt_imagen": "Lava fluyendo a alta velocidad, enfoque en onda de fuego, foto hiperrealista"
+    }
+  ],
+  "modo": "fenomeno"
+}

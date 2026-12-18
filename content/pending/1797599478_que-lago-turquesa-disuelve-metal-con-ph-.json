@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué lago turquesa disuelve metal con pH 0,2?",
+  "descripcion": "El lago del cráter Kawah Ijen en Indonesia engaña con su color turquesa, pero es la masa de ácido más grande y peligrosa del planeta. ¿Te atreverías a navegarlo en una balsa protegida? #shorts #curiosidades #planeta #kawahijen #geologia #volcanes #lagos",
+  "tags": [
+    "Kawah Ijen",
+    "lago mas acido del mundo",
+    "volcan kawah ijen",
+    "curiosidades del planeta",
+    "lugares extremos tierra",
+    "geologia extrema",
+    "lago turquesa indonesia",
+    "ph extremo",
+    "shorts curiosidades",
+    "planeta tierra increible"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Bañarte en un agua turquesa de ensueño?",
+      "prompt_imagen": "A breathtaking eye-level view of a vibrant turquoise crater lake surrounded by jagged volcanic cliffs at dawn, natural cinema documentary photography, photorealistic, no text."
+    },
+    {
+      "texto": "En este lago indonesio morirías en minutos.",
+      "prompt_imagen": "Dense yellow sulfur steam rising aggressively from the shoreline of a toxic turquoise crater lake, dramatic golden hour backlight, cinematic realism, no text."
+    },
+    {
+      "texto": "Se llama Kawah Ijen y parece paradisíaco.",
+      "prompt_imagen": "Wide aerial documentary photograph of the giant crater lake of Kawah Ijen in East Java, vivid bright aqua green water inside steep rocky caldera walls, ultra detailed, 8k, no text.",
+      "lugar_real": "Kawah Ijen"
+    },
+    {
+      "texto": "Pero oculta treinta millones de metros cúbicos...",
+      "prompt_imagen": "Panoramic sweeping shot of the vast expanse of the acid volcanic lake nestled inside a dark rocky crater, misty sulfuric haze hanging over water surface, hyperrealistic documentary style, no text."
+    },
+    {
+      "texto": "... de ácido sulfúrico puro casi hirviendo.",
+      "prompt_imagen": "Close-up macro shot of acidic turquoise mineral water boiling and churning gently against corroded volcanic rock, bubbling yellow sulfur deposits along the edge, photorealistic, no text."
+    },
+    {
+      "texto": "Registra un letal pH cero coma dos.",
+      "prompt_imagen": "A scientific test tube filled with glowing turquoise acidic water held by a scientist wearing thick chemical safety gloves near a volcanic crater shore, hyperrealistic, no text."
+    },
+    {
+      "texto": "Disuelve una lámina de aluminio al instante.",
+      "prompt_imagen": "A thin sheet of metallic aluminum bubbling and corroding vigorously as it touches the intense turquoise acidic water, sharp macro focus, realistic laboratory outdoor test, no text."
+    },
+    {
+      "texto": "Nadie querría bañarse en un agua así.",
+      "prompt_imagen": "A wide dramatic shot of the serene-looking turquoise volcanic lake from the crater rim, deceptively tranquil yet utterly barren of life, epic natural lighting, cinematic documentary photography, no text."
+    }
+  ],
+  "modo": "lugar"
+}
