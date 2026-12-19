@@ -1,0 +1,51 @@
+{
+  "titulo": "¿Por qué este lago turquesa tiene pH cero?",
+  "descripcion": "El cráter del Kawah Ijen alberga el cuerpo de agua ácida más extremo del planeta, capaz de corroer metales. ¿Te atreverías a navegarlo en barco? #shorts #curiosidades #planeta #volcanes #geologia #indonesia",
+  "tags": [
+    "kawah ijen",
+    "lago acido",
+    "volcanes",
+    "geologia",
+    "ph cero",
+    "fenomenos naturales",
+    "curiosidades tierra",
+    "ciencia extrema",
+    "indonesia"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Te bañarías en este lago paradisíaco?",
+      "prompt_imagen": "A vibrant turquoise crater lake surrounded by jagged volcanic cliffs, calm turquoise water under dramatic bright morning sunlight, realistic documentary photography."
+    },
+    {
+      "texto": "Disolvería tu piel viva en segundos.",
+      "prompt_imagen": "Extreme close-up of a corroded rusty iron bar sizzling with chemical bubbles as it dips into intense turquoise acidic water, sharp focus, documentary style."
+    },
+    {
+      "texto": "Es Kawah Ijen, en la isla Java.",
+      "prompt_imagen": "Wide panoramic aerial photograph of Mount Kawah Ijen crater in East Java, revealing the massive turquoise acidic lake and rising sulfur steam, cinematic lighting.",
+      "lugar_real": "Kawah Ijen"
+    },
+    {
+      "texto": "Alberga treinta millones de metros cúbicos.",
+      "prompt_imagen": "Massive landscape shot of the vast sulfuric crater basin, showing the enormous volume of bright aqua water trapped by rocky volcanic walls, ultra realistic."
+    },
+    {
+      "texto": "Fumarolas submarinas inyectan ácido clorhídrico puro.",
+      "prompt_imagen": "Underwater volcanic fumarole vents bubbling furiously into turquoise water, chemical steam rising beneath the surface, natural scientific exploration footage."
+    },
+    {
+      "texto": "Gases volcánicos hierven a doscientos grados.",
+      "prompt_imagen": "Active sulfur fumaroles on the rocky shore of a volcanic lake venting thick yellow smoke and sulfur gas, harsh volcanic terrain, realistic photojournalism."
+    },
+    {
+      "texto": "Su agua alcanza pH cero coma trece.",
+      "prompt_imagen": "A scientific probe being lowered into turquoise water by a researcher wearing heavy protective gear and gas mask, measuring extreme acidity, high realism."
+    },
+    {
+      "texto": "Por eso nadie se baña en él.",
+      "prompt_imagen": "Deserted, eerie shore of the turquoise volcanic lake with yellow sulfur crusts and billowing noxious steam clouds, dramatic cinematic contrast, photorealistic."
+    }
+  ],
+  "modo": "fenomeno"
+}

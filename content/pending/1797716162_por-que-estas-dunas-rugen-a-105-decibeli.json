@@ -1,0 +1,51 @@
+{
+  "titulo": "¿Por qué estas dunas rugen a 105 decibelios?",
+  "descripcion": "En ciertos desiertos del mundo, las avalanchas de arena generan un estruendo continuo capaz de imitar el motor de una avioneta. ¿Alguna vez has escuchado este fenómeno en persona? #shorts #curiosidades #planeta #ciencia #naturaleza #desierto",
+  "tags": [
+    "dunas rugientes",
+    "dunas cantarinas",
+    "kelso dunes",
+    "fenómenos naturales",
+    "curiosidades del planeta",
+    "sonidos de la tierra",
+    "ciencia de la tierra",
+    "misterios científicos",
+    "física acústica"
+  ],
+  "escenas": [
+    {
+      "texto": "Estas dunas rugen a ciento cinco decibelios.",
+      "prompt_imagen": "Cinematic shot of massive desert sand dunes under a clear sky, sand beginning to avalanche down a steep crest, golden sunlight illuminating ripples, documentary style photography.",
+      "lugar_real": "Kelso Dunes"
+    },
+    {
+      "texto": "Suena como un avión a baja altura.",
+      "prompt_imagen": "Low-angle dramatic photograph of steep sand slopes with cascading sand creating subtle dust veils, deep shadows, cinematic hyperrealistic lighting."
+    },
+    {
+      "texto": "Marco Polo creyó escuchar espíritus del desierto.",
+      "prompt_imagen": "Atmospheric cinematic scene of a traditional ancient caravan with camels walking near towering desolate sand dunes at sunset, documentary realism."
+    },
+    {
+      "texto": "Pero allí no vuela ninguna aeronave moderna.",
+      "prompt_imagen": "Vast empty desert landscape of rolling golden dunes under an open sky with zero human presence, crisp detail, National Geographic style."
+    },
+    {
+      "texto": "El científico Stéphane Douady investigó este enigma.",
+      "prompt_imagen": "Realistic photograph of a field scientist kneeling on a sand dune ridge examining dry sand grains closely with geological tools under bright sun."
+    },
+    {
+      "texto": "Millones de granos idénticos colapsan al deslizarse.",
+      "prompt_imagen": "Extreme macro photography of smooth round golden quartz sand grains flowing together down a slope, sharp focus, shallow depth of field."
+    },
+    {
+      "texto": "Esa fricción exacta actúa como un altavoz.",
+      "prompt_imagen": "Close detailed shot of an active sand slide cascading smoothly across a dune slope, creating wave-like acoustic vibration patterns in the sand."
+    },
+    {
+      "texto": "Por eso provocan ese rugido tan brutal.",
+      "prompt_imagen": "Wide cinematic shot of an imposing desert dune with wind blowing a spray of sand from its peak into the air, dramatic scale and atmosphere."
+    }
+  ],
+  "modo": "fenomeno"
+}

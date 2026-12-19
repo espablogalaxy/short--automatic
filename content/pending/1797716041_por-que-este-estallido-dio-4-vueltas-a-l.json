@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué este estallido dio 4 vueltas a la Tierra?",
+  "descripcion": "En 2022, el volcán submarino Hunga Tonga provocó una onda atmosférica que rodeó el planeta cuatro veces y se escuchó a 10.000 kilómetros. ¿Llegaste a enterarte de esta explosión cuando ocurrió? #shorts #curiosidades #planeta #volcanes #ciencia #tonga",
+  "tags": [
+    "hunga tonga",
+    "volcan submarino",
+    "erupcion 2022",
+    "onda de choque",
+    "curiosidades del planeta",
+    "misterios cientificos",
+    "tonga 2022",
+    "planeta tierra",
+    "records de la tierra",
+    "ciencia"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Qué estallido dio cuatro vueltas al planeta?",
+      "prompt_imagen": "Satellite view of planet Earth showing a colossal circular atmospheric shockwave rippling across clouds over the Pacific Ocean, cinematic lighting, photorealistic documentary style."
+    },
+    {
+      "texto": "Ocurrió en dos mil veintidós bajo el océano.",
+      "prompt_imagen": "Aerial documentary photograph of the deep blue Pacific ocean water violently frothing and boiling with dark underwater geothermal activity, dramatic sea spray."
+    },
+    {
+      "texto": "El volcán submarino Hunga Tonga detonó violentamente.",
+      "prompt_imagen": "Ultra-wide cinematic photograph of a massive volcanic explosion breaching the ocean surface, gigantic plume of dark ash and white steam bursting upwards into the sky.",
+      "lugar_real": "Hunga Tonga–Hunga Ha'apai"
+    },
+    {
+      "texto": "Lanzó ceniza a cincuenta y ocho kilómetros.",
+      "prompt_imagen": "High-altitude photograph from low Earth orbit showing a gargantuan mushroom cloud penetrating the stratosphere and reaching the dark mesosphere against the curved blue horizon."
+    },
+    {
+      "texto": "Esa nube superó casi siete veces al Everest.",
+      "prompt_imagen": "Dramatic visual comparison photo showing the towering volcanic ash column rising impossibly high above a scale silhouette of snow-covered Mount Everest, hyperrealistic scale."
+    },
+    {
+      "texto": "A diez mil kilómetros se escucharon las detonaciones.",
+      "prompt_imagen": "Still winter landscape in an Alaskan pine forest covered in snow at sunrise, misty morning light, quiet isolated wilderness."
+    },
+    {
+      "texto": "Su onda de choque no perdía fuerza.",
+      "prompt_imagen": "Photorealistic weather satellite rendering showing concentric atmospheric pressure ripples expanding uniformly across continents and oceans on Earth's surface."
+    },
+    {
+      "texto": "Por eso aquel estallido dio cuatro vueltas.",
+      "prompt_imagen": "Full orbital view of planet Earth centered on the vast Pacific basin, with faint atmospheric shockwave rings spreading out globally, cinematic photorealism."
+    }
+  ],
+  "modo": "record"
+}

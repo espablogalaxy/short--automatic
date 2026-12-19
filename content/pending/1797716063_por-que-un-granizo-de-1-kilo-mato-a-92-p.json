@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué un granizo de 1 kilo mató a 92 personas?",
+  "descripcion": "El 14 de abril de 1986, la tormenta de Gopalganj produjo el granizo más pesado jamás registrado por la ciencia, con bloques de 1,02 kg. ¿Has visto alguna vez granizo de tamaño peligroso? #shorts #curiosidades #planeta #meteorologia #tormenta #ciencia",
+  "tags": [
+    "granizo gigante",
+    "record granizo gopalganj 1986",
+    "meteorologia extrema",
+    "supercelula tormenta",
+    "fenomenos atmosfericos",
+    "granizo mas pesado del mundo",
+    "curiosidades del planeta",
+    "ciencia de la atmosfera",
+    "tormentas severas",
+    "clima extremo"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Puede una nube disparar proyectiles de hielo?",
+      "prompt_imagen": "A menacing, colossal dark cumulonimbus storm cloud towering over an open rural landscape, dramatic low-angle cinematic documentary shot with flashes of lightning illuminating the turbulent base."
+    },
+    {
+      "texto": "En 1986 ocurrió una tragedia en Gopalganj.",
+      "prompt_imagen": "Aerial documentary photo of rural village rooftops and agricultural fields under a pitch-black stormy sky in Bangladesh, heavy atmospheric haze, photorealistic.",
+      "lugar_real": "Gopalganj District"
+    },
+    {
+      "texto": "Noventa y dos personas murieron al instante.",
+      "prompt_imagen": "Ground-level view of shattered corrugated metal roofs and cracked muddy earth covered in massive chunks of ice following a devastating storm, gloomy overcast light."
+    },
+    {
+      "texto": "Cayeron esferas de hielo de un kilo.",
+      "prompt_imagen": "Extreme close-up documentary photo of a massive, irregularly shaped hailstone weighing over one kilogram resting next to a measuring scale, showing dense layered ice textures."
+    },
+    {
+      "texto": "¿Cómo sostuvo el aire semejante peso brutal?",
+      "prompt_imagen": "Massive vertical thunderstorm cloud column rising high into the troposphere, cinematic side angle showing the immense scale against a moody dusk sky."
+    },
+    {
+      "texto": "Vientos ascendentes de doscientos kilómetros por hora.",
+      "prompt_imagen": "Fierce updraft storm dynamics, trees violently bending under severe wind gusts beneath a swirling, dark mesocyclone cloud base."
+    },
+    {
+      "texto": "Alimentaron el hielo durante una hora entera.",
+      "prompt_imagen": "Macro close-up photo of a cross-section of a massive hailstone sliced open, clearly displaying dozens of concentric rings of frozen water like tree rings."
+    },
+    {
+      "texto": "Así una nube disparó proyectiles de hielo.",
+      "prompt_imagen": "Cinematic wide shot of an apocalyptic supercell wall cloud dropping a dense, white hail shaft over a distant dark horizon, documentary realism."
+    }
+  ],
+  "modo": "fenomeno"
+}

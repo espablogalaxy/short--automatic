@@ -1,0 +1,51 @@
+{
+  "titulo": "¿Por qué este rayo rojo sube 90 km al espacio?",
+  "descripcion": "Los espectros rojos o sprites se forman a casi 90 kilómetros de altitud sobre tormentas extremas y duran solo milisegundos. ¿Habías visto alguna vez una imagen de este fenómeno? #shorts #curiosidades #planeta #ciencia #atmosfera #meteorologia",
+  "tags": [
+    "espectros rojos",
+    "sprites rayo",
+    "fenómenos atmosféricos",
+    "mesosfera",
+    "rayos al espacio",
+    "curiosidades del planeta",
+    "ciencia de la tierra",
+    "relampagos rojos",
+    "tormentas extremas",
+    "meteorología extrema"
+  ],
+  "escenas": [
+    {
+      "texto": "No caen al suelo: suben al espacio.",
+      "prompt_imagen": "A massive thunderstorm viewed from high altitude at night, with dark towering cumulonimbus clouds illuminated from within by dramatic lightning flashes, cinematic photography."
+    },
+    {
+      "texto": "Ocurren a ochenta kilómetros de altitud.",
+      "prompt_imagen": "High-altitude view of the dark upper atmosphere of Earth at night, showing the thin curved blue line of the planetary horizon against starry space."
+    },
+    {
+      "texto": "En 1989, la ciencia los grabó accidentalmente.",
+      "prompt_imagen": "A scientific low-light monochrome camera mounted on a tripod inside an astronomical observatory dome, pointed at a dark stormy horizon."
+    },
+    {
+      "texto": "Son espectros rojos de cincuenta kilómetros.",
+      "prompt_imagen": "A gigantic red sprite lightning discharge in the upper atmosphere, glowing crimson tendrils shooting up from storm clouds into the mesosphere, authentic documentary photography."
+    },
+    {
+      "texto": "Aparecen tras un rayo terrestre descomunal.",
+      "prompt_imagen": "A massive positive ground strike lightning bolt slamming into a dark landscape from a towering thunderhead, illuminating the terrain with intense white light."
+    },
+    {
+      "texto": "El choque desequilibra la atmósfera superior.",
+      "prompt_imagen": "Atmospheric layers above a dense cloud deck at night, showing sudden electrostatic tension glowing faintly in deep violet and purple tones."
+    },
+    {
+      "texto": "El nitrógeno ionizado brilla en rojo puro.",
+      "prompt_imagen": "Intricate glowing red tendrils and filaments of ionized nitrogen gas branching across the dark mesosphere against distant stars."
+    },
+    {
+      "texto": "Gigantes eléctricos disparados directo al espacio.",
+      "prompt_imagen": "Wide cinematic shot from low Earth orbit showing scarlet red sprite bursts erupting vertically upwards from the cloud tops toward outer space."
+    }
+  ],
+  "modo": "fenomeno"
+}
