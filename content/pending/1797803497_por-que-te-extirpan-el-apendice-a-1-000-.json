@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué te extirpan el apéndice a 1.000 km de todo?",
+  "descripcion": "En Villa Las Estrellas, en plena Antártida, los residentes deben extirparse el apéndice de forma preventiva ante la imposibilidad de evacuación médica urgente. ¿Te someterías a una cirugía preventiva para poder vivir allí? #shorts #curiosidades #planeta #antartida #lugaresextremos #supervivencia",
+  "tags": [
+    "villa las estrellas",
+    "antartida",
+    "lugares extremos",
+    "curiosidades del mundo",
+    "ciudades extremas",
+    "lugares remotos",
+    "supervivencia extrema",
+    "datos increibles",
+    "planeta tierra",
+    "geografia extrema"
+  ],
+  "escenas": [
+    {
+      "texto": "Para mudarte a este pueblo, debes operarte.",
+      "prompt_imagen": "Fotografía cinematográfica de una persona de espaldas con abrigo polar contemplando un pequeño poblado remoto cubierto de nieve bajo un cielo plomizo y helado, estilo documental National Geographic."
+    },
+    {
+      "texto": "Te extirpan el apéndice estando completamente sano.",
+      "prompt_imagen": "Primer plano hiperrealista con iluminación clínica tenue de instrumental quirúrgico de acero inoxidable sobre una bandeja médica estéril en un puesto de campaña, profundidad de campo reducida."
+    },
+    {
+      "texto": "Un simple cólico aquí significa la muerte.",
+      "prompt_imagen": "Fotografía realista de un médico polar con ropa térmica y bata atendiendo a un paciente en una pequeña enfermería con ventanas empañadas que dejan ver una intensa nevada exterior."
+    },
+    {
+      "texto": "El hospital quirúrgico está a mil kilómetros.",
+      "prompt_imagen": "Vista aérea dramática de una pequeña pista de aterrizaje de grava congelada rodeada de hielo y un mar gris tempestuoso en una costa polar remota, sin ciudades a la vista."
+    },
+    {
+      "texto": "Separado por mares con vientos huracanados.",
+      "prompt_imagen": "Fotografía de oleaje gigante y violento en el tormentoso paso de Drake, con olas oscuras coronadas de espuma blanca azotando bloques de hielo a la deriva."
+    },
+    {
+      "texto": "Ocurre en la remota Villa Las Estrellas.",
+      "prompt_imagen": "Fotografía panorámica real de Villa Las Estrellas en la Antártida, mostrando las casas modulares elevadas de color rojo sobre terreno rocoso cubierto de nieve y hielo.",
+      "lugar_real": "Villa Las Estrellas"
+    },
+    {
+      "texto": "Donde familias enteras desafían la Antártida.",
+      "prompt_imagen": "Fotografía documental realista de dos adultos y un niño con anoraks térmicos y capuchas caminando con paso firme entre construcciones metálicas modulares sobre la nieve polar."
+    },
+    {
+      "texto": "Por eso nadie entra sin operarse antes.",
+      "prompt_imagen": "Fotografía cinematográfica de la puerta exterior de un módulo médico antártico con carteles en español sobre la pared metálica escarchada, azotada por una suave ráfaga de nieve."
+    }
+  ],
+  "modo": "lugar"
+}

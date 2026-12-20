@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué caben 40 aviones bajo esta montaña?",
+  "descripcion": "Con 154.500 metros cuadrados de superficie, la Cámara de Sarawak en Borneo es la sala subterránea más extensa del planeta. ¿Te atreverías a entrar en una oscuridad tan inmensa? #shorts #curiosidades #planeta #cuevas #geologia #malasia #naturaleza",
+  "tags": [
+    "camara de sarawak",
+    "sarawak chamber",
+    "cueva mas grande del mundo",
+    "cuevas gigantes",
+    "gunung mulu",
+    "records del planeta",
+    "curiosidades tierra",
+    "geologia extrema",
+    "misterios subterraneos",
+    "naturaleza increible"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Por qué caben cuarenta aviones bajo tierra?",
+      "prompt_imagen": "Fotografía cinematográfica aérea descendiendo hacia la entrada colosal de una caverna en mitad de una selva densa, rayos de sol atravesando la niebla hacia el abismo oscuro, realismo documental, 8k."
+    },
+    {
+      "texto": "Cualquier cueva normal colapsaría al instante.",
+      "prompt_imagen": "Fotografía hiperrealista de una inmensa bóveda de roca caliza subterránea, muros titánicos de piedra oscura aguantando millones de toneladas, iluminación lateral tenue y dramática."
+    },
+    {
+      "texto": "Varios exploradores la hallaron en 1980.",
+      "prompt_imagen": "Fotografía de estilo documental de un grupo de tres espeleólogos con cascos y linternas frontales potentes encendidas, contemplando un vacío subterráneo infinito en la roca, años 80."
+    },
+    {
+      "texto": "Cruzar su suelo exige horas enteras.",
+      "prompt_imagen": "Plano general de un explorador solitario diminuto caminando sobre un terreno de gigantescas rocas calizas y sedimentos dentro de una caverna colosal, escala abrumadora, hiperrealismo."
+    },
+    {
+      "texto": "Dentro flotan nubes de vapor denso.",
+      "prompt_imagen": "Fotografía cinematográfica del interior de una cueva titánica donde se forman nubes y niebla subterránea real bajo un techo de piedra de cien metros de altura, atmósfera fría y misteriosa."
+    },
+    {
+      "texto": "Abarca ciento cincuenta y cuatro mil metros.",
+      "prompt_imagen": "Fotografía de gran angular con potentes focos de expedición científica iluminando una explanada subterránea monstruosa de 154000 metros cuadrados, detalle geológico nítido, fotografía real."
+    },
+    {
+      "texto": "Hablamos de la Cámara de Sarawak.",
+      "prompt_imagen": "Fotografía panorámica impresionante de la Sarawak Chamber en Gunung Mulu, formaciones kársticas gigantescas y una perspectiva colosal de la mayor sala subterránea del planeta.",
+      "lugar_real": "Sarawak Chamber"
+    },
+    {
+      "texto": "Y muchos siguen preguntándose lo mismo:",
+      "prompt_imagen": "Silueta de espaldas de un aventurero apuntando una potente linterna hacia la inmensidad negra de una caverna sin fin, iluminación cinematográfica, tensión y misterio geológico."
+    }
+  ],
+  "modo": "record"
+}

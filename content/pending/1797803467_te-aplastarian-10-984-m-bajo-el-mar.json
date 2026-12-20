@@ -1,0 +1,59 @@
+{
+  "titulo": "¿Te aplastarían 10 984 m bajo el mar?",
+  "descripcion": "El Challenger Deep es el punto más profundo del planeta, con una presión de 1 100 atm que equivale al peso de cinco mil elefantes. ¿Te atreverías a descender allí? #shorts #curiosidades #planeta #Marianas #profundidad #presión",
+  "tags": [
+    "Mariana Trench",
+    "Challenger Deep",
+    "deep sea",
+    "pressure",
+    "ocean depth",
+    "submarine",
+    "elephants",
+    "extreme pressure",
+    "record",
+    "earth"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Te aplastarían diez mil novecientos ochenta y cuatro metros bajo el mar?",
+      "prompt_imagen": "Extremely deep ocean trench, darkness, faint light from surface, hyperrealistic photograph",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Allí está el Challenger Deep, el abismo.",
+      "prompt_imagen": "Aerial view of Mariana Trench, showing Challenger Deep, turquoise water, hyperrealistic",
+      "lugar_real": "Mariana Trench"
+    },
+    {
+      "texto": "Mide diez mil novecientos ochenta metros.",
+      "prompt_imagen": "Digital depth meter underwater displaying 10,984 meters, hyperrealistic",
+      "lugar_real": ""
+    },
+    {
+      "texto": "La presión allí alcanza mil cien atmósferas.",
+      "prompt_imagen": "Underwater pressure gauge reading 1,100 atm, hyperrealistic",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Equivale al peso de cinco mil elefantes.",
+      "prompt_imagen": "Large herd of African elephants gathered on savanna, hyperrealistic",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Un submarino nuclear colapsaría al instante.",
+      "prompt_imagen": "Typhoon-class nuclear submarine being crushed by water pressure in deep sea, hyperrealistic",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Nadie ha sobrevivido bajo esa presión extrema.",
+      "prompt_imagen": "Abandoned deep‑sea submersible wreck on ocean floor, dim lighting, hyperrealistic",
+      "lugar_real": ""
+    },
+    {
+      "texto": "¿Te aplastarían diez mil novecientos ochenta y cuatro metros bajo el mar?",
+      "prompt_imagen": "Extremely deep ocean trench, darkness, faint light from surface, hyperrealistic photograph",
+      "lugar_real": ""
+    }
+  ],
+  "modo": "record"
+}
