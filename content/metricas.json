@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T10:56:38.028599+00:00",
+ "actualizado": "2026-12-20T11:02:16.794538+00:00",
  "videos": {
   "WW2jNQKfemQ": {
    "titulo": "¿Qué lago alcanza 1 642 metros de profundidad?",
@@ -4361,6 +4361,10 @@
     [
      "2026-12-19",
      0
+    ],
+    [
+     "2026-12-20",
+     0
     ]
    ]
   },
@@ -4383,6 +4387,10 @@
     ],
     [
      "2026-12-19",
+     0
+    ],
+    [
+     "2026-12-20",
      0
     ]
    ]
@@ -4407,6 +4415,10 @@
     [
      "2026-12-19",
      0
+    ],
+    [
+     "2026-12-20",
+     0
     ]
    ]
   },
@@ -4425,6 +4437,10 @@
     ],
     [
      "2026-12-19",
+     0
+    ],
+    [
+     "2026-12-20",
      0
     ]
    ]
@@ -4445,6 +4461,10 @@
     [
      "2026-12-19",
      0
+    ],
+    [
+     "2026-12-20",
+     0
     ]
    ]
   },
@@ -4464,6 +4484,10 @@
     [
      "2026-12-19",
      0
+    ],
+    [
+     "2026-12-20",
+     0
     ]
    ]
   },
@@ -4478,6 +4502,10 @@
     ],
     [
      "2026-12-19",
+     0
+    ],
+    [
+     "2026-12-20",
      0
     ]
    ]
@@ -4494,6 +4522,10 @@
     [
      "2026-12-19",
      3
+    ],
+    [
+     "2026-12-20",
+     3
     ]
    ]
   },
@@ -4509,39 +4541,88 @@
     [
      "2026-12-19",
      0
+    ],
+    [
+     "2026-12-20",
+     0
     ]
    ]
   },
   "jvjtF3zfNzo": {
    "titulo": "¿Por qué la mayor catarata está bajo el mar?",
    "subida": "2026-12-18T21:30:39+00:00",
-   "vistas": 5,
+   "vistas": 6,
    "historial": [
     [
      "2026-12-19",
      5
+    ],
+    [
+     "2026-12-20",
+     6
     ]
    ]
   },
   "H5q5PdruNyo": {
    "titulo": "¿Cómo sobrevive el colibrí a 5 200 m sin asfixiarse?",
    "subida": "2026-12-18T15:41:39+00:00",
-   "vistas": 4,
+   "vistas": 9,
    "historial": [
     [
      "2026-12-19",
      4
+    ],
+    [
+     "2026-12-20",
+     9
     ]
    ]
   },
   "3G703DrgEKM": {
    "titulo": "¿Por qué este lago soporta 28 rayos por minuto?",
    "subida": "2026-12-18T11:51:35+00:00",
-   "vistas": 3,
+   "vistas": 6,
    "historial": [
     [
      "2026-12-19",
      3
+    ],
+    [
+     "2026-12-20",
+     6
+    ]
+   ]
+  },
+  "YfBGt5UrnKs": {
+   "titulo": "¿Por qué este desierto alimenta al Amazonas a 5 000 km?",
+   "subida": "2026-12-19T20:48:15+00:00",
+   "vistas": 0,
+   "historial": [
+    [
+     "2026-12-20",
+     0
+    ]
+   ]
+  },
+  "rB4UVzyP3yo": {
+   "titulo": "¿Por qué la cueva Movile te asfixia en minutos?",
+   "subida": "2026-12-19T14:56:45+00:00",
+   "vistas": 16,
+   "historial": [
+    [
+     "2026-12-20",
+     16
+    ]
+   ]
+  },
+  "eFe07N2ZFrA": {
+   "titulo": "¿Por qué una cordillera de 65.000 km arde bajo el mar?",
+   "subida": "2026-12-19T11:18:42+00:00",
+   "vistas": 5,
+   "historial": [
+    [
+     "2026-12-20",
+     5
     ]
    ]
   }
