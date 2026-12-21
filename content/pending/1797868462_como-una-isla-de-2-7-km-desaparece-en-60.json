@@ -1,0 +1,54 @@
+{
+  "titulo": "¿Cómo una isla de 2,7 km² desaparece en 60 años?",
+  "descripcion": "Surtsey surgió en 1963 tras una erupción submarina y en menos de seis décadas ha perdido la mitad de su superficie. ¿Te atreverías a pisar una isla que se está erosionando? #shorts #curiosidades #planeta #Surtsey #isla #volcán #erosión",
+  "tags": [
+    "Surtsey",
+    "volcanic island",
+    "Iceland",
+    "island formation",
+    "basalt",
+    "erosion",
+    "1963 eruption",
+    "natural reserve",
+    "lichens",
+    "marine erosion",
+    "geology",
+    "isolated island"
+  ],
+  "escenas": [
+    {
+      "texto": "Una isla emergió en 1963, ¿sobrevivirías?",
+      "prompt_imagen": "Surtsey Island, Iceland, newly emerged volcanic island in 1963, dark basalt cliffs rising from the sea, steam and dramatic early morning light, hyperrealistic photography",
+      "lugar_real": "Surtsey"
+    },
+    {
+      "texto": "Una erupción submarina lanzó basaltos calientes",
+      "prompt_imagen": "Submarine volcanic eruption, molten orange basalt lava flowing into dark ocean water, underwater perspective, hyperrealistic photography"
+    },
+    {
+      "texto": "Alcanzó 2,7 km² en su apogeo",
+      "prompt_imagen": "Aerial view of Surtsey Island at maximum size of 2.7 square kilometers, black volcanic terrain, clear sea surrounding, hyperrealistic photography"
+    },
+    {
+      "texto": "A 34 km de la costa islandesa",
+      "prompt_imagen": "Satellite map showing Surtsey 34 km west of Iceland's coast, turquoise ocean, isolated island, hyperrealistic photography"
+    },
+    {
+      "texto": "Solo líquenes y musgos lograron establecerse",
+      "prompt_imagen": "Close-up of lichens and mosses clinging to black basalt rocks on Surtsey, bright green against dark stone, hyperrealistic photography"
+    },
+    {
+      "texto": "Desde 1965 es reserva natural prohibida",
+      "prompt_imagen": "Researchers in protective gear on Surtsey, temporary scientific camp with no permanent structures, signage indicating nature reserve, hyperrealistic photography"
+    },
+    {
+      "texto": "El mar la redujo a 1,4 km²",
+      "prompt_imagen": "Current aerial image of Surtsey showing eroded coastline, reduced area of 1.4 square kilometers, waves crashing against cliffs, hyperrealistic photography"
+    },
+    {
+      "texto": "¿Sobrevivirías en la isla que desaparece?",
+      "prompt_imagen": "Dramatic view of Surtsey's eroding shoreline, powerful waves hitting the island, cloudy sky, hyperrealistic photography"
+    }
+  ],
+  "modo": "fenomeno"
+}
