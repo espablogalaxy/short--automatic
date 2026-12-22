@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué la cascada de 3.500 metros está bajo el mar?",
+  "descripcion": "Bajo las aguas del estrecho de Dinamarca se oculta la mayor catarata de la Tierra, superando a cualquier salto terrestre. ¿Conocías la existencia de cascadas bajo el océano? #shorts #curiosidades #planeta #océano #naturaleza #ciencia",
+  "tags": [
+    "cascada submarina",
+    "estrecho de dinamarca",
+    "catarata del estrecho de dinamarca",
+    "oceano",
+    "curiosidades del planeta",
+    "datos curiosos",
+    "record del mundo",
+    "naturaleza extrema",
+    "geografia",
+    "abismo marino"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Qué cascada colosal cae bajo el mar?",
+      "prompt_imagen": "Fotografía cinematográfica submarina en aguas profundas del Atlántico Norte, mostrando una inmensa corriente oceánica descendiendo hacia un abismo oscuro, rayos de luz solar penetrando la superficie azul oscuro, estilo documental de National Geographic."
+    },
+    {
+      "texto": "Cae tres mil quinientos metros en picado.",
+      "prompt_imagen": "Fotografía realista de batimetría submarina mostrando un gigantesco acantilado de roca basáltica en el fondo oceánico que desciende miles de metros hacia la oscuridad abisal, agua cristalina y profunda."
+    },
+    {
+      "texto": "Triplica la caída libre del Salto Ángel.",
+      "prompt_imagen": "Fotografía aérea majestuosa del Salto Ángel en Venezuela, agua cayendo desde la cima de un tepuy selvático hacia el vacío, rodeado de niebla y vegetación tropical exuberante, luz de mañana."
+    },
+    {
+      "texto": "Descarga tres millones de toneladas por segundo.",
+      "prompt_imagen": "Fotografía submarina de alta velocidad capturando un descomunal torrente de agua densa fluyendo velozmente sobre el relieve del fondo marino, microburbujas y turbulencia acuática hiperrealista."
+    },
+    {
+      "texto": "Equivale a dos mil cataratas del Niágara.",
+      "prompt_imagen": "Fotografía panorámica aérea de las Cataratas del Niágara con masivo caudal de agua espumosa blanca cayendo con fuerza, nubes de vapor levantándose bajo el sol, sin personas."
+    },
+    {
+      "texto": "Ocurre sumergida en el estrecho de Dinamarca.",
+      "prompt_imagen": "Fotografía aérea cinematográfica del estrecho de Dinamarca, mostrando aguas oceánicas gélidas de color azul marino profundo rodeadas de témpanos de hielo flotantes cerca de la costa de Groenlandia.",
+      "lugar_real": "Denmark Strait cataract"
+    },
+    {
+      "texto": "El agua ártica helada se hunde veloz.",
+      "prompt_imagen": "Fotografía de corte transversal hiperrealista en el océano polar mostrando el choque físico de una masa de agua fría y densa hundiéndose por gravedad bajo agua marina más cálida y clara."
+    },
+    {
+      "texto": "Y genera eternamente este enigma polar:",
+      "prompt_imagen": "Vista panorámica submarina amplia del borde de la cresta submarina donde el agua marina se precipita al abismo infinito, iluminación dramática y profundidad de campo cinematográfica."
+    }
+  ],
+  "modo": "record"
+}

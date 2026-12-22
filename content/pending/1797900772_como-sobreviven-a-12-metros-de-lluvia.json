@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Cómo sobreviven a 12 metros de lluvia?",
+  "descripcion": "En este rincón del planeta caen casi doce mil milímetros de agua al año, suficientes para sumergir casas enteras. ¿Soportarías vivir con lluvia prácticamente todos los días? #shorts #curiosidades #planeta #geografia #lugaresdelmundo #extremo",
+  "tags": [
+    "lugar mas lluvioso del mundo",
+    "mawsynram",
+    "record de lluvia",
+    "pueblo mas lluvioso",
+    "curiosidades del planeta",
+    "lugares extremos",
+    "clima extremo",
+    "geografia extrema",
+    "monzon india",
+    "datos curiosos"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Podrías vivir bajo doce metros de agua?",
+      "prompt_imagen": "Fotografía cinematográfica de una lluvia torrencial masiva cayendo sobre una colina verde tropical, densas cortinas de agua y cielo tormentoso oscuro, plano medio."
+    },
+    {
+      "texto": "Taparía un edificio de cuatro plantas entero.",
+      "prompt_imagen": "Fotografía hiperrealista de un edificio residencial de cuatro plantas bajo una tromba de agua torrencial implacable, calles anegadas con corrientes de agua limpia."
+    },
+    {
+      "texto": "El suelo nunca llega a secarse.",
+      "prompt_imagen": "Plano detalle a ras de suelo de tierra empapada, musgo verde brillante saturado de agua y charcos infinitos bajo un aguacero constante."
+    },
+    {
+      "texto": "Las nubes del monzón descargan sin descanso.",
+      "prompt_imagen": "Vista panorámica de densas nubes de monzón grises y cargadas chocando violentamente contra montañas verdes tropicales, cortinas de lluvia intensa."
+    },
+    {
+      "texto": "Por eso usan caparazones gigantes de bambú.",
+      "prompt_imagen": "Fotografía de documental de un aldeano local caminando bajo la lluvia torrencial cubierto por un gran knup tradicional hecho de bambú y hojas que cubre todo su torso."
+    },
+    {
+      "texto": "Y cruzan puentes hechos con raíces vivas.",
+      "prompt_imagen": "Fotografía de un puente de raíces vivas de higuera entrelazadas cruzando un río caudaloso en plena selva tropical brumosa de Meghalaya."
+    },
+    {
+      "texto": "Ocurre en Mawsynram, el pueblo más lluvioso.",
+      "prompt_imagen": "Vista aérea realista del pueblo de Mawsynram entre colinas verdes envuelto en densa niebla y lluvia constante, tejados de chapa goteando.",
+      "lugar_real": "Mawsynram"
+    },
+    {
+      "texto": "Por eso muchos se preguntan:",
+      "prompt_imagen": "Primer plano cinematográfico de una persona mirando al cielo nublado mientras caen gruesas gotas de lluvia sobre su rostro empapado."
+    }
+  ],
+  "modo": "record"
+}
