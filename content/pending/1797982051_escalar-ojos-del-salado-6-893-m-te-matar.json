@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Escalar Ojos del Salado (6 893 m) te mataría?",
+  "descripcion": "Ojos del Salado es el volcán activo más alto del planeta, con 6 893 m de altitud. Descubre por qué subir a su cima puede ser fatal. ¿Te atreverías a subir a la cima más alta?",
+  "tags": [
+    "Ojos del Salado",
+    "volcán más alto",
+    "volcán activo",
+    "altura extrema",
+    "Burj Khalifa",
+    "oxígeno",
+    "montañismo extremo",
+    "peligro",
+    "geografía",
+    "Chile"
+  ],
+  "escenas": [
+    {
+      "texto": "Escalar Ojos del Salado te mataría",
+      "prompt_imagen": "Aerial view of Ojos del Salado volcano, barren desert landscape, dramatic early‑morning light, hyperrealistic",
+      "lugar_real": "Ojos del Salado"
+    },
+    {
+      "texto": "6 893 metros de pura roca",
+      "prompt_imagen": "Close‑up of summit sign at Ojos del Salado displaying 6,893 meters, rocky terrain, hyperrealistic"
+    },
+    {
+      "texto": "Ocho veces la altura del Burj Khalifa",
+      "prompt_imagen": "Split image showing Ojos del Salado volcano beside eight Burj Khalifa skyscrapers stacked vertically, hyperrealistic"
+    },
+    {
+      "texto": "A esa altitud el oxígeno es 40 %",
+      "prompt_imagen": "Climber exhaling thin vapor at high altitude, Ojos del Salado background, clear sky, hyperrealistic"
+    },
+    {
+      "texto": "Tu cuerpo pierde la conciencia en minutos",
+      "prompt_imagen": "Climber collapsing on a snowy slope of Ojos del Salado, dramatic lighting, hyperrealistic"
+    },
+    {
+      "texto": "El volcán activo más alto del planeta",
+      "prompt_imagen": "World map highlighting Ojos del Salado as the highest active volcano, hyperrealistic"
+    },
+    {
+      "texto": "Su cima está cubierta de nieve eterna",
+      "prompt_imagen": "Snow‑covered summit of Ojos del Salado under a clear blue sky, hyperrealistic"
+    },
+    {
+      "texto": "¿Escalar Ojos del Salado te mataría?",
+      "prompt_imagen": "Aerial view of Ojos del Salado volcano with dramatic clouds, hyperrealistic"
+    }
+  ],
+  "modo": "record"
+}

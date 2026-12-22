@@ -1,0 +1,59 @@
+{
+  "titulo": "¿Podrías sobrevivir al abismo de 10 984 m?",
+  "descripcion": "El Challenger Deep, con 10 984 metros, es más profundo que 34 Torres Eiffel apiladas. ¿Te atreverías a sumergirte en este abismo? #shorts #curiosidades #planeta #Marianas #profundidad #océano",
+  "tags": [
+    "Challenger Deep",
+    "Mariana Trench",
+    "deepest ocean",
+    "ocean trench",
+    "10 984 metros",
+    "Everest comparison",
+    "pressure",
+    "submarine",
+    "ocean facts",
+    "extreme places"
+  ],
+  "escenas": [
+    {
+      "texto": "Este abismo te aplastaría al instante",
+      "prompt_imagen": "Fotografía hiperrealista del fondo del Challenger Deep, oscuridad profunda, luz tenue filtrándose, sensación de presión extrema",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Es la fosa más profunda del planeta",
+      "prompt_imagen": "Mapa del océano Pacífico con la Fosa de las Marianas resaltada en rojo, estilo de reporte científico",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Llamada Challenger Deep, en las Marianas",
+      "prompt_imagen": "Submarino explorador en el Challenger Deep, luces azules iluminando el lecho marino, vista panorámica bajo el agua",
+      "lugar_real": "Mariana Trench"
+    },
+    {
+      "texto": "Alcanza diez mil novecientos ochenta metros",
+      "prompt_imagen": "Regla vertical sumergida marcando la profundidad de 10 984 metros en el fondo marino, estilo documental",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Eso supera la altura del Everest",
+      "prompt_imagen": "Montaña del Everest emergiendo del agua, comparada con el trench, mostrando la diferencia de altura",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Más alto que 34 Torres Eiffel apiladas",
+      "prompt_imagen": "Treinta y cuatro Torres Eiffel una encima de otra bajo el agua, indicando la altura total del Challenger Deep",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Imagina el agua aplastando cualquier submarino",
+      "prompt_imagen": "Submarino antiguo deformado por la presión extrema del Challenger Deep, burbujas y distorsión del metal",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Ese abismo te aplastaría al instante",
+      "prompt_imagen": "Repetición del fondo del Challenger Deep, idéntica a la primera escena, reforzando la sensación de peligro",
+      "lugar_real": ""
+    }
+  ],
+  "modo": "record"
+}
