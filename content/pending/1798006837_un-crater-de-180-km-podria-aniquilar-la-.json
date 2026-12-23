@@ -1,0 +1,54 @@
+{
+  "titulo": "¿Un cráter de 180 km podría aniquilar la humanidad?",
+  "descripcion": "El cráter de Chicxulub, de 180 km de diámetro, es la huella del impacto que extinguió a los dinosaurios. ¿Te atreverías a vivir bajo sus consecuencias? #shorts #curiosidades #planeta #Chicxulub #impacto #extinción #ciencia",
+  "tags": [
+    "Chicxulub crater",
+    "impact crater",
+    "dinosaur extinction",
+    "180 km",
+    "satellite imagery",
+    "Earth from space",
+    "impact energy",
+    "megatons",
+    "geological disaster",
+    "Yucatán",
+    "space view",
+    "planet Earth"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Un cráter de 180 km acabaría todo?",
+      "prompt_imagen": "Satellite image of the Chicxulub impact crater, visible circular depression on the Yucatán Peninsula, high contrast, hyperrealistic photography"
+    },
+    {
+      "texto": "Este es el cráter de Chicxulub.",
+      "prompt_imagen": "Aerial view of the Yucatán Peninsula highlighting the Chicxulub crater with clear boundaries, dramatic lighting, hyperrealistic style",
+      "lugar_real": "Chicxulub crater"
+    },
+    {
+      "texto": "Mide ciento ochenta kilómetros de diámetro.",
+      "prompt_imagen": "Topographic map of Chicxulub crater with a scale bar showing 180 km across, realistic rendering"
+    },
+    {
+      "texto": "Se ve claramente desde satélites.",
+      "prompt_imagen": "Earth seen from space with a highlighted circular area marking Chicxulub crater, satellite perspective, vivid colors"
+    },
+    {
+      "texto": "Energía similar a cien millones de megatones.",
+      "prompt_imagen": "Illustration of a massive explosion over the crater, fireball comparable to 100 million megatons, hyperrealistic photography"
+    },
+    {
+      "texto": "Provocó incendios globales y oscuridad total.",
+      "prompt_imagen": "Global view of Earth covered by darkened atmosphere and widespread firestorms, dramatic lighting, hyperrealistic"
+    },
+    {
+      "texto": "Un impacto hoy acabaría la civilización.",
+      "prompt_imagen": "Modern metropolis under a massive dust cloud, people looking up in panic, realistic cinematic style"
+    },
+    {
+      "texto": "¿Sobrevivirías a un cráter de 180 km?",
+      "prompt_imagen": "Satellite image of the Chicxulub impact crater again, same perspective as first scene, hyperrealistic photography"
+    }
+  ],
+  "modo": "lugar"
+}
