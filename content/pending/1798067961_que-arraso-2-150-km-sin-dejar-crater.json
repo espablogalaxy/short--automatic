@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué arrasó 2 150 km² sin dejar cráter?",
+  "descripcion": "En 1908 un meteoro explotó sobre la Siberia, devastando más de dos mil kilómetros cuadrados sin crear cráter. ¿Te atreverías a caminar por el bosque que quedó marcado? #shorts #curiosidades #planeta #Tunguska #meteorito #impacto",
+  "tags": [
+    "Tunguska",
+    "meteorito",
+    "impacto",
+    "explosión aérea",
+    "Siberia",
+    "Leonid Kulik",
+    "1908",
+    "destrucción forestal",
+    "sin cráter",
+    "megaton",
+    "evento"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Qué arrasó 2 150 km² sin cráter?",
+      "prompt_imagen": "Mapa aéreo del bosque de Siberia resaltando un área de 2 150 km² en rojo, fotografía hiperrrealista, sin texto ni logos"
+    },
+    {
+      "texto": "Un meteoro explotó sobre Siberia, 1908.",
+      "prompt_imagen": "Meteoro brillante cruzando el cielo nocturno sobre un denso bosque siberiano, fotografía hiperrrealista"
+    },
+    {
+      "texto": "Liberó diez megatones, como bomba nuclear.",
+      "prompt_imagen": "Nube de explosión tipo hongo sobre la tundra siberiana, vista satelital, foto hiperrrealista"
+    },
+    {
+      "texto": "El pulso térmico quemó 80 % de árboles.",
+      "prompt_imagen": "Bosque siberiano parcialmente quemado, árboles carbonizados y suelo ennegrecido, fotografía realista"
+    },
+    {
+      "texto": "La onda derribó casas a 40 km.",
+      "prompt_imagen": "Cabañas de madera derribadas entre árboles caídos en zona forestal, foto realista"
+    },
+    {
+      "texto": "Leonid Kulik estudió el sitio en 1921.",
+      "prompt_imagen": "Leonid Kulik con su equipo de expedición en 1921, foto histórica en blanco y negro estilo realista"
+    },
+    {
+      "texto": "Sin cráter: explosión a 2 km altitude.",
+      "prompt_imagen": "Ilustración del meteoro detonando a 2 km sobre la superficie, vista lateral, fotografía hiperrrealista"
+    },
+    {
+      "texto": "¿Qué arrasó 2 150 km² sin cráter?",
+      "prompt_imagen": "Mapa aéreo del bosque de Siberia resaltando el mismo área de 2 150 km² en rojo, fotografía hiperrrealista"
+    }
+  ],
+  "modo": "fenomeno"
+}
