@@ -1,0 +1,51 @@
+{
+  "titulo": "¿Cómo un tardígrado sobrevive a 150 °C?",
+  "descripcion": "Los tardígrados pueden resistir 150 °C durante dos minutos sin morir. ¿Te atreverías a probarlo? #shorts #curiosidades #planeta #tardigrados #extremófilos #ciencia",
+  "tags": [
+    "tardígrado",
+    "water bear",
+    "extreme heat",
+    "150°C",
+    "Horikawa 2008",
+    "desiccation",
+    "tun state",
+    "extremófilo",
+    "supervivencia",
+    "ciencia"
+  ],
+  "escenas": [
+    {
+      "texto": "Un calor de 150 °C te mata",
+      "prompt_imagen": "Close-up of a digital thermometer displaying 150 °C, background of scorching desert, hyperrealistic photography"
+    },
+    {
+      "texto": "Pero el tardígrado lo sobrevive sin daño",
+      "prompt_imagen": "Microscopic image of a tardigrade (water bear) swimming in water, high magnification, hyperrealistic"
+    },
+    {
+      "texto": "Miden menos de un milímetro, casi invisibles",
+      "prompt_imagen": "Microscope view showing a tardigrade less than one millimeter long, with a scale bar, hyperrealistic"
+    },
+    {
+      "texto": "Descubiertos en 2008 por Horikawa, Japón",
+      "prompt_imagen": "Portrait of Japanese scientist K. Horikawa in a 2008 laboratory, holding a petri dish, hyperrealistic"
+    },
+    {
+      "texto": "Resistieron 150 °C durante dos minutos, récord",
+      "prompt_imagen": "Tardigrade on a heated microscope slide, temperature gauge at 150 °C, showing survival, hyperrealistic"
+    },
+    {
+      "texto": "Al deshidratarse forman un tun protector",
+      "prompt_imagen": "Tardigrade in desiccated tun state, curled into a ball, under microscope, hyperrealistic"
+    },
+    {
+      "texto": "Su ADN se protege en modo tun",
+      "prompt_imagen": "Close-up of DNA double helix inside a tardigrade tun, highlighted protective proteins, hyperrealistic"
+    },
+    {
+      "texto": "Ese calor de 150 °C te mata",
+      "prompt_imagen": "Digital thermometer still showing 150 °C, same composition as first scene, hyperrealistic"
+    }
+  ],
+  "modo": "fenomeno"
+}
