@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué es imposible desembarcar en Bouvet?",
+  "descripcion": "La Isla Bouvet es el punto de tierra más aislado del planeta y acceder a ella es una pesadilla náutica. ¿Te atreverías a visitarla en helicóptero? #shorts #curiosidades #planeta #geografia #islas #naturalezaextrema",
+  "tags": [
+    "isla bouvet",
+    "bouvet island",
+    "islas remotas",
+    "lugares extremos",
+    "antartida",
+    "curiosidades del planeta",
+    "geografia extrema",
+    "islas desiertas",
+    "oceanos del mundo",
+    "misterios de la tierra"
+  ],
+  "escenas": [
+    {
+      "texto": "Desembarcar en esta isla remota resulta letal.",
+      "prompt_imagen": "Fotografía cinematográfica de una costa salvaje y hostil en el Atlántico Sur, con olas monstruosas rompiendo con violencia contra rocas negras y témpanos de hielo, mar embravecido y cielo gris tormentoso."
+    },
+    {
+      "texto": "Dista a 1.700 kilómetros de la Antártida.",
+      "prompt_imagen": "Fotografía aérea cenital hiperrealista que muestra una solitaria isla volcánica cubierta de nieve en medio de la inmensidad del océano polar profundo y azul oscuro.",
+      "lugar_real": "Bouvet Island"
+    },
+    {
+      "texto": "Ningún barco puede tocar su costa escarpada.",
+      "prompt_imagen": "Fotografía documental de un barco de expedición polar navegando con dificultad a cientos de metros de acantilados infranqueables de roca oscura y hielo, mar encrespado."
+    },
+    {
+      "texto": "Muros de 500 metros caen al mar.",
+      "prompt_imagen": "Plano contrapicado hiperrealista de colosales acantilados verticales de hielo glaciar y roca basáltica de 500 metros de altura desplomándose directamente sobre el océano tempestuoso."
+    },
+    {
+      "texto": "El 93 por ciento es puro hielo.",
+      "prompt_imagen": "Vista panorámica de dron sobre la superficie de la isla Bouvet, una cúpula masiva de glaciar blanco y grietas profundas que cubre todo el relieve montañoso bajo una niebla helada."
+    },
+    {
+      "texto": "Olas gigantes y vientos brutales la azotan.",
+      "prompt_imagen": "Fotografía de acción capturando una ola rompiente de diez metros de altura pulverizándose contra un saliente de hielo en la costa, rocío marino denso arrastrado por vendavales árticos."
+    },
+    {
+      "texto": "Solo helicópteros logran pisar su cumbre helada.",
+      "prompt_imagen": "Fotografía hiperrealista de un helicóptero rojo de rescate ártico aterrizando sobre una planicie de nieve compacta en la cima de un glaciar remoto, rodeado de niebla polar."
+    },
+    {
+      "texto": "Por eso desembarcar aquí sigue siendo letal.",
+      "prompt_imagen": "Plano general dramático de la impenetrable costa de la isla Bouvet, con olas violentas chocando contra paredes heladas bajo un cielo crepuscular frío y amenazante."
+    }
+  ],
+  "modo": "lugar"
+}

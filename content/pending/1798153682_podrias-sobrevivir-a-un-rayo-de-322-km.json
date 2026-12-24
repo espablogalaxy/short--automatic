@@ -1,0 +1,51 @@
+{
+  "titulo": "¿Podrías sobrevivir a un rayo de 322 km?",
+  "descripcion": "El 23 julio 2020 se registró el rayo más largo del planeta: 322 km, sobre Brasil. Imagina estar bajo él. ¿Te atreverías a cruzar su camino? #shorts #curiosidades #planeta #rayo #tormenta #Brasil #meteorología",
+  "tags": [
+    "rayo",
+    "relámpago",
+    "tormenta eléctrica",
+    "Brasil",
+    "322 km",
+    "longest lightning",
+    "ciencia",
+    "meteorología",
+    "fenómeno atmosférico"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Podrías sobrevivir a un rayo de 322 km?",
+      "prompt_imagen": "Oscura tormenta con un rayo gigantesco cruzando el cielo sobre un campo abierto, foto hiperrealista, iluminación dramática"
+    },
+    {
+      "texto": "Es el relámpago más largo jamás medido.",
+      "prompt_imagen": "Primer plano del relámpago brillante en el cielo nocturno, detalle de la descarga eléctrica, foto hiperrealista"
+    },
+    {
+      "texto": "Ocurrió el 23 julio 2020 sobre Brasil.",
+      "prompt_imagen": "Mapa satelital del sur de Brasil con nubes de tormenta, foto hiperrealista",
+      "lugar_real": "Brazil"
+    },
+    {
+      "texto": "Recorría 322 kilómetros en menos de un segundo.",
+      "prompt_imagen": "Rayo extendido visible durante menos de un segundo, efecto de luz congelado, foto hiperrealista"
+    },
+    {
+      "texto": "a la distancia entre Madrid y Valencia",
+      "prompt_imagen": "Mapa comparativo mostrando la distancia entre Madrid y Valencia marcada sobre la península ibérica, foto hiperrealista"
+    },
+    {
+      "texto": "Libera mil millones de voltios",
+      "prompt_imagen": "Panel de medición con lectura de 1 000 000 000 voltios, foto hiperrealista"
+    },
+    {
+      "texto": "Capaz de vaporizar una casa entera",
+      "prompt_imagen": "Casa típica siendo consumida por una explosión eléctrica, foto hiperrealista, fuego y chispas"
+    },
+    {
+      "texto": "¿Te atreverías a cruzar su camino?",
+      "prompt_imagen": "Silhouette de una persona caminando bajo una tormenta con un rayo cruzando el cielo, foto hiperrealista"
+    }
+  ],
+  "modo": "record"
+}

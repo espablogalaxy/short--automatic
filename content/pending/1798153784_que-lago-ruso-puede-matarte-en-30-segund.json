@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué lago ruso puede matarte en 30 segundos?",
+  "descripcion": "El lago Karachay en el sur de los Urales fue usado como depósito nuclear y llegó a emitir 600 Sv/h, una dosis letal en menos de un minuto. ¿Te atreverías a acercarte a ese lugar? #shorts #curiosidades #planeta #radiación #LagoKarachay #peligro",
+  "tags": [
+    "Lake Karachay",
+    "radioactive lake",
+    "radiation danger",
+    "Soviet nuclear waste",
+    "600 Sv/h",
+    "lethal dose",
+    "Russia",
+    "environmental disaster",
+    "nuclear contamination",
+    "extreme radiation"
+  ],
+  "escenas": [
+    {
+      "texto": "Un lago ruso mata en 30 segundos.",
+      "prompt_imagen": "Aerial view of a dry, cracked salt lake in the Russian steppe, barren landscape, dramatic cloudy sky, hyperrealistic photography"
+    },
+    {
+      "texto": "Se llama Karachay, cerca de Orenburgo.",
+      "prompt_imagen": "Satellite image of Lake Karachay, Russia, small oval water body surrounded by desert, clear details, hyperrealistic",
+      "lugar_real": "Lake Karachay"
+    },
+    {
+      "texto": "En 1968, la URSS lo llenó.",
+      "prompt_imagen": "Black‑and‑white historic photo of Soviet workers loading barrels into a lake, industrial scene, hyperrealistic"
+    },
+    {
+      "texto": "La radiación alcanzó 600 Sv por hora.",
+      "prompt_imagen": "Close‑up of a Geiger counter display reading 600 Sieverts per hour beside a lake shore, dramatic lighting, hyperrealistic"
+    },
+    {
+      "texto": "Una dosis letal son cinco Sieverts.",
+      "prompt_imagen": "Graphic of a human silhouette with radiation symbols, number 5 Sv highlighted, scientific illustration style, hyperrealistic"
+    },
+    {
+      "texto": "Eso equivale a morir en medio minuto.",
+      "prompt_imagen": "Digital timer counting down from 30 seconds over a glowing lake surface, tense atmosphere, hyperrealistic"
+    },
+    {
+      "texto": "Hoy el sitio está sellado, zona contaminada.",
+      "prompt_imagen": "Modern fenced perimeter with warning signs around a dried lake bed, overgrown vegetation, hyperrealistic"
+    },
+    {
+      "texto": "¿Te atreverías a pisar ese lago mortal?",
+      "prompt_imagen": "First‑person view of a single boot hovering over cracked lake crust, ominous lighting, hyperrealistic"
+    }
+  ],
+  "modo": "fenomeno"
+}
