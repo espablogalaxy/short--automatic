@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T12:35:52.944650+00:00",
+ "actualizado": "2026-12-24T12:44:26.021478+00:00",
  "videos": {
   "WW2jNQKfemQ": {
    "titulo": "¿Qué lago alcanza 1 642 metros de profundidad?",
@@ -4685,6 +4685,10 @@
     [
      "2026-12-23",
      0
+    ],
+    [
+     "2026-12-24",
+     0
     ]
    ]
   },
@@ -4707,6 +4711,10 @@
     ],
     [
      "2026-12-23",
+     23
+    ],
+    [
+     "2026-12-24",
      23
     ]
    ]
@@ -4731,13 +4739,17 @@
     [
      "2026-12-23",
      5
+    ],
+    [
+     "2026-12-24",
+     5
     ]
    ]
   },
   "pqAboGVaqWc": {
    "titulo": "¿Una lava de 60 km/h puede alcanzar tu casa en 10 min?",
    "subida": "2026-12-20T20:59:38+00:00",
-   "vistas": 1,
+   "vistas": 0,
    "historial": [
     [
      "2026-12-21",
@@ -4750,6 +4762,10 @@
     [
      "2026-12-23",
      1
+    ],
+    [
+     "2026-12-24",
+     0
     ]
    ]
   },
@@ -4768,6 +4784,10 @@
     ],
     [
      "2026-12-23",
+     0
+    ],
+    [
+     "2026-12-24",
      0
     ]
    ]
@@ -4788,6 +4808,10 @@
     [
      "2026-12-23",
      1
+    ],
+    [
+     "2026-12-24",
+     1
     ]
    ]
   },
@@ -4803,13 +4827,17 @@
     [
      "2026-12-23",
      1
+    ],
+    [
+     "2026-12-24",
+     1
     ]
    ]
   },
   "nzt2yyBWEIc": {
    "titulo": "¿Por qué esta cueva letal pasó 5 millones de años sellada?",
    "subida": "2026-12-21T18:45:47+00:00",
-   "vistas": 3,
+   "vistas": 4,
    "historial": [
     [
      "2026-12-22",
@@ -4818,13 +4846,17 @@
     [
      "2026-12-23",
      3
+    ],
+    [
+     "2026-12-24",
+     4
     ]
    ]
   },
   "4JhWX7-FfmA": {
    "titulo": "¿Podría una lava de 14 km³ destruir tu país?",
    "subida": "2026-12-21T13:56:53+00:00",
-   "vistas": 10,
+   "vistas": 11,
    "historial": [
     [
      "2026-12-22",
@@ -4833,6 +4865,10 @@
     [
      "2026-12-23",
      10
+    ],
+    [
+     "2026-12-24",
+     11
     ]
    ]
   },
@@ -4844,28 +4880,73 @@
     [
      "2026-12-23",
      0
+    ],
+    [
+     "2026-12-24",
+     0
     ]
    ]
   },
   "KhJ9f6mJI_w": {
    "titulo": "¿Qué falla provocó 5 m de desplazamiento y olas de 30 m?",
    "subida": "2026-12-22T16:35:33+00:00",
-   "vistas": 4,
+   "vistas": 3,
    "historial": [
     [
      "2026-12-23",
      4
+    ],
+    [
+     "2026-12-24",
+     3
     ]
    ]
   },
   "YO2ykogpeP0": {
    "titulo": "¿Por qué la arena del Desierto de Namib ruge a 110 dB?",
    "subida": "2026-12-22T13:18:20+00:00",
-   "vistas": 4,
+   "vistas": 10,
    "historial": [
     [
      "2026-12-23",
      4
+    ],
+    [
+     "2026-12-24",
+     10
+    ]
+   ]
+  },
+  "JoicU61--rM": {
+   "titulo": "¿Qué te arrasaría una lava a 60 km/h?",
+   "subida": "2026-12-23T22:36:49+00:00",
+   "vistas": 0,
+   "historial": [
+    [
+     "2026-12-24",
+     0
+    ]
+   ]
+  },
+  "esqASmaU9Gw": {
+   "titulo": "¿Por qué el desierto de Lut alcanza 70,7 °C desde el espacio?",
+   "subida": "2026-12-23T16:25:26+00:00",
+   "vistas": 0,
+   "historial": [
+    [
+     "2026-12-24",
+     0
+    ]
+   ]
+  },
+  "0jp2wBWg054": {
+   "titulo": "¿Cómo un lago mató a 1 700 personas en 1986?",
+   "subida": "2026-12-23T12:57:41+00:00",
+   "vistas": 0,
+   "historial": [
+    [
+     "2026-12-24",
+     0
     ]
    ]
   }
