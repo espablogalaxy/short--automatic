@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Podrías sobrevivir a 2 600 km del continente?",
+  "descripcion": "Bouvet Island es la tierra más aislada del planeta, a 2 600 km del continente más cercano y 1 600 km de la isla más próxima. ¿Te atreverías a quedarte allí? #shorts #curiosidades #planeta #islasaisladas #Bouvet #aislamiento",
+  "tags": [
+    "Bouvet Island",
+    "isla más aislada",
+    "aislamiento extremo",
+    "distancia al continente",
+    "islas remotas",
+    "exploración polar",
+    "geografía extrema",
+    "vida en aislamiento",
+    "mar abierto",
+    "señal satelital"
+  ],
+  "escenas": [
+    {
+      "texto": "A 2 600 km del continente",
+      "prompt_imagen": "Aerial view of endless ocean with a tiny dot representing Bouvet Island, dramatic lighting, hyperrealistic, no text"
+    },
+    {
+      "texto": "¿Qué pasaría si el móvil falla totalmente?",
+      "prompt_imagen": "Close-up of a dead smartphone on a snowy rock under dark clouds, hyperrealistic"
+    },
+    {
+      "texto": "Estás en Bouvet, la isla fantasma",
+      "prompt_imagen": "Bouvet Island's icy volcanic landscape, foggy and barren, hyperrealistic",
+      "lugar_real": "Bouvet Island"
+    },
+    {
+      "texto": "Solo 10 personas han pisado su suelo",
+      "prompt_imagen": "Footprints in fresh snow on Bouvet Island, isolated, hyperrealistic"
+    },
+    {
+      "texto": "A 1 600 km del archipiélago más cercano",
+      "prompt_imagen": "Map view showing a distance line from Bouvet Island to South Georgia islands across the ocean, hyperrealistic"
+    },
+    {
+      "texto": "Eso equivale a cruzar España cinco veces",
+      "prompt_imagen": "Illustrated route crossing Spain highlighted five times on a map, hyperrealistic"
+    },
+    {
+      "texto": "La señal satelital tarda 12 s",
+      "prompt_imagen": "Satellite dish perched on an icy cliff with visualized signal waves, hyperrealistic"
+    },
+    {
+      "texto": "A 2 600 km, ¿sobrevivirías?",
+      "prompt_imagen": "Stormy sea surrounding a lone rocky island under a dramatic sky, hyperrealistic"
+    }
+  ],
+  "modo": "record"
+}
