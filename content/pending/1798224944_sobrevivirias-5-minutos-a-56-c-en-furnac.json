@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Sobrevivirías 5 minutos a 56 °C en Furnace Creek?",
+  "descripcion": "En 1913 Furnace Creek registró 56,7 °C, la temperatura más alta jamás medida en la Tierra. ¿Te atreverías a pasar 5 minutos bajo ese calor? #shorts #curiosidades #planeta #deathvalley #temperaturaextrema #furnacecreek",
+  "tags": [
+    "Furnace Creek",
+    "Death Valley",
+    "56°C",
+    "record temperature",
+    "1913",
+    "desert heat",
+    "extreme heat",
+    "low elevation",
+    "dry air",
+    "high temperature"
+  ],
+  "escenas": [
+    {
+      "texto": "56 °C en un pueblo habitado.",
+      "prompt_imagen": "A small desert settlement in Death Valley with a red digital thermometer displaying 56 °C, sand dunes and bright sun, hyperrealistic photograph."
+    },
+    {
+      "texto": "Furnace Creek, Valle de la Muerte.",
+      "prompt_imagen": "Furnace Creek signpost in Death Valley, California, USA, desert landscape with distant mountains, hyperrealistic photograph.",
+      "lugar_real": "Furnace Creek, Death Valley"
+    },
+    {
+      "texto": "Temperatura récord: 56,7 °C, 1913.",
+      "prompt_imagen": "Historic newspaper headline from 1913 reporting a temperature of 56.7 °C at Furnace Creek Ranch, Death Valley, hyperrealistic."
+    },
+    {
+      "texto": "¿Por qué sube tanto? Aire seco.",
+      "prompt_imagen": "Clear blue sky over Death Valley with intense sunlight, no clouds, hyperrealistic photograph."
+    },
+    {
+      "texto": "Baja altitud, 86 m bajo nivel mar.",
+      "prompt_imagen": "Topographic map inset showing Furnace Creek 86 m below sea level, contour lines and elevation markers, hyperrealistic."
+    },
+    {
+      "texto": "Suelos oscuros absorben sol, calientan aire.",
+      "prompt_imagen": "Dark volcanic soil in Death Valley absorbing sunlight, warm air rising above, hyperrealistic photograph."
+    },
+    {
+      "texto": "Los residentes duermen bajo ventiladores y sombra.",
+      "prompt_imagen": "Interior of a desert house in Furnace Creek with fans running, curtains closed, residents sleeping, hyperrealistic."
+    },
+    {
+      "texto": "¿Sobrevivirías 5 minutos a 56 °C?",
+      "prompt_imagen": "Close-up of a digital thermometer reading 56 °C against a desert background, question mark overlay, hyperrealistic."
+    }
+  ],
+  "modo": "fenomeno"
+}
