@@ -1,0 +1,52 @@
+{
+  "titulo": "¿58 m de subida del mar destruirían tu ciudad?",
+  "descripcion": "La Antártida almacena 30 millones de km³ de hielo. Si todo se derrite, el nivel del mar subiría 58 metros, suficiente para hundir costas. ¿Te atreverías a vivir allí? #shorts #curiosidades #planeta #Antártida #nivelmar #glaciares",
+  "tags": [
+    "Antártida",
+    "hielo",
+    "nivel del mar",
+    "glaciares",
+    "cambio climático",
+    "derretimiento",
+    "58 metros",
+    "tsunami",
+    "iceberg",
+    "récord"
+  ],
+  "escenas": [
+    {
+      "texto": "Un derrame de hielo hundiría tu ciudad",
+      "prompt_imagen": "Vista aérea de una ciudad costera bajo nubes amenazantes, mar agitado, estilo fotografía hiperrealista, sin personas"
+    },
+    {
+      "texto": "La Antártida contiene 30 millones km³ hielo",
+      "prompt_imagen": "Extenso paisaje de la Antártida, hielo blanco infinito, vista aérea, fotografía hiperrealista",
+      "lugar_real": "Antarctic Ice Sheet"
+    },
+    {
+      "texto": "Eso subiría el nivel mar 58 metros",
+      "prompt_imagen": "Mapa mundi con nivel del mar elevado 58 metros, línea roja sobre continentes, estilo fotográfico realista"
+    },
+    {
+      "texto": "58 m supera la Torre Eiffel",
+      "prompt_imagen": "Torre Eiffel con una regla vertical marcando 58 metros por encima, foto realista, fondo azul"
+    },
+    {
+      "texto": "Una ola así arrasaría nuestras costas",
+      "prompt_imagen": "Enorme ola gigante rompiendo contra costa rocosa, agua enorme, estilo fotografía hiperrealista"
+    },
+    {
+      "texto": "Solo 1 % de derretimiento = 0,6 m",
+      "prompt_imagen": "Pequeño iceberg derritiéndose, con una barra que muestra aumento de nivel del mar de 0,6 metros, foto realista"
+    },
+    {
+      "texto": "Cada año pierde 250 km³ de hielo",
+      "prompt_imagen": "Vista satelital del continente antártico mostrando reducción de hielo, etiqueta '250 km³ perdidos al año', foto hiperrealista"
+    },
+    {
+      "texto": "¿Un derrame de hielo hundiría tu ciudad?",
+      "prompt_imagen": "Vista aérea de una ciudad costera bajo nubes amenazantes, mar agitado, estilo fotografía hiperrealista, sin personas"
+    }
+  ],
+  "modo": "record"
+}
