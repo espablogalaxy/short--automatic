@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T12:30:37.399179+00:00",
+ "actualizado": "2026-12-26T11:52:23.315997+00:00",
  "videos": {
   "WW2jNQKfemQ": {
    "titulo": "¿Qué lago alcanza 1 642 metros de profundidad?",
@@ -4847,6 +4847,10 @@
     [
      "2026-12-25",
      1
+    ],
+    [
+     "2026-12-26",
+     1
     ]
    ]
   },
@@ -4870,13 +4874,17 @@
     [
      "2026-12-25",
      4
+    ],
+    [
+     "2026-12-26",
+     4
     ]
    ]
   },
   "4JhWX7-FfmA": {
    "titulo": "¿Podría una lava de 14 km³ destruir tu país?",
    "subida": "2026-12-21T13:56:53+00:00",
-   "vistas": 11,
+   "vistas": 14,
    "historial": [
     [
      "2026-12-22",
@@ -4893,6 +4901,10 @@
     [
      "2026-12-25",
      11
+    ],
+    [
+     "2026-12-26",
+     14
     ]
    ]
   },
@@ -4911,6 +4923,10 @@
     ],
     [
      "2026-12-25",
+     0
+    ],
+    [
+     "2026-12-26",
      0
     ]
    ]
@@ -4931,6 +4947,10 @@
     [
      "2026-12-25",
      4
+    ],
+    [
+     "2026-12-26",
+     4
     ]
    ]
   },
@@ -4950,13 +4970,17 @@
     [
      "2026-12-25",
      10
+    ],
+    [
+     "2026-12-26",
+     10
     ]
    ]
   },
   "JoicU61--rM": {
    "titulo": "¿Qué te arrasaría una lava a 60 km/h?",
    "subida": "2026-12-23T22:36:49+00:00",
-   "vistas": 0,
+   "vistas": 1,
    "historial": [
     [
      "2026-12-24",
@@ -4965,6 +4989,10 @@
     [
      "2026-12-25",
      0
+    ],
+    [
+     "2026-12-26",
+     1
     ]
    ]
   },
@@ -4979,6 +5007,10 @@
     ],
     [
      "2026-12-25",
+     0
+    ],
+    [
+     "2026-12-26",
      0
     ]
    ]
@@ -4995,39 +5027,88 @@
     [
      "2026-12-25",
      0
+    ],
+    [
+     "2026-12-26",
+     0
     ]
    ]
   },
   "5cY8Bx1JcDU": {
    "titulo": "¿Qué lago turquesa disuelve metal con pH 0,2?",
    "subida": "2026-12-24T22:25:52+00:00",
-   "vistas": 0,
+   "vistas": 1,
    "historial": [
     [
      "2026-12-25",
      0
+    ],
+    [
+     "2026-12-26",
+     1
     ]
    ]
   },
   "4GjdA58XNFQ": {
    "titulo": "¿Por qué estas cuchillas de hielo de 5 metros no gotean?",
    "subida": "2026-12-24T16:15:11+00:00",
-   "vistas": 7,
+   "vistas": 9,
    "historial": [
     [
      "2026-12-25",
      7
+    ],
+    [
+     "2026-12-26",
+     9
     ]
    ]
   },
   "wP_G4SATf7Q": {
    "titulo": "¿Te aplastarían 10 984 m bajo el mar?",
    "subida": "2026-12-24T13:02:49+00:00",
-   "vistas": 1,
+   "vistas": 3,
    "historial": [
     [
      "2026-12-25",
      1
+    ],
+    [
+     "2026-12-26",
+     3
+    ]
+   ]
+  },
+  "tLP5SY8MTw8": {
+   "titulo": "¿Por qué este lago turquesa tiene pH cero?",
+   "subida": "2026-12-25T22:23:28+00:00",
+   "vistas": 0,
+   "historial": [
+    [
+     "2026-12-26",
+     0
+    ]
+   ]
+  },
+  "wDygjojfwmE": {
+   "titulo": "¿Por qué este rayo rojo sube 90 km al espacio?",
+   "subida": "2026-12-25T16:23:21+00:00",
+   "vistas": 4,
+   "historial": [
+    [
+     "2026-12-26",
+     4
+    ]
+   ]
+  },
+  "nkTa_UsA9sI": {
+   "titulo": "¿Cómo una isla de 2,7 km² desaparece en 60 años?",
+   "subida": "2026-12-25T12:54:55+00:00",
+   "vistas": 15,
+   "historial": [
+    [
+     "2026-12-26",
+     15
     ]
    ]
   }
