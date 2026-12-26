@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué haría un tornado de 300 mph con un Boeing 737?",
+  "descripcion": "En 1999 el tornado de Bridge Creek‑Moore alcanzó 300 mph, suficiente para levantar un Boeing 737 de 70 toneladas. ¿Te atreverías a estar bajo su embestida? #shorts #curiosidades #planeta #tornado #Boeing737 #Oklahoma",
+  "tags": [
+    "tornado",
+    "Bridge Creek",
+    "Oklahoma",
+    "300 mph",
+    "Boeing 737",
+    "vientos más fuertes",
+    "desastre natural",
+    "viento extremo",
+    "registro mundial",
+    "tormenta"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Qué haría un tornado de 300 mph?",
+      "prompt_imagen": "Tornado gigantesco bajo cielo tormentoso, oscuridad, nubes rotas, vista aérea dramática"
+    },
+    {
+      "texto": "En 1999, Oklahoma registró 135 m/s de velocidad",
+      "prompt_imagen": "Radar de tormenta mostrando el tornado de Bridge Creek–Moore sobre Oklahoma, 1999, con datos superpuestos",
+      "lugar_real": "Bridge Creek–Moore tornado"
+    },
+    {
+      "texto": "El viento más fuerte de un tornado",
+      "prompt_imagen": "Detalle del embudo del tornado, partículas girando, luz solar filtrándose, atmósfera turbulenta"
+    },
+    {
+      "texto": "Ese impulso levanta un Boeing 737",
+      "prompt_imagen": "Boeing 737 suspendido en el aire como si fuera una pluma, fondo de tormenta, efecto de fuerza invisible"
+    },
+    {
+      "texto": "Un 737 de 70 t se elevaría",
+      "prompt_imagen": "Boeing 737 con etiqueta de peso 70 toneladas, flotando sobre nubes negras, viento visible"
+    },
+    {
+      "texto": "Sólo 30 s bastan para arrastrarte",
+      "prompt_imagen": "Cronómetro marcando 30 segundos superpuesto a un tornado girando rápidamente"
+    },
+    {
+      "texto": "Dejó 300 muertos y cientos heridos",
+      "prompt_imagen": "Ciudad devastada tras tornado, casas destrozadas, escombros, señal de emergencia, cielo gris"
+    },
+    {
+      "texto": "¿Qué haría un tornado de 300 mph?",
+      "prompt_imagen": "Tornado gigantesco bajo cielo tormentoso, vista idéntica a la primera escena, cerrando el bucle"
+    }
+  ],
+  "modo": "record"
+}

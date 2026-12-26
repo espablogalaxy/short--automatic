@@ -1,0 +1,51 @@
+{
+  "titulo": "¿Te quemarías al pisar 70,7 °C en el desierto de Lut?",
+  "descripcion": "El desierto de Lut, Irán, alcanzó 70,7 °C, la temperatura más alta jamás registrada en la superficie terrestre. ¿Te atreverías a caminar sobre ese calor extremo? #shorts #curiosidades #planeta #DesiertoLut #TemperaturaExtrema #Mundo",
+  "tags": [
+    "Desierto de Lut",
+    "Dasht-e Lut",
+    "temperatura más alta",
+    "70.7°C",
+    "desierto caliente",
+    "Irán",
+    "calor extremo",
+    "geografía",
+    "curiosidades"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Te quemarías al tocar 70 °C?",
+      "prompt_imagen": "hand hovering over scorching sand in Dasht-e Lut, Iran, heat haze, hyperrealistic photograph"
+    },
+    {
+      "texto": "En el desierto de Lut, Irán,",
+      "prompt_imagen": "aerial view of Dasht-e Lut desert, Iran, vast reddish dunes under clear sky, hyperrealistic photograph",
+      "lugar_real": "Dasht-e Lut"
+    },
+    {
+      "texto": "se registró 70,7 °C en 2005.",
+      "prompt_imagen": "satellite thermal image of Dasht-e Lut showing 70.7°C hotspot, false color, hyperrealistic photograph"
+    },
+    {
+      "texto": "Es la superficie más caliente del planeta.",
+      "prompt_imagen": "global map highlighting Dasht-e Lut as Earth's hottest surface spot, bright red area, hyperrealistic illustration"
+    },
+    {
+      "texto": "El agua hierve al instante.",
+      "prompt_imagen": "water droplets instantly boiling on hot sand in Dasht-e Lut, steam rising, hyperrealistic photograph"
+    },
+    {
+      "texto": "La arena funde plástico y metal.",
+      "prompt_imagen": "plastic bottle melting on scorching sand of Dasht-e Lut, deformation visible, hyperrealistic photograph"
+    },
+    {
+      "texto": "Un paso humano provoca quemaduras graves.",
+      "prompt_imagen": "human footprints on hot sand with red burn marks, desert background, hyperrealistic photograph"
+    },
+    {
+      "texto": "¿Sobrevivirías a 70 °C en Lut?",
+      "prompt_imagen": "hand hovering over scorching sand in Dasht-e Lut, intense heat shimmer, hyperrealistic photograph"
+    }
+  ],
+  "modo": "lugar"
+}
