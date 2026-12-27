@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué la Tierra tiembla cada 26 segundos?",
+  "descripcion": "Desde 1961, los sismógrafos de todo el mundo registran un pulso rítmico que sacude el planeta sin detenerse jamás. ¿Conocías este latido secreto de nuestro planeta? #shorts #curiosidades #planeta #ciencia #geologia #misterios",
+  "tags": [
+    "pulso de la tierra",
+    "misterios de la tierra",
+    "geologia",
+    "sismologia",
+    "curiosidades del planeta",
+    "golfo de guinea",
+    "terremotos",
+    "ciencia misteriosa",
+    "tierra tiembla",
+    "fenomenos naturales"
+  ],
+  "escenas": [
+    {
+      "texto": "Cada veintiséis segundos la Tierra entera tiembla.",
+      "prompt_imagen": "Extreme close-up of a vintage analog seismograph needle actively drawing a sharp vibrating zigzag on a white paper drum in a dark scientific vault, cinematic lighting, sharp focus."
+    },
+    {
+      "texto": "Ocurre sin descanso desde hace sesenta años.",
+      "prompt_imagen": "A row of continuous seismic paper rolls stored in an old archive room, showing repeating microseismic wave spikes along the decades of paper charts, warm documentary lighting."
+    },
+    {
+      "texto": "Ningún humano puede notar esta vibración.",
+      "prompt_imagen": "A person standing alone on a dramatic rocky ocean cliff, calm atmosphere, deep horizon, ground beneath feet shown solid and still, cinematic photography."
+    },
+    {
+      "texto": "Todos los sismógrafos del planeta la registran.",
+      "prompt_imagen": "Modern geophysics control room with multiple computer screens displaying real-time global seismic wave spikes aligning synchronously, soft blue and amber ambient light."
+    },
+    {
+      "texto": "El punto exacto está en África occidental.",
+      "prompt_imagen": "Wide aerial documentary photograph of the Gulf of Guinea coast, dark volcanic cliffs meeting the turbulent blue Atlantic Ocean under dramatic afternoon sunlight.",
+      "lugar_real": "Gulf of Guinea"
+    },
+    {
+      "texto": "Late constante como un corazón de roca.",
+      "prompt_imagen": "Massive black basalt ocean rocks being struck by a colossal rhythmic ocean swell, water spraying high into the air, ultra-realistic slow motion freeze effect."
+    },
+    {
+      "texto": "Olas oceánicas empujan el fondo con furia.",
+      "prompt_imagen": "Underwater perspective showing massive ocean storm waves exerting extreme pressure down onto a shallow continental shelf seabed, stirred sediment, hyperrealistic documentary style."
+    },
+    {
+      "texto": "Por eso este enigma recomienza sin fin:",
+      "prompt_imagen": "Macro shot of a modern digital seismograph sensor illuminated in a deep subterranean granite chamber, precision instruments glowing faintly, cinematic realism."
+    }
+  ],
+  "modo": "record"
+}
