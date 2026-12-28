@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T11:58:23.013329+00:00",
+ "actualizado": "2026-12-28T14:43:58.577192+00:00",
  "videos": {
   "WW2jNQKfemQ": {
    "titulo": "¿Qué lago alcanza 1 642 metros de profundidad?",
@@ -5009,13 +5009,17 @@
     [
      "2026-12-27",
      1
+    ],
+    [
+     "2026-12-28",
+     1
     ]
    ]
   },
   "esqASmaU9Gw": {
    "titulo": "¿Por qué el desierto de Lut alcanza 70,7 °C desde el espacio?",
    "subida": "2026-12-23T16:25:26+00:00",
-   "vistas": 0,
+   "vistas": 1,
    "historial": [
     [
      "2026-12-24",
@@ -5032,6 +5036,10 @@
     [
      "2026-12-27",
      0
+    ],
+    [
+     "2026-12-28",
+     1
     ]
    ]
   },
@@ -5055,13 +5063,17 @@
     [
      "2026-12-27",
      0
+    ],
+    [
+     "2026-12-28",
+     0
     ]
    ]
   },
   "5cY8Bx1JcDU": {
    "titulo": "¿Qué lago turquesa disuelve metal con pH 0,2?",
    "subida": "2026-12-24T22:25:52+00:00",
-   "vistas": 1,
+   "vistas": 2,
    "historial": [
     [
      "2026-12-25",
@@ -5074,13 +5086,17 @@
     [
      "2026-12-27",
      1
+    ],
+    [
+     "2026-12-28",
+     2
     ]
    ]
   },
   "4GjdA58XNFQ": {
    "titulo": "¿Por qué estas cuchillas de hielo de 5 metros no gotean?",
    "subida": "2026-12-24T16:15:11+00:00",
-   "vistas": 9,
+   "vistas": 10,
    "historial": [
     [
      "2026-12-25",
@@ -5093,6 +5109,10 @@
     [
      "2026-12-27",
      9
+    ],
+    [
+     "2026-12-28",
+     10
     ]
    ]
   },
@@ -5112,6 +5132,10 @@
     [
      "2026-12-27",
      3
+    ],
+    [
+     "2026-12-28",
+     3
     ]
    ]
   },
@@ -5126,6 +5150,10 @@
     ],
     [
      "2026-12-27",
+     0
+    ],
+    [
+     "2026-12-28",
      0
     ]
    ]
@@ -5142,13 +5170,17 @@
     [
      "2026-12-27",
      4
+    ],
+    [
+     "2026-12-28",
+     4
     ]
    ]
   },
   "nkTa_UsA9sI": {
    "titulo": "¿Cómo una isla de 2,7 km² desaparece en 60 años?",
    "subida": "2026-12-25T12:54:55+00:00",
-   "vistas": 17,
+   "vistas": 18,
    "historial": [
     [
      "2026-12-26",
@@ -5157,6 +5189,10 @@
     [
      "2026-12-27",
      17
+    ],
+    [
+     "2026-12-28",
+     18
     ]
    ]
   },
@@ -5168,28 +5204,73 @@
     [
      "2026-12-27",
      0
+    ],
+    [
+     "2026-12-28",
+     0
     ]
    ]
   },
   "DcU8mNfM-R4": {
    "titulo": "¿Por qué un granizo de 1 kilo mató a 92 personas?",
    "subida": "2026-12-26T15:36:50+00:00",
-   "vistas": 1,
+   "vistas": 3,
    "historial": [
     [
      "2026-12-27",
      1
+    ],
+    [
+     "2026-12-28",
+     3
     ]
    ]
   },
   "JlbP3ZPgxlI": {
    "titulo": "¿Por qué este estallido dio 4 vueltas a la Tierra?",
    "subida": "2026-12-26T12:13:48+00:00",
-   "vistas": 0,
+   "vistas": 1,
    "historial": [
     [
      "2026-12-27",
      0
+    ],
+    [
+     "2026-12-28",
+     1
+    ]
+   ]
+  },
+  "YdKzOoHcSTQ": {
+   "titulo": "¿Por qué caben 40 aviones bajo esta montaña?",
+   "subida": "2026-12-27T21:48:06+00:00",
+   "vistas": 0,
+   "historial": [
+    [
+     "2026-12-28",
+     0
+    ]
+   ]
+  },
+  "-p-CZKNhKRw": {
+   "titulo": "¿Podrías sobrevivir al abismo de 10 984 m?",
+   "subida": "2026-12-27T15:58:18+00:00",
+   "vistas": 2,
+   "historial": [
+    [
+     "2026-12-28",
+     2
+    ]
+   ]
+  },
+  "G2Q4yxnMPYM": {
+   "titulo": "¿Por qué te extirpan el apéndice a 1.000 km de todo?",
+   "subida": "2026-12-27T12:27:24+00:00",
+   "vistas": 1,
+   "historial": [
+    [
+     "2026-12-28",
+     1
     ]
    ]
   }
