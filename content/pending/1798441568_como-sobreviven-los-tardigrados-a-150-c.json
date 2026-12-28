@@ -1,0 +1,51 @@
+{
+  "titulo": "¿Cómo sobreviven los tardígrados a 150 °C?",
+  "descripcion": "Los tardígrados, diminutos animales de agua dulce, pueden resistir hasta ciento cincuenta grados Celsius, como demostró la NASA en 2007. ¿Te atreverías a exponerlos al fuego? #shorts #curiosidades #planeta #tardigrados #extremas #ciencia",
+  "tags": [
+    "tardígrado",
+    "tardigrade",
+    "resistencia al calor",
+    "150°C",
+    "NASA",
+    "van Leeuwenhoek",
+    "extremófilos",
+    "microbios",
+    "supervivencia",
+    "espacio"
+  ],
+  "escenas": [
+    {
+      "texto": "Este microorganismo sobreviviría a un incendio",
+      "prompt_imagen": "Microtardigrade perched on a leaf near a raging forest fire, hyperrealistic, dramatic orange flames, close-up, high detail"
+    },
+    {
+      "texto": "Los tardígrados resisten 150 °C",
+      "prompt_imagen": "Tardigrade specimen under a microscope beside a digital thermometer displaying 150°C, hyperrealistic, high detail"
+    },
+    {
+      "texto": "Descubiertos en 1773 por van Leeuwenhoek",
+      "prompt_imagen": "Portrait of Antonie van Leeuwenhoek holding an early microscope, hyperrealistic, 18th‑century lighting"
+    },
+    {
+      "texto": "En 2007 la NASA los envió al espacio",
+      "prompt_imagen": "NASA exterior view of the International Space Station with a petri dish containing tardigrades floating in microgravity, hyperrealistic"
+    },
+    {
+      "texto": "Sobrevivieron diez días sin agua ni aire",
+      "prompt_imagen": "Close-up of a sealed transparent container with tardigrades inside, digital timer showing 10 days, hyperrealistic"
+    },
+    {
+      "texto": "Reviven tras perder hasta 40 % de agua",
+      "prompt_imagen": "Tardigrade regaining shape as water droplets reappear around it, hyperrealistic macro shot"
+    },
+    {
+      "texto": "Los hacen prácticamente inmortales en extremos",
+      "prompt_imagen": "Tardigrade surrounded by symbols of radiation, heat, and vacuum, glowing, hyperrealistic, dramatic lighting"
+    },
+    {
+      "texto": "El incendio no los destruye, ¿y tú?",
+      "prompt_imagen": "Tardigrade thriving on a charred leaf amidst a forest fire, hyperrealistic, focus on the creature"
+    }
+  ],
+  "modo": "fenomeno"
+}
