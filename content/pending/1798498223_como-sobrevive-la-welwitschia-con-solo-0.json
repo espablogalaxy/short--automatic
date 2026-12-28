@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Cómo sobrevive la Welwitschia con solo 0,2 mm de lluvia?",
+  "descripcion": "En el desierto de Namib, la planta Welwitschia recibe menos de 0,2 mm de precipitación al año y puede vivir más de dos mil años. ¿Te atreverías a vivir en esas condiciones? #shorts #curiosidades #planeta #Namib #Welwitschia #desierto",
+  "tags": [
+    "Welwitschia",
+    "Namib Desert",
+    "desierto",
+    "plantas extremas",
+    "adaptación",
+    "precipitación mínima",
+    "longevidad",
+    "ecología",
+    "árbol milenario",
+    "sobrevivir sin agua"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Podrías vivir con sólo 0,2 mm de lluvia?",
+      "prompt_imagen": "Aerial view of a barren desert landscape under a clear blue sky, cracked soil, almost no vegetation, hyperrealistic photography"
+    },
+    {
+      "texto": "En el desierto Namib, eso es normal.",
+      "prompt_imagen": "Panoramic shot of the Namib Desert dunes stretching to the horizon, hot sun casting long shadows, hyperrealistic photography"
+    },
+    {
+      "texto": "Allí crece la milenaria Welwitschia.",
+      "prompt_imagen": "Close-up of a Welwitschia mirabilis plant with two long, twisted leaves standing alone on sand, hyperrealistic photography",
+      "lugar_real": "Namib Desert"
+    },
+    {
+      "texto": "Recibe menos de un milímetro de lluvia.",
+      "prompt_imagen": "Dry ground with sparse droplets of water, emphasizing extreme aridity, hyperrealistic photography"
+    },
+    {
+      "texto": "Sus hojas pueden alcanzar dos metros.",
+      "prompt_imagen": "Welwitschia leaves reaching two meters tall, photographed from ground level to show height, hyperrealistic photography"
+    },
+    {
+      "texto": "Y vive más de dos mil años.",
+      "prompt_imagen": "Ancient Welwitschia with weathered leaves, illustrating centuries of growth, hyperrealistic photography"
+    },
+    {
+      "texto": "Su raíz absorbe humedad del intenso rocío.",
+      "prompt_imagen": "Morning dew on Welwitschia leaves, glistening droplets captured in close detail, hyperrealistic photography"
+    },
+    {
+      "texto": "¿Te atreverías a sobrevivir aquí?",
+      "prompt_imagen": "Silhouette of a person looking at the vast desert horizon, evoking the challenge of survival, hyperrealistic photography"
+    }
+  ],
+  "modo": "lugar"
+}

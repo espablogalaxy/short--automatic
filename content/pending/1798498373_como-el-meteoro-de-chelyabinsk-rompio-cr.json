@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Cómo el meteoro de Chelyabinsk rompió cristales a 90 km?",
+  "descripcion": "En 2013 un meteoro explotó sobre Chelyabinsk, generando una onda de choque que rompió cristales a 90 km de distancia. ¿Te habría sorprendido que el sonido viajara tanto? #shorts #curiosidades #planeta #Chelyabinsk #meteoro #explosión",
+  "tags": [
+    "Chelyabinsk",
+    "meteoro",
+    "explosión atmosférica",
+    "onda de choque",
+    "cristales rotos",
+    "2013",
+    "Rusia",
+    "sonido",
+    "impacto",
+    "ciencia"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Cómo un meteoro rompió cristales a 90 km?",
+      "prompt_imagen": "Fotografía hiperrealista de un meteoro incandescente cruzando el cielo sobre la campiña rusa, con nubes dispersas"
+    },
+    {
+      "texto": "Cayó sobre Rusia el 15 febrero 2013",
+      "prompt_imagen": "Vista satelital del territorio de Chelyabinsk, Rusia, con nubes y terreno plano, estilo foto realista",
+      "lugar_real": "Chelyabinsk"
+    },
+    {
+      "texto": "Explosión liberó energía de 500 kilotones",
+      "prompt_imagen": "Explosión atmosférica iluminando el día, nube de fuego y luz naranja, foto realista"
+    },
+    {
+      "texto": "Onda de choque viajó 90 km en segundos",
+      "prompt_imagen": "Onda de choque representada como una onda circular sobre el terreno con casas y ventanas temblando, foto realista"
+    },
+    {
+      "texto": "Ventanas se estrellaron, 1 500 heridos",
+      "prompt_imagen": "Ventanas rotas y vidrios en el suelo de una calle rusa, con gente recogiendo fragmentos, foto realista"
+    },
+    {
+      "texto": "¿Por qué la atmósfera amplificó el sonido?",
+      "prompt_imagen": "Ilustración de la atmósfera terrestre con capas de aire y ondas sonoras amplificándose, foto realista"
+    },
+    {
+      "texto": "Baja altitud y densidad aumentaron presión",
+      "prompt_imagen": "Diagrama simplificado de la atmósfera mostrando baja altitud y alta densidad, estilo foto científica"
+    },
+    {
+      "texto": "Así, el meteoro rompió cristales a 90 km",
+      "prompt_imagen": "Meteoro desintegrándose en el cielo sobre Chelyabinsk, con distancia marcada 90 km, foto hiperrealista"
+    }
+  ],
+  "modo": "fenomeno"
+}

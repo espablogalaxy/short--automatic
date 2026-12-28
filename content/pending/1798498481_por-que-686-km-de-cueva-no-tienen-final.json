@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué 686 km de cueva no tienen final?",
+  "descripcion": "Bajo Kentucky se oculta Mammoth Cave, la cueva más larga del mundo con más de 686 kilómetros explorados y pasadizos aún sin cartografiar. ¿Te atreverías a entrar en un laberinto así? #shorts #curiosidades #planeta #geologia #cuevas #naturaleza",
+  "tags": [
+    "mammoth cave",
+    "cueva mas larga del mundo",
+    "cuevas del mundo",
+    "curiosidades geologia",
+    "records del planeta",
+    "laberinto subterraneo",
+    "espeleologia",
+    "datos curiosos tierra",
+    "lugares increibles",
+    "ciencia y naturaleza"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Por qué 686 kilómetros jamás terminan?",
+      "prompt_imagen": "Fotografía cinematográfica del interior de una gigantesca cueva de roca caliza en penumbra, el haz de luz del casco de un espeleólogo corta la niebla subterránea iluminando un abismo sin fin, sombras dramáticas y atmósfera misteriosa."
+    },
+    {
+      "texto": "Hablamos del mayor laberinto del planeta.",
+      "prompt_imagen": "Fotografía documental de intrincadas galerías subterráneas de roca caliza que se bifurcan en la oscuridad, paredes húmedas y texturizadas iluminadas con linternas cálidas de exploración."
+    },
+    {
+      "texto": "Supera la distancia entre Madrid y Barcelona.",
+      "prompt_imagen": "Fotografía aérea con gran angular de una carretera recta que cruza un paisaje geográfico infinito al atardecer, transmitiendo una sensación de enorme distancia continental."
+    },
+    {
+      "texto": "Ochenta montes Everest tumbados cabrían dentro.",
+      "prompt_imagen": "Fotografía hiperrealista y majestuosa de la cumbre nevada del Monte Everest recortada contra un cielo azul intenso, mostrando su escala monumental y paredes de roca y hielo."
+    },
+    {
+      "texto": "El agua talló la roca durante milenios.",
+      "prompt_imagen": "Fotografía macro de un río subterráneo de aguas cristalinas esculpiendo cañones pulidos en roca caliza oscura, gotas cayendo con reflejos dorados bajo luz tenue."
+    },
+    {
+      "texto": "Es Mammoth Cave, en Estados Unidos.",
+      "prompt_imagen": "Fotografía de la entrada histórica natural de Mammoth Cave en Kentucky, una enorme abertura de roca cubierta de musgo rodeada de denso bosque verde con escalones de piedra.",
+      "lugar_real": "Mammoth Cave National Park"
+    },
+    {
+      "texto": "Cada año hallan nuevos pasadizos secretos.",
+      "prompt_imagen": "Fotografía de reportaje de dos espeleólogos equipados con cascos técnicos y arneses arrastrándose con cuidado por una fisura de roca recién descubierta con linternas frontales."
+    },
+    {
+      "texto": "Por eso 686 kilómetros jamás terminan.",
+      "prompt_imagen": "Fotografía hiperrealista en plano general dentro de una inmensa catedral subterránea natural, donde la galería de piedra se pierde en el horizonte de absoluta oscuridad."
+    }
+  ],
+  "modo": "record"
+}
