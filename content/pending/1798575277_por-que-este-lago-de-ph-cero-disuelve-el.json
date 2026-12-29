@@ -1,0 +1,51 @@
+{
+  "titulo": "¿Por qué este lago de pH cero disuelve el metal?",
+  "descripcion": "En el cráter del volcán Kawah Ijen descansa un lago turquesa con 30 millones de metros cúbicos de ácido concentrado capaz de desintegrar metales. ¿Te atreverías a navegarlo en una balsa? #shorts #curiosidades #planeta #kawahijen #geologia #volcanes #cienciadelatierra",
+  "tags": [
+    "kawah ijen",
+    "lago acido",
+    "volcan kawah ijen",
+    "curiosidades del planeta",
+    "fenomenos naturales",
+    "geologia",
+    "lagos peligrosos",
+    "ciencia extrema",
+    "volcanes indonesia"
+  ],
+  "escenas": [
+    {
+      "texto": "Un baño aquí disolvería tu piel enseguida.",
+      "prompt_imagen": "Fotografía documental de un impresionante lago humeante de color turquesa brillante en el fondo de un cráter rocoso volcánico.",
+      "lugar_real": "Kawah Ijen"
+    },
+    {
+      "texto": "Ocurre en el volcán indonesio Kawah Ijen.",
+      "prompt_imagen": "Fotografía panorámica del cráter volcánico Kawah Ijen con densas fumarolas de vapor sulfuroso blanco elevándose hacia el cielo."
+    },
+    {
+      "texto": "Parece un idílico lago de aguas turquesas.",
+      "prompt_imagen": "Plano medio de aguas de color turquesa intenso con suave oleaje rompiendo contra rocas volcánicas minerales blanquecinas."
+    },
+    {
+      "texto": "Contiene treinta millones de metros cúbicos...",
+      "prompt_imagen": "Fotografía aérea cinematográfica que muestra la enorme extensión del lago turquesa encajado entre gigantescos acantilados volcánicos."
+    },
+    {
+      "texto": "...de puro ácido sulfúrico y clorhídrico.",
+      "prompt_imagen": "Primer plano de burbujas ácidas y vapor sulfuroso emergiendo de la superficie de aguas verdeazuladas densas."
+    },
+    {
+      "texto": "Su acidez extrema disuelve aluminio en minutos...",
+      "prompt_imagen": "Fotografía de una lámina metálica corroída con vapor y efervescencia al contacto con aguas ácidas humeantes."
+    },
+    {
+      "texto": "...alcanzando una cifra récord de cero.",
+      "prompt_imagen": "Instrumento científico digital de medición con electrodo sumergido en agua volcánica humeante junto a depósitos amarillos de azufre."
+    },
+    {
+      "texto": "...por eso jamás te bañarías en él.",
+      "prompt_imagen": "Fotografía cenital dramática del lago turquesa rodeado por la inmensidad desolada y escarpada del cráter volcánico."
+    }
+  ],
+  "modo": "fenomeno"
+}

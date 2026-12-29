@@ -1,0 +1,51 @@
+{
+  "titulo": "¿Una mordida de 44 mg de veneno mata a 100 personas?",
+  "descripcion": "La taipán interior es la serpiente más venenosa del mundo: su mordida puede inyectar 44 mg de toxina, suficiente para acabar con hasta cien humanos. ¿Te atreverías a acercarte a ella? #shorts #curiosidades #planeta #serpientes #veneno #taipán",
+  "tags": [
+    "inland taipan",
+    "most venomous snake",
+    "44 mg venom",
+    "lethal dose",
+    "dangerous animals",
+    "snake bite",
+    "toxicology",
+    "extreme animals",
+    "animal facts",
+    "Spanish"
+  ],
+  "escenas": [
+    {
+      "texto": "Una mordida de esta serpiente te mata",
+      "prompt_imagen": "Close-up of a venomous snake's fangs, dark background, dramatic lighting, hyperrealistic photography"
+    },
+    {
+      "texto": "Es la taipán interior, la más venenosa",
+      "prompt_imagen": "Inland taipan (Oxyuranus microlepidotus) coiled on desert sand, hyperrealistic photography"
+    },
+    {
+      "texto": "Inyecta hasta cuarenta y cuatro miligramos",
+      "prompt_imagen": "A droplet of venom labeled 44 mg on a precision scale, hyperrealistic macro photography"
+    },
+    {
+      "texto": "Basta 1,7 miligramos para matarte",
+      "prompt_imagen": "Medical syringe showing a 1.7 mg dose, close-up, hyperrealistic"
+    },
+    {
+      "texto": "Eso equivale a cien humanos muertos",
+      "prompt_imagen": "Silhouettes of one hundred faded human figures, somber lighting, hyperrealistic"
+    },
+    {
+      "texto": "Un reptil de apenas 2 metros",
+      "prompt_imagen": "Inland taipan measuring about 2 meters long in its natural habitat, hyperrealistic"
+    },
+    {
+      "texto": "Si la ves, aléjate inmediatamente",
+      "prompt_imagen": "Person looking at a snake from a safe distance, turning away, dramatic sky, hyperrealistic"
+    },
+    {
+      "texto": "Una mordida de esta serpiente te mata",
+      "prompt_imagen": "Close-up of a venomous snake's fangs, dark background, dramatic lighting, hyperrealistic photography"
+    }
+  ],
+  "modo": "record"
+}
