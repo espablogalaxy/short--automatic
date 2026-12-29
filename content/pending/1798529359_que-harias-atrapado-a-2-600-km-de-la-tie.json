@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué harías atrapado a 2 600 km de la tierra más cercana?",
+  "descripcion": "La isla Bouvet es el punto más aislado del planeta, a 2 600 km de cualquier tierra habitada y rodeada de tormentas. ¿Te atreverías a pasar una temporada allí? #shorts #curiosidades #planeta #BouvetIsland #islasremotas #geografía",
+  "tags": [
+    "Bouvet Island",
+    "isla más aislada",
+    "aislamiento extremo",
+    "Atlántico Sur",
+    "volcán remoto",
+    "clima polar",
+    "lugar deshabitado",
+    "geografía extrema",
+    "distancia 2600 km",
+    "exploración científica"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Podrías sobrevivir a 2 600 km de aislamiento?",
+      "prompt_imagen": "Mapa mundial resaltando la ubicación de Bouvet Island en el Atlántico Sur, con una línea que muestra 2 600 km hasta la costa más cercana"
+    },
+    {
+      "texto": "Es la isla Bouvet, la más remota.",
+      "prompt_imagen": "Fotografía aérea de Bouvet Island, cubierta de nieve y acantilados rocosos, sin presencia humana",
+      "lugar_real": "Bouvet Island"
+    },
+    {
+      "texto": "A 1 700 km del continente antártico.",
+      "prompt_imagen": "Vista satelital que muestra Bouvet Island a 1 700 km al norte de la costa antártica, con océano helado entre ambos"
+    },
+    {
+      "texto": "Solo 49 km² de tierra volcánica.",
+      "prompt_imagen": "Imagen del cráter volcánico de Bouvet Island, con su caldera de 2 km de diámetro y la cumbre de 780 m sobre el nivel del mar"
+    },
+    {
+      "texto": "Temperaturas entre menos tres y cinco grados.",
+      "prompt_imagen": "Primer plano de un termómetro marcando -3 °C en un paisaje nevado de Bouvet Island"
+    },
+    {
+      "texto": "Tormentas del Atlántico pueden destruir barcos.",
+      "prompt_imagen": "Olas gigantes golpeando los acantilados de Bouvet Island bajo un cielo tormentoso del Atlántico Sur"
+    },
+    {
+      "texto": "Nadie ha habitado permanentemente; solo científicos breves.",
+      "prompt_imagen": "Pequeña estación de investigación temporal en Bouvet Island, con una tienda de campaña y equipos científicos bajo la nieve"
+    },
+    {
+      "texto": "¿Podrías sobrevivir a 2 600 km de aislamiento?",
+      "prompt_imagen": "Mapa mundial resaltando nuevamente la ubicación de Bouvet Island y la distancia de 2 600 km a la tierra más cercana"
+    }
+  ],
+  "modo": "lugar"
+}
