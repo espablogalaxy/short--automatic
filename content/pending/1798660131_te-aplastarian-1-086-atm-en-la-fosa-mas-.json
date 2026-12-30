@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Te aplastarían 1 086 atm en la fosa más profunda?",
+  "descripcion": "En el Challenger Deep la presión alcanza 1 086 atm, suficiente para aplastar un coche en segundos. ¿Te atreverías a sumergirte hasta allí? #shorts #curiosidades #planeta #marianas #presión #océano",
+  "tags": [
+    "Challenger Deep",
+    "Fosa de las Marianas",
+    "presión oceánica",
+    "10,984 metros",
+    "1,086 atm",
+    "submarino",
+    "profundidad oceánica",
+    "abismo",
+    "sumergible",
+    "vida bajo presión"
+  ],
+  "escenas": [
+    {
+      "texto": "Una presión de 1 086 atm te aplastaría",
+      "prompt_imagen": "Medidor de presión bajo el agua marcando 1086 atm, con ondas de choque y fondo oceánico oscuro, fotografía hiperrealista"
+    },
+    {
+      "texto": "Y ocurre en el punto más profundo",
+      "prompt_imagen": "Vista submarina del fondo marino del abismo, luces tenues, agua profunda y oscura, estilo documental"
+    },
+    {
+      "texto": "Se llama Challenger Deep, 10 984 metros",
+      "prompt_imagen": "Mapa del océano Pacífico resaltando la Fosa de las Marianas y señalando Challenger Deep, estilo fotográfico",
+      "lugar_real": "Challenger Deep"
+    },
+    {
+      "texto": "Allí la presión es 1 086 atm",
+      "prompt_imagen": "Escala de presión gigante mostrando 1086 atm sobre fondo marino, superposición de números, fotografía realista"
+    },
+    {
+      "texto": "Como 100 camiones de diez toneladas",
+      "prompt_imagen": "Cien camiones de carga de diez toneladas alineados sobre una superficie, vista aérea, fotografía hiperrealista"
+    },
+    {
+      "texto": "Un submarino de 2 metros se desmorona",
+      "prompt_imagen": "Mini‑submarino de dos metros rompiéndose bajo alta presión, burbujas y fragmentos, estilo documental"
+    },
+    {
+      "texto": "Solo los sumergibles más resistentes llegan",
+      "prompt_imagen": "Sumergible de investigación DSV Limiting Factor descendiendo en la fosa, luces potentes y casco metálico, fotografía realista"
+    },
+    {
+      "texto": "¿Sobrevivirías a 1 086 atm?",
+      "prompt_imagen": "Persona al borde del acantilado mirando el océano profundo, con la pregunta superpuesta, estilo cinematográfico"
+    }
+  ],
+  "modo": "record"
+}

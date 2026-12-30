@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Un agujero de 300 km visible desde el espacio?",
+  "descripcion": "El cráter Vredefort, en Sudáfrica, tiene 300 km de diámetro y aún se distingue en imágenes satelitales. ¿Te atreverías a pisar ese agujero? #shorts #curiosidades #planeta #Vredefort #cráter #impacto #satélite",
+  "tags": [
+    "Vredefort crater",
+    "cráter de impacto",
+    "300 km",
+    "Sudáfrica",
+    "satélite",
+    "geología",
+    "impacto meteórico",
+    "ciencia",
+    "registros desde el espacio",
+    "historia geológica"
+  ],
+  "escenas": [
+    {
+      "texto": "Un agujero de 300 km desde el espacio",
+      "prompt_imagen": "Vista aérea del cráter Vredefort mostrando su enorme depresión de 300 km de diámetro, vista desde el espacio, planeta Tierra, colores realistas"
+    },
+    {
+      "texto": "Es el cráter Vredefort, Sudáfrica",
+      "prompt_imagen": "Mapa satelital resaltando el cráter Vredefort en Sudáfrica, borde circular claramente visible",
+      "lugar_real": "Vredefort crater"
+    },
+    {
+      "texto": "Tiene 300 km de diámetro total",
+      "prompt_imagen": "Ilustración del cráter Vredefort con una escala que muestra 300 km de diámetro, superposición de círculo"
+    },
+    {
+      "texto": "Formado hace 2 mil millones de años",
+      "prompt_imagen": "Representación artística de la Tierra hace 2 mil millones de años, con una explosión de impacto en la zona del futuro Vredefort"
+    },
+    {
+      "texto": "Energía igual a diez millones de megatones",
+      "prompt_imagen": "Gráfica comparativa de energía: explosión del cráter Vredefort equivalente a diez millones de megatones, con iconos de bombas nucleares"
+    },
+    {
+      "texto": "Cambió la atmósfera y provocó extinciones",
+      "prompt_imagen": "Escena de atmósfera terrestre turbulenta, nubes oscuras y extinciones, señalando efectos del impacto"
+    },
+    {
+      "texto": "Su anillo aún aparece en satélites",
+      "prompt_imagen": "Imagen de satélite actual del cráter Vredefort mostrando su anillo de montañas y depresiones"
+    },
+    {
+      "texto": "¿Te atreverías a pisar ese agujero?",
+      "prompt_imagen": "Vista del borde del cráter Vredefort al amanecer, sensación de profundidad y vastedad"
+    }
+  ],
+  "modo": "lugar"
+}

@@ -1,0 +1,57 @@
+{
+  "titulo": "¿Qué radiación de 500 Sv/h mata en 36 s?",
+  "descripcion": "Lake Karachay en Rusia almacena residuos nucleares con una radiación de 500 sieverts por hora, suficiente para causar la muerte en menos de un minuto. ¿Te atreverías a acercarte? #shorts #curiosidades #planeta #radiación #lagoKarachay #nuclear #peligro",
+  "tags": [
+    "Lake Karachay",
+    "radiación",
+    "500 sieverts",
+    "residuos nucleares",
+    "Mayak",
+    "peligro extremo",
+    "Rusia",
+    "lugar prohibido"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Qué mataría en menos de un minuto?",
+      "prompt_imagen": "Radiation warning sign with skull and crossbones on cracked desert ground, dramatic lighting, hyperrealistic photograph",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Lake Karachay, Rusia, es un lago nuclear.",
+      "prompt_imagen": "Aerial view of Lake Karachay, shallow bright water surrounded by barren steppe, cloudy sky, hyperrealistic photograph",
+      "lugar_real": "Lake Karachay"
+    },
+    {
+      "texto": "Almacena residuos de la planta de Mayak.",
+      "prompt_imagen": "Abandoned rusted waste storage buildings near a dried lake, overgrown with weeds, hyperrealistic photograph",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Radiación: 500 sieverts cada hora.",
+      "prompt_imagen": "Radiation meter gauge needle pointing to 500 sieverts per hour, glowing red needle, dark background, hyperrealistic photograph",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Una dosis letal es sólo 5 sieverts.",
+      "prompt_imagen": "Medical chart showing lethal radiation dose of 5 sieverts highlighted in red, paper texture, hyperrealistic photograph",
+      "lugar_real": ""
+    },
+    {
+      "texto": "Con 500 sieverts morirías en 36 segundos.",
+      "prompt_imagen": "Digital timer counting down from 36 seconds with red numbers, blurred background, hyperrealistic photograph",
+      "lugar_real": ""
+    },
+    {
+      "texto": "El área está prohibida al público.",
+      "prompt_imagen": "No entry sign with red bar over a barren lake, strong contrast, hyperrealistic photograph",
+      "lugar_real": ""
+    },
+    {
+      "texto": "¿Qué mataría en menos de un minuto?",
+      "prompt_imagen": "Radiation warning sign with skull and crossbones on cracked desert ground, same composition as first scene, hyperrealistic photograph",
+      "lugar_real": ""
+    }
+  ],
+  "modo": "lugar"
+}
