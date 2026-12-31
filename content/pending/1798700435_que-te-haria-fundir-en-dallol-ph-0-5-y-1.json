@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué te haría fundir en Dallol (pH 0,5 y 100 °C)?",
+  "descripcion": "El cráter de Dallol en Etiopía alberga aguas con pH 0,5 y temperaturas de 100 °C, capaces de disolver metal en minutos. ¿Te atreverías a acercarte? #shorts #curiosidades #planeta #Dallol #ácido #extremo",
+  "tags": [
+    "Dallol",
+    "Ethiopia",
+    "acidic lake",
+    "pH 0.5",
+    "extreme temperature",
+    "volcanic crater",
+    "metal corrosion",
+    "geology",
+    "extreme places",
+    "hot springs"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Te quemarías al tocar pH 0,5?",
+      "prompt_imagen": "Aerial view of the colorful Dallol crater in Ethiopia, bright orange and yellow mineral deposits, steaming vents",
+      "lugar_real": "Dallol, Ethiopia"
+    },
+    {
+      "texto": "Es el cráter más ácido del planeta.",
+      "prompt_imagen": "Close‑up of an acidic pool in Dallol, turquoise bubbling water against vivid red soil"
+    },
+    {
+      "texto": "Temperaturas alcanzan los ciento grados.",
+      "prompt_imagen": "Digital thermometer on Dallol ground displaying 100 °C, steam rising"
+    },
+    {
+      "texto": "El ácido corroe titanio en minutos.",
+      "prompt_imagen": "Titanium rod immersed in acidic water, surface corroding with bubbles"
+    },
+    {
+      "texto": "Un coche se derrite en diez segundos.",
+      "prompt_imagen": "Car entering Dallol crater, metal body melting, flames and steam"
+    },
+    {
+      "texto": "Los científicos usan materiales cerámicos.",
+      "prompt_imagen": "Researchers in protective ceramic suits handling instruments in Dallol"
+    },
+    {
+      "texto": "Así sobreviven los geólogos en Dallol.",
+      "prompt_imagen": "Geologists wearing heat‑resistant boots and gloves working on rock samples in Dallol"
+    },
+    {
+      "texto": "¿Te quemarías al tocar pH 0,5?",
+      "prompt_imagen": "Aerial twilight view of Dallol crater, vivid colors, steam rising, looping back"
+    }
+  ],
+  "modo": "lugar"
+}
