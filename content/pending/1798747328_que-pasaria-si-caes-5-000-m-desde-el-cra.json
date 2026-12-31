@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Qué pasaría si caes 5 000 m desde el cráter Gosses Bluff?",
+  "descripcion": "El cráter Gosses Bluff en Australia tiene un borde que se eleva 5 000 m sobre la llanura. Una caída desde esa altura alcanzaría más de 300 km/h, mortal en segundos. ¿Te atreverías a saltar? #shorts #curiosidades #planeta #GossesBluff #impacto #cambio #extremo",
+  "tags": [
+    "Gosses Bluff",
+    "cráter de impacto",
+    "Australia",
+    "altura",
+    "caída mortal",
+    "velocidad terminal",
+    "ciencia",
+    "geología",
+    "extremo",
+    "riesgo"
+  ],
+  "escenas": [
+    {
+      "texto": "Un salto de 5 000 m te mataría",
+      "prompt_imagen": "Vista aérea del cráter Gosses Bluff con su borde elevado, cielo claro y terreno árido",
+      "lugar_real": "Gosses Bluff crater"
+    },
+    {
+      "texto": "Gosses Bluff, Australia, es un cráter impactado",
+      "prompt_imagen": "Mapa topográfico del cráter Gosses Bluff mostrando su forma circular y contornos"
+    },
+    {
+      "texto": "Borde 5 000 m sobre la llanura",
+      "prompt_imagen": "Perfil del cráter resaltando la elevación del borde sobre la llanura circundante"
+    },
+    {
+      "texto": "Caer desde allí implica velocidad terminal mortal",
+      "prompt_imagen": "Animación de una silueta cayendo desde el borde del cráter con líneas de velocidad"
+    },
+    {
+      "texto": "A 5 000 m, supera 300 km/h",
+      "prompt_imagen": "Indicador digital de velocidad 300 km/h superpuesto sobre la escena del cráter"
+    },
+    {
+      "texto": "Nadie ha sobrevivido a una caída así",
+      "prompt_imagen": "Escena vacía del cráter sin rastro humano, atmósfera tensa"
+    },
+    {
+      "texto": "Equivale a saltar 150 pisos",
+      "prompt_imagen": "Ilustración comparando el borde del cráter con un rascacielos de 150 pisos"
+    },
+    {
+      "texto": "¿Te atreverías a saltar desde Gosses Bluff?",
+      "prompt_imagen": "Vista del cráter al atardecer con la pregunta superpuesta en la imagen"
+    }
+  ],
+  "modo": "lugar"
+}

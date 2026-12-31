@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué bucear a 2 °C entre dos continentes es letal?",
+  "descripcion": "La fisura de Silfra en Islandia es el único lugar donde puedes tocar dos placas tectónicas a la vez en agua a dos grados. ¿Te atreverías a sumergirte en esta grieta? #shorts #curiosidades #planeta #geologia #islandia #silfra",
+  "tags": [
+    "fisura de silfra",
+    "silfra islandia",
+    "placas tectonicas",
+    "buceo extremo",
+    "geologia tierra",
+    "curiosidades del planeta",
+    "lugares extremos",
+    "placa euroasiatica",
+    "placa norteamericana",
+    "ciencia de la tierra"
+  ],
+  "escenas": [
+    {
+      "texto": "Un fallo aquí te congelaría en minutos.",
+      "prompt_imagen": "Fotografía cinematográfica submarina de un buceador solitario con traje seco descendiendo en una grieta rocosa profunda y oscura, iluminación fría y realista."
+    },
+    {
+      "texto": "Nadas en agua a solo dos grados.",
+      "prompt_imagen": "Primer plano submarino de agua glacial cristalina con burbujas congeladas adheridas a la roca volcánica, luz natural filtrándose desde la superficie."
+    },
+    {
+      "texto": "La visibilidad supera los cien metros exactos.",
+      "prompt_imagen": "Fotografía submarina de gran angular mostrando agua turquesa hipertransparente que se extiende más de cien metros entre paredes verticales de roca."
+    },
+    {
+      "texto": "El deshielo tarda treinta años en filtrarse.",
+      "prompt_imagen": "Capa geológica subterránea de roca basáltica negra y porosa por donde gotea agua pura de glaciar, fotografía de corte transversal realista."
+    },
+    {
+      "texto": "Estás dentro de la fisura de Silfra.",
+      "prompt_imagen": "Vista panorámica submarina de la grieta de Silfra en Islandia, con aguas azules puras entre formaciones rocosas escarpadas, fotografía documental.",
+      "lugar_real": "Silfra"
+    },
+    {
+      "texto": "Tocas las placas de América y Europa.",
+      "prompt_imagen": "Buceador bajo el agua extendiendo ambos brazos y tocando simultáneamente dos enormes paredes rocosas enfrentadas, encuadre cinematográfico."
+    },
+    {
+      "texto": "Se separan dos centímetros cada año.",
+      "prompt_imagen": "Vista aérea cenital con dron de la falla tectónica profunda cortando el paisaje volcánico de Islandia, luz dramática de atardecer nórdico."
+    },
+    {
+      "texto": "Por eso nadar entre placas es peligroso:",
+      "prompt_imagen": "Fotografía en ángulo bajo de un buceador suspendido al borde del abismo azul profundo entre dos bloques tectónicos monumentales."
+    }
+  ],
+  "modo": "lugar"
+}
