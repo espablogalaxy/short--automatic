@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Te mataría un salto tectónico de 20 m?",
+  "descripcion": "En 1960, el terremoto de Valdivia desplazó la placa Nazca hasta 20 m, la mayor ruptura jamás medida. ¿Crees que podrías sobrevivir a un salto tectónico así? #shorts #curiosidades #planeta #sismo #Chile #tectónica",
+  "tags": [
+    "Valdivia",
+    "1960 earthquake",
+    "sismo",
+    "placa Nazca",
+    "tectónica",
+    "desplazamiento",
+    "geología",
+    "Chile",
+    "magnitude 9.5",
+    "earthquake facts"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Te mataría un salto tectónico de 20 m?",
+      "prompt_imagen": "Aerial view of a massive ground fissure opening in a forest, dry earth, dramatic lighting, hyperrealistic photo"
+    },
+    {
+      "texto": "En 1960, Chile vivió el mayor sismo.",
+      "prompt_imagen": "Map of Chile highlighting the 1960 Valdivia earthquake epicenter with a red marker, satellite view, hyperrealistic style",
+      "lugar_real": "Valdivia, Chile"
+    },
+    {
+      "texto": "Magnitud 9,5, la más fuerte jamás registrada.",
+      "prompt_imagen": "Close-up of historic seismograph paper showing huge spikes of magnitude 9.5, black ink on paper, hyperrealistic"
+    },
+    {
+      "texto": "Desplazó la placa Nazca hasta 20 m.",
+      "prompt_imagen": "Illustration of Nazca Plate subducting under South American Plate, arrows indicating 20‑meter displacement, realistic 3D rendering"
+    },
+    {
+      "texto": "Eso es como seis pisos de edificio.",
+      "prompt_imagen": "Six‑storey concrete building standing next to a 20‑meter tall measuring stick on an urban street, hyperrealistic"
+    },
+    {
+      "texto": "Imagina que el suelo desaparece bajo ti.",
+      "prompt_imagen": "Person standing on earth as a large crack opens beneath them, dramatic shadows, hyperrealistic"
+    },
+    {
+      "texto": "En pocos segundos, ciudades quedaron hundidas.",
+      "prompt_imagen": "Ruined coastal town partially submerged, water covering streets and abandoned houses, hyperrealistic"
+    },
+    {
+      "texto": "¿Te mataría ese salto tectónico de 20 m?",
+      "prompt_imagen": "Aerial view of the same massive ground fissure, dramatic lighting, hyperrealistic photo"
+    }
+  ],
+  "modo": "record"
+}

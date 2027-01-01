@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Por qué 4.000 víboras aíslan esta isla desde 1920?",
+  "descripcion": "Ilha da Queimada Grande alberga una de las densidades de serpientes venenosas más extremas del planeta, totalmente aisladas del mundo exterior. ¿Te atreverías a navegar cerca de su orilla? #shorts #curiosidades #planeta #naturalezaextrema #animalesextremos #queimadagrande",
+  "tags": [
+    "Queimada Grande",
+    "isla de las cobras",
+    "vibora de lanza dorada",
+    "Bothrops insularis",
+    "isla prohibida Brasil",
+    "animales letales",
+    "lugares extremos",
+    "curiosidades del planeta",
+    "naturaleza extrema",
+    "islas misteriosas"
+  ],
+  "escenas": [
+    {
+      "texto": "Nadie pisa Queimada Grande desde 1920.",
+      "prompt_imagen": "Fotografía aérea con dron de Ilha da Queimada Grande, acantilados escarpados de roca oscura que surgen del océano Atlántico azul profundo, densa selva tropical en la cima, atmósfera neblinosa, estilo documental cinematográfico.",
+      "lugar_real": "Ilha da Queimada Grande"
+    },
+    {
+      "texto": "La Marina brasileña vigila permanentemente sus costas.",
+      "prompt_imagen": "Barco patrullero de la marina navegando en aguas abiertas cerca de los acantilados rocosos y escarpados de una isla deshabitada, olas rompiendo contra las rocas oscuras, iluminación cinematográfica nublada."
+    },
+    {
+      "texto": "En solo cuarenta y tres hectáreas,",
+      "prompt_imagen": "Plano general aéreo de una pequeña isla montañosa y boscosa de cuarenta hectáreas rodeada de mar abierto, espesa vegetación verde sobre terreno rocoso escarpado, luz natural suave."
+    },
+    {
+      "texto": "acechan cuatro mil víboras de lanza dorada.",
+      "prompt_imagen": "Primer plano macro de una víbora de lanza dorada Bothrops insularis enrollada en una rama musgosa, escamas amarillentas detalladas, ojos con pupila vertical, profundidad de campo reducida, fotografía de vida silvestre."
+    },
+    {
+      "texto": "Quedaron aisladas al subir el mar.",
+      "prompt_imagen": "Vista panorámica de la costa rocosa de la isla donde la selva tropical se encuentra con el océano tempestuoso, olas rompiendo contra la roca basáltica, atmósfera prehistórica y remota."
+    },
+    {
+      "texto": "Su veneno disuelve la carne humana.",
+      "prompt_imagen": "Macro detalle de la cabeza de una serpiente Bothrops insularis abriendo la boca mostrando colmillos afilados con una pequeña gota de veneno translúcido, iluminación dramática de estudio de documental."
+    },
+    {
+      "texto": "Evolucionó para matar aves al vuelo.",
+      "prompt_imagen": "Víbora dorada camuflada entre hojas de la selva acechando en una rama alta, lista para atacar a un ave migratoria en la densa copa de los árboles, fotografía de naturaleza nítida y realista."
+    },
+    {
+      "texto": "Por eso nadie desembarca aquí desde 1920.",
+      "prompt_imagen": "Plano general del antiguo faro blanco solitario en lo alto de la cresta rocosa de Ilha da Queimada Grande, rodeado de vegetación espesa y niebla marina al atardecer, encuadre misterioso y cinematográfico."
+    }
+  ],
+  "modo": "lugar"
+}
