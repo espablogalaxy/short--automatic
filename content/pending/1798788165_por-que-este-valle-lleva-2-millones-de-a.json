@@ -1,0 +1,51 @@
+{
+  "titulo": "¿Por qué este valle lleva 2 millones de años sin llover?",
+  "descripcion": "En mitad de la Antártida existe un desierto absoluto donde los vientos catabáticos impiden cualquier precipitación. ¿Te imaginas caminar por un desierto de roca rodeado de hielo? #shorts #curiosidades #planeta #antartida #geografia #mcmurdo",
+  "tags": [
+    "valles secos de mcmurdo",
+    "lugar mas seco de la tierra",
+    "antartida curiosidades",
+    "desiertos extremos",
+    "mcmurdo dry valleys",
+    "curiosidades del planeta",
+    "geografia extrema",
+    "clima antartico",
+    "datos cientificos tierra"
+  ],
+  "escenas": [
+    {
+      "texto": "Aquí no llueve hace dos millones de años.",
+      "prompt_imagen": "Cinematic low angle shot of completely dry cracked brown desert ground, barren rock surface, freezing atmosphere, crisp natural light."
+    },
+    {
+      "texto": "Y no está bajo un calor abrasador.",
+      "prompt_imagen": "Close-up shot of frozen rocky ground with extreme cold atmospheric frost haze, devoid of any sun glare, polar lighting."
+    },
+    {
+      "texto": "Está en pleno hielo de la Antártida.",
+      "prompt_imagen": "Stunning aerial wide angle view of massive white ice sheets abruptly bordering a vast, dark snowless barren rock valley."
+    },
+    {
+      "texto": "Son los Valles Secos de McMurdo.",
+      "prompt_imagen": "Majestic landscape photograph of the rugged, dry brown mountains and bare gravel plains of McMurdo Dry Valleys under clear blue polar sky.",
+      "lugar_real": "McMurdo Dry Valleys"
+    },
+    {
+      "texto": "Miden cuatro veces toda Nueva York.",
+      "prompt_imagen": "High altitude satellite view showing 4800 square kilometers of dark exposed rocky terrain entirely surrounded by the endless Antarctic ice shelf."
+    },
+    {
+      "texto": "Vientos de trescientos por hora evaporan todo.",
+      "prompt_imagen": "Fierce katabatic winds blasting sand and fine dust across frozen arid ridges, harsh dramatic cinematic lighting, fast motion blur."
+    },
+    {
+      "texto": "Momifican focas intactas desde hace siglos.",
+      "prompt_imagen": "Detailed photo of a naturally mummified crabeater seal carcass preserved on dry Antarctic gravel stones, dry textures, National Geographic documentary style."
+    },
+    {
+      "texto": "¿Entiendes por qué no llueve aquí?",
+      "prompt_imagen": "Cinematic tracking shot receding along the desolate dry gravel canyon floor framed by sharp mountain peaks under the polar sun."
+    }
+  ],
+  "modo": "record"
+}
