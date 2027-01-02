@@ -1,0 +1,53 @@
+{
+  "titulo": "¿30 cm al año pueden hundir Los Ángeles?",
+  "descripcion": "La falla de San Andrés se desliza 30 cm cada año, acumulando energía que podría generar un terremoto devastador. ¿Te atreverías a vivir en una zona sísmica? #shorts #curiosidades #planeta #SanAndrés #sismos #tectónica",
+  "tags": [
+    "San Andreas Fault",
+    "earthquake",
+    "tectonic plates",
+    "Los Angeles",
+    "30 cm per year",
+    "seismic risk",
+    "geology",
+    "magnitude 8",
+    "USGS",
+    "plate tectonics"
+  ],
+  "escenas": [
+    {
+      "texto": "30 cm al año pueden hundir Los Ángeles",
+      "prompt_imagen": "Vista aérea hiperrealista de Los Ángeles al atardecer, con una línea de referencia de 30 cm marcada en el suelo, detalle de edificios y carretera",
+      "lugar_real": "Los Angeles"
+    },
+    {
+      "texto": "Es la falla de San Andrés",
+      "prompt_imagen": "Mapa topográfico hiperrealista mostrando la falla de San Andrés atravesando California, con relieve y colores de terreno"
+    },
+    {
+      "texto": "Se extiende 1 300 km entre California y México",
+      "prompt_imagen": "Mapa detallado de la costa oeste de EE. UU. resaltando la extensión de 1 300 km de la falla de San Andrés, con escala y etiquetas"
+    },
+    {
+      "texto": "Entre 1979 y 2020 promediaron 30 cm",
+      "prompt_imagen": "Gráfica de desplazamiento anual de la falla de San Andrés entre 1979 y 2020, barra de 30 cm, estilo foto de laboratorio con pantalla de datos"
+    },
+    {
+      "texto": "El movimiento acumula energía cada década",
+      "prompt_imagen": "Ilustración hiperrealista de placas tectónicas acumulando presión a lo largo de la falla de San Andrés, con líneas de tensión visibles"
+    },
+    {
+      "texto": "Un deslizamiento provocaría sismo magnitud ocho",
+      "prompt_imagen": "Representación visual de un sismo magnitud ocho originado en la falla de San Andrés, con ondas sísmicas sobre terreno rocoso"
+    },
+    {
+      "texto": "Los expertos advierten riesgo mayor cada siglo",
+      "prompt_imagen": "Equipo de geólogos en un centro de monitoreo, mirando pantallas que muestran riesgo sísmico creciente, ambiente de laboratorio"
+    },
+    {
+      "texto": "30 cm al año pueden hundir Los Ángeles",
+      "prompt_imagen": "Vista aérea hiperrealista de Los Ángeles al atardecer, con una línea de referencia de 30 cm marcada en el suelo, detalle de edificios y carretera",
+      "lugar_real": "Los Angeles"
+    }
+  ],
+  "modo": "fenomeno"
+}

@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Qué presión sentirías a 1 642 metros bajo el lago Baikal?",
+  "descripcion": "Descubre la presión extrema que alcanza el fondo del lago más profundo del planeta. ¿Te atreverías a bucear allí? #shorts #curiosidades #planeta #LakeBaikal #presión #profundidad",
+  "tags": [
+    "Lago Baikal",
+    "presión bajo el agua",
+    "profundidad 1642 metros",
+    "lago más profundo",
+    "ciencia",
+    "geografía",
+    "curiosidades",
+    "exploración"
+  ],
+  "escenas": [
+    {
+      "texto": "¿Qué presión te aplastarían a 1 642 metros?",
+      "prompt_imagen": "Vista aérea del lago Baikal con un indicador digital de profundidad 1,642 metros flotando sobre la superficie, agua azul profunda, paisaje montañoso alrededor, estilo fotografía hiperrealista"
+    },
+    {
+      "texto": "Es el lago Baikal, el más profundo.",
+      "prompt_imagen": "Lago Baikal visto desde la costa, aguas cristalinas rodeadas de bosques de coníferas y montañas nevadas, estilo fotografía hiperrealista",
+      "lugar_real": "Lake Baikal"
+    },
+    {
+      "texto": "Mide 1 642 metros de profundidad exacta.",
+      "prompt_imagen": "Sección transversal del lago Baikal mostrando una escala de profundidad que llega a 1,642 metros, fondo rocoso, agua azul oscuro, estilo fotografía hiperrealista"
+    },
+    {
+      "texto": "Allí la presión alcanza 162 atmósferas.",
+      "prompt_imagen": "Representación del fondo del lago Baikal con una esfera que indica 162 atmósferas de presión, agua densa y oscura, estilo fotografía hiperrealista"
+    },
+    {
+      "texto": "Eso es 162 veces la presión del aire.",
+      "prompt_imagen": "Comparación visual: un globo inflado a presión normal junto a una barra que muestra 162 veces esa presión, fondo submarino del lago Baikal, estilo fotografía hiperrealista"
+    },
+    {
+      "texto": "Un submarino de recreo se colapsaría allí.",
+      "prompt_imagen": "Submarino pequeño de recreo deformado y colapsado en el fondo del lago Baikal, agua turbulenta, estilo fotografía hiperrealista"
+    },
+    {
+      "texto": "Por eso los buceadores nunca llegan al fondo.",
+      "prompt_imagen": "Buceador en traje de buceo mirando una señal de 'No descender', fondo del lago Baikal inalcanzable, estilo fotografía hiperrealista"
+    },
+    {
+      "texto": "¿Qué presión te aplastarían a 1 642 metros?",
+      "prompt_imagen": "Vista aérea del lago Baikal con un indicador digital de profundidad 1,642 metros resaltado, agua azul profunda, estilo fotografía hiperrealista"
+    }
+  ],
+  "modo": "lugar"
+}
